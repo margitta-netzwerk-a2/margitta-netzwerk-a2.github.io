@@ -1,0 +1,23 @@
+name: Unzip site
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract ZIP and commit files
+        run: |
+          unzip -o github-upload-a2k1.zip
+          rm github-upload-a2k1.zip
+          find . -path ./.git -prune -o -type f -print | sort
+          echo "FILE_COUNT:"
+          find . -path ./.git -prune -o -type f -print | wc -l
+          git config user.name "margitta-netzwerk-a1"
+          git config user.email "343405377+margitta-netzwerk-a1@users.noreply.github.com"
+          git add -A
+          git status --short | head -n 100
+          git commit -m "Upload extracted A2 site files" || echo "nothing to commit"
+          git push
