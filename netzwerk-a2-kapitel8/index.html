@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A2 · Kapitel 8 „Gelernt ist gelernt!" Lesen &amp; Hören 互动精讲 · Margitta专研</title>
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+
+.avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;vertical-align:-16px;margin-right:9px;border:1px solid var(--line)}
+table.filltab{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
+table.filltab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.filltab td{padding:9px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><img class="avatar" src="assets/margitta-avatar.jpg" alt="Margitta专研"><div><h1>Margitta专研</h1><p>你好德语 · Netzwerk neu A2 互动精讲</p></div></div>
+    <span class="tag">Kapitel 8 · Gelernt ist gelernt!</span>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+    <p class="kicker">NETZWERK NEU A2 · KAPITEL 8</p>
+    <h2>Gelernt ist gelernt! <span style="font-size:.52em;color:var(--muted)">学会了就是学会了！</span></h2>
+    <p class="sub">本章主题：<b>学习</b>——别人是怎么学会一项技能的、学习中会遇到什么问题、网友和学习教练给出什么建议；还有语言咖啡馆、邻里互助和课堂展示。Lesen 5 篇 + kurz und klar 总结，Hören 6 组全部原版录音（2.10–2.18），互动题 41 道全德语选项（另有课本原题填空 2 组），答案全部点击才出现。</p>
+    <div class="five"><div class="mod"><img src="assets/five-1.jpg" alt=""><div class="t">📖 精读细读</div><div class="d">逐句点读 · 点词看释义</div></div><div class="mod"><img src="assets/five-2.jpg" alt=""><div class="t">🎧 听力精听</div><div class="d">原版音频 · 逐题精讲</div></div><div class="mod"><img src="assets/five-3.jpg" alt=""><div class="t">🧩 语法攻坚</div><div class="d">重点句型 · 例句点读</div></div><div class="mod"><img src="assets/five-4.jpg" alt=""><div class="t">🗂️ 词汇闪卡</div><div class="d">核心词条 · 德德释义</div></div><div class="mod"><img src="assets/five-5.jpg" alt=""><div class="t">💬 情景表达</div><div class="d">高频句型 · 跟读模仿</div></div></div>
+    <nav class="toc"><a href="#lesen01">Lesen 1 · 论坛：怎么学会的</a><a href="#lesen02">Lesen 2 · 论坛：学习问题</a><a href="#lesen03">Lesen 3 · 四条回复</a><a href="#lesen04">Lesen 4 · 语言咖啡馆</a><a href="#lesen05">Lesen 5 · 邻里互助</a><a href="#kuk">kurz und klar · S. 99</a><a href="#hoeren01">Hören 1 · 三人自述 2.10–2.12</a><a href="#hoeren02">Hören 2 · 学习教练 2.13</a><a href="#hoeren03">Hören 3 · 广播节目 2.14</a><a href="#hoeren04">Hören 4 · 邻居 2.15/2.16</a><a href="#hoeren05">Hören 5 · 求助电话 2.17</a><a href="#hoeren06">Hören 6 · 课堂展示 2.18</a></nav>
+  </section>
+<h2 class="sec"><span class="no">Lesen</span>阅读精讲</h2>
+<article class="card" id="lesen01">
+      <span class="badge">课本 S. 90–91 · 练习 1</span>
+      <h3 class="ctitle">论坛提问：Wie habt ihr das gelernt?</h3>
+      <p class="csub">carlos tanasan 在论坛里问大家是怎么学会一项技能的。Vera Stojka 和 Karl Eberl 各写了一段自己的经历：学什么、怎么学、为什么学、难不难——这正是练习 1b 表格要记的内容。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s90-finn.jpg" alt="课本照片 A · Finn Steger"><figcaption>A · Finn Steger</figcaption></figure>
+        <figure><img src="assets/kb-s90-miriam.jpg" alt="课本照片 B · Miriam Polat"><figcaption>B · Miriam Polat</figcaption></figure>
+        <figure><img src="assets/kb-s91-moritz.jpg" alt="课本照片 C · Moritz Ambach"><figcaption>C · Moritz Ambach</figcaption></figure>
+        <figure><img src="assets/kb-s91-vera.jpg" alt="课本照片 D · Vera Stojka"><figcaption>D · Vera Stojka</figcaption></figure>
+        <figure><img src="assets/kb-s91-karl.jpg" alt="课本照片 E · Karl Eberl"><figcaption>E · Karl Eberl</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 90–91 的五张照片。D、E 两人的文字就在下面；A–C 三人（Finn、Miriam、Moritz）将在听力练习 1c（音频 2.10–2.12）里介绍自己。C 的黑板上写着 „你好吗？ nǐ hǎo ma"——Moritz 学的是中文。</p>
+      <p class="otext"><span class="who">carlos tanasan（论坛提问）：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte gern Gitarre spielen.<span class="zh">我想学弹吉他。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie habt ihr das gelernt?<span class="zh">你们是怎么学会的？</span></span>
+</p>
+<p class="otext"><span class="who">Vera0815（Vera Stojka）· Gitarre spielen：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe Gitarre spielen gelernt, weil ich Lieder von meinen Lieblingsbands spielen wollte.<span class="zh">我学会了弹吉他，因为我想弹我最喜欢的乐队的歌曲。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe ein gebrauchtes Instrument gekauft und mit Videos aus dem Internet begonnen.<span class="zh">我买了一把二手乐器，先跟着网上的视频学起来。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es gibt sehr viele.<span class="zh">（视频）有很多。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das war als Einführung super.<span class="zh">作为入门，那特别棒。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe einige probiert und dann den besten Kanal abonniert.<span class="zh">我试了几个，然后订阅了最好的那个频道。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gitarre ist nicht so einfach!<span class="zh">吉他可不简单！</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man braucht viel Disziplin, wenn man allein lernt.<span class="zh">一个人学，需要很强的自律。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und üben muss man sowieso.<span class="zh">而且练习总是免不了的。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt kann ich es ein bisschen und spiele manchmal mit einem Freund.<span class="zh">现在我会弹一点了，有时和一个朋友一起弹。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er ist sehr gut!<span class="zh">他弹得非常好！</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zusammen spielen macht richtig Spaß.<span class="zh">一起弹真的很有乐趣。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und er zeigt mir auch, wie ich besser werden kann.<span class="zh">他还会教我怎么弹得更好。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht lerne ich auch noch Klavier.<span class="zh">也许我还会学钢琴。</span></span>
+</p>
+<p class="otext"><span class="who">Karl Eberl (65) · Fotos bearbeiten：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe schon immer gern fotografiert und habe meine Kamera überall dabei.<span class="zh">我一直都喜欢拍照，相机走到哪儿带到哪儿。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich besitze eine große Menge von Fotos.<span class="zh">我存有大量的照片。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt will ich lernen, wie man Fotos bearbeitet, denn ich bin pensioniert und habe endlich Zeit.<span class="zh">现在我想学修图，因为我退休了，终于有时间了。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Meine Frau beschwert sich manchmal über die Qualität von den alten Fotos … und sie hat recht!<span class="zh">我妻子有时抱怨老照片的质量……她说得对！</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In meiner Firma habe ich auch am Computer gearbeitet, weil es notwendig war.<span class="zh">我在公司里也用电脑工作，因为工作需要。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber das Bearbeiten von Fotos ist etwas Neues für mich.<span class="zh">但修图对我来说是新东西。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unsere Kursleiterin macht das ganz prima.<span class="zh">我们的课程老师教得特别好。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie gibt uns Aufgaben und hilft, wenn wir nicht weiterwissen.<span class="zh">她给我们布置任务，我们卡住时她就来帮忙。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen01_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Eigentlich ist es gar nicht so schwer!<span class="zh">其实一点也不难！</span></span>
+</p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：carlos 与 Karl 用男声、Vera 用女声；整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇课文在原版录音中没有对应音轨（2.10–2.12 是 A–C 三人的介绍，见听力部分）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 1b · Lesen Sie die Texte. Was lernen die Personen? 读短文：他们在学什么？</div>
+        <p class="csub" style="margin-top:10px">课本原题（S. 90）：Machen Sie eine Tabelle. 照课本的样子，先在每行横线处记下关键词（Wer? Was? Wie? Warum? Einfach oder schwierig?），再点开核对官方答案。</p>
+        <table class="filltab">
+          <tr><th>Wer?</th><th>Was?</th><th>Wie?</th><th>Warum?</th><th>Einfach oder schwierig?</th></tr>
+          <tr><td><b>Vera Stojka</b></td><td><span class="uline" style="min-width:90px"></span></td><td><span class="uline" style="min-width:90px"></span></td><td><span class="uline" style="min-width:90px"></span></td><td><span class="uline" style="min-width:90px"></span></td></tr>
+          <tr><td><b>Karl Eberl</b></td><td><span class="uline" style="min-width:90px"></span></td><td><span class="uline" style="min-width:90px"></span></td><td><span class="uline" style="min-width:90px"></span></td><td><span class="uline" style="min-width:90px"></span></td></tr>
+        </table>
+        <button class="detail-toggle">👀 看答案与解析（官方 Lösungen 1b)</button>
+      <div class="detail"><table class="vocab">
+          <tr><th>Wer?</th><th>Was?</th><th>Wie?</th><th>Warum?</th><th>Einfach oder schwierig?</th></tr>
+          <tr><td class="de">Vera Stojka</td><td>Gitarre spielen</td><td>gebrauchtes Instrument gekauft; mit Videos aus dem Internet begonnen; einige probiert, den besten Kanal abonniert; ein Freund zeigt ihr, wie sie besser werden kann</td><td>wollte die Lieder von ihren Lieblingsbands spielen</td><td>nicht so einfach, man braucht viel Disziplin; man muss üben</td></tr>
+          <tr><td class="de">Karl Eberl</td><td>Fotos bearbeiten</td><td>in einem Kurs</td><td>weil seine Frau sich über die Qualität der alten Fotos beschwert</td><td>eigentlich nicht so schwer, die Kursleiterin macht das ganz prima und hilft bei Problemen</td></tr>
+        </table>
+        <p style="margin-top:8px">注意对比：Vera 是<b>自学</b>（视频 + 朋友），Karl 是<b>上课学</b>（Kurs）—— „Wie?" 一栏最容易记混。</p></div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式（点开）</button>
+      <div class="detail"><h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">das Instrument, -e</td><td>名词（中性）</td><td>乐器</td><td>ein gebrauchtes Instrument gekauft</td></tr><tr><td class="de">gebraucht</td><td>形容词</td><td>二手的</td><td>ein gebrauchtes Instrument</td></tr><tr><td class="de">der Kanal, -e</td><td>名词（阳性）</td><td>（视频）频道</td><td>den besten Kanal abonniert</td></tr><tr><td class="de">abonnieren</td><td>动词</td><td>订阅</td><td>den besten Kanal abonniert</td></tr><tr><td class="de">die Disziplin</td><td>名词（阴性）</td><td>自律</td><td>Man braucht viel Disziplin.</td></tr><tr><td class="de">sowieso</td><td>副词</td><td>无论如何、反正</td><td>üben muss man sowieso</td></tr><tr><td class="de">sich beschweren (über + Akk.)</td><td>动词</td><td>抱怨</td><td>Meine Frau beschwert sich über die Qualität.</td></tr><tr><td class="de">die Qualität, -en</td><td>名词（阴性）</td><td>质量</td><td>die Qualität von den alten Fotos</td></tr><tr><td class="de">pensioniert sein</td><td>短语</td><td>已退休</td><td>ich bin pensioniert</td></tr><tr><td class="de">bearbeiten</td><td>动词</td><td>编辑、处理</td><td>wie man Fotos bearbeitet</td></tr><tr><td class="de">weiterwissen</td><td>动词</td><td>知道如何继续</td><td>hilft, wenn wir nicht weiterwissen</td></tr></table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Ich habe … gelernt, weil ich … wollte.</div><div class="pzh">我学会了……，因为我想……（例句：Ich habe Gitarre spielen gelernt, weil ich Lieder spielen wollte.）</div></div><div class="pat"><div class="pde">Man braucht viel …, wenn man allein lernt.</div><div class="pzh">一个人学，需要很多……（例句：Man braucht viel Zeit, wenn man allein lernt.）</div></div><div class="pat"><div class="pde">…, denn ich bin … und habe endlich Zeit.</div><div class="pzh">……因为我已经……，终于有时间了（例句：Ich lerne jetzt Fotos bearbeiten, denn ich bin pensioniert und habe endlich Zeit.）</div></div><div class="pat"><div class="pde">Eigentlich ist es gar nicht so schwer!</div><div class="pzh">其实一点也不难！（例句：Eigentlich ist es gar nicht so schwer, man muss nur üben.）</div></div><div class="pat"><div class="pde">Vielleicht lerne ich auch noch …</div><div class="pzh">也许我还会学……（例句：Vielleicht lerne ich auch noch Klavier.）</div></div></div>
+    </article>
+<article class="card" id="lesen02">
+      <span class="badge">课本 S. 92 · 练习 3a</span>
+      <h3 class="ctitle">论坛 „Prüfungen – Wer hat kluge Tipps?“</h3>
+      <p class="csub">„Wo ist das Problem?“ —— 三个人在论坛里诉说自己的学习问题。课本练习 3a 给了六个问题标签，哪两个属于哪一帖？先读帖，再做题。</p>
+      <figure class="kbfig"><img src="assets/kb-s92-muede.jpg" alt="课本插图：学到深夜的人"><figcaption>📷 高清重绘（依课本原图）· S. 92 插图：晚上 21:30 还在书桌前苦学，心里想着海滩和吊床。</figcaption></figure>
+      <p class="otext"><span class="who"><img class="avatar" src="assets/avatar-mona.jpg" alt="">A · Mona：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Ende vom Semester haben wir viele Prüfungen und man muss total viel lernen.<span class="zh">学期末我们有很多考试，必须学的东西特别多。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber immer nur lernen ist auch hart – ich denke immer an zu viele andere Sachen und mache ganz viele Pausen.<span class="zh">但一直学也很煎熬——我老是想别的事情，休息特别多。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Anfang vom Semester mache ich mir einen schönen Plan und will ganz viel machen, aber am Ende schaffe ich das nicht – manche Themen kapier ich einfach nicht.<span class="zh">学期初我给自己做个漂亮的计划，想做很多事，但到最后都做不到——有些主题我就是搞不懂。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich glaube, ich bin nicht intelligent genug.<span class="zh">我觉得我不够聪明。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was kann ich tun?<span class="zh">我能怎么办呢？</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte doch ein Stipendium bekommen.<span class="zh">我可是想拿到奖学金啊。</span></span>
+</p>
+<p class="otext"><span class="who"><img class="avatar" src="assets/avatar-schrauber.jpg" alt="">B · Schrauber：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich arbeite tagsüber als Mechaniker und lerne abends für die Abschlussprüfung.<span class="zh">我白天当技工，晚上为结业考试学习。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich muss viel lernen, jeden Tag gleich nach der Arbeit mindestens noch zwei Stunden.<span class="zh">我得学很多，每天一下班至少还要学两个小时。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann gehe ich natürlich zu spät ins Bett und schlafe zu wenig.<span class="zh">然后我自然就睡得很晚，睡得太少。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am nächsten Tag habe ich dann die Hälfte wieder vergessen.<span class="zh">到了第二天，我就又忘了一半。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein Wochenende kenne ich eigentlich auch nicht mehr, weil ich dann auch lernen muss.<span class="zh">周末对我来说其实也不存在了，因为周末我也得学。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie soll ich das schaffen?<span class="zh">我该怎么撑下去呢？</span></span>
+</p>
+<p class="otext"><span class="who"><img class="avatar" src="assets/avatar-janjan.jpg" alt="">C · janjan02：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nächste Woche habe ich meine praktische Führerscheinprüfung und ich bin total nervös.<span class="zh">下周我要考驾照路考，我特别紧张。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe Angst, dass ich einen doofen Fehler beim Fahren mache, weil ich so aufgeregt bin.<span class="zh">我害怕开车时犯一个愚蠢的错误，因为我太激动了。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mein Herz rast jetzt schon und ich habe Magenschmerzen.<span class="zh">我现在心就跳得飞快，还胃疼。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hatte nicht viele Fahrstunden, weil ich keine Zeit hatte.<span class="zh">我没上多少节驾驶课，因为我没有时间。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht habe ich zu wenig Erfahrung?<span class="zh">也许是我经验太少？</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen02_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wer kann mir helfen?<span class="zh">谁能帮帮我？</span></span>
+</p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：Mona 用女声，Schrauber、janjan02 用男声；整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇在原版录音中没有对应音轨。</p>
+      <div class="quiz"><div class="qhead">✏️ 练习 3a · Welche zwei Probleme passen zu welchem Beitrag? 哪两个问题属于哪一帖？（每帖两个）</div>
+<div class="qitem" data-answer="C">
+          <div class="qstem">1. Angst vor Prüfungen haben</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C janjan02。</b><span class="basis">原文依据：„Ich habe Angst, dass ich einen doofen Fehler beim Fahren mache … Mein Herz rast jetzt schon und ich habe Magenschmerzen.“</span> 解析：怕考试、心跳快、胃疼，都是考试焦虑。Mona 怕的是拿不到奖学金，但她的问题在分心和计划，不是 Angst。</div>
+        </div>
+<div class="qitem" data-answer="B">
+          <div class="qstem">2. sich den Stoff nicht merken können</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Schrauber。</b><span class="basis">原文依据：„Am nächsten Tag habe ich dann die Hälfte wieder vergessen.“</span> 解析：学完第二天忘一半，就是「记不住学习内容」。Mona 的 „kapier ich einfach nicht“ 是「理解不了」，和「记不住」不是一回事。</div>
+        </div>
+<div class="qitem" data-answer="C">
+          <div class="qstem">3. zu wenig üben</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C janjan02。</b><span class="basis">原文依据：„Ich hatte nicht viele Fahrstunden, weil ich keine Zeit hatte. Vielleicht habe ich zu wenig Erfahrung?“</span> 解析：驾驶课上得太少 = 练习太少，所以没经验。</div>
+        </div>
+<div class="qitem" data-answer="A">
+          <div class="qstem">4. Zeitplan nicht realistisch sein</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Mona。</b><span class="basis">原文依据：„Am Anfang vom Semester mache ich mir einen schönen Plan und will ganz viel machen, aber am Ende schaffe ich das nicht …“</span> 解析：计划做得很美却完不成，就是计划不现实。</div>
+        </div>
+<div class="qitem" data-answer="B">
+          <div class="qstem">5. nicht genug schlafen</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Schrauber。</b><span class="basis">原文依据：„Dann gehe ich natürlich zu spät ins Bett und schlafe zu wenig.“</span> 解析：下班学到深夜，自然睡不够。</div>
+        </div>
+<div class="qitem" data-answer="A">
+          <div class="qstem">6. sich nicht konzentrieren können</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Mona。</b><span class="basis">原文依据：„… ich denke immer an zu viele andere Sachen und mache ganz viele Pausen.“</span> 解析：老想别的事、频繁休息，就是注意力不集中。（官方答案 3a：A Mona: 6, 4 – B Schrauber: 5, 2 – C janjan02: 1, 3）</div>
+        </div>
+</div>
+      <button class="detail-toggle">重点词汇 · 核心句式（点开）</button>
+      <div class="detail"><h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">die Prüfung, -en</td><td>名词（阴性）</td><td>考试</td><td>viele Prüfungen</td></tr><tr><td class="de">der Stoff</td><td>名词（阳性）</td><td>学习内容、材料</td><td>zu viel von dem Stoff</td></tr><tr><td class="de">sich konzentrieren</td><td>动词</td><td>集中注意力</td><td>sich nicht konzentrieren können</td></tr><tr><td class="de">das Stipendium, -ien</td><td>名词（中性）</td><td>奖学金</td><td>ein Stipendium bekommen</td></tr><tr><td class="de">der Mechaniker, –</td><td>名词（阳性）</td><td>技工</td><td>als Mechaniker arbeiten</td></tr><tr><td class="de">die Abschlussprüfung, -en</td><td>名词（阴性）</td><td>结业考试</td><td>für die Abschlussprüfung lernen</td></tr><tr><td class="de">mindestens</td><td>副词</td><td>至少</td><td>mindestens noch zwei Stunden</td></tr><tr><td class="de">der Führerschein, -e</td><td>名词（阳性）</td><td>驾照</td><td>meine praktische Führerscheinprüfung</td></tr><tr><td class="de">nervös</td><td>形容词</td><td>紧张的</td><td>ich bin total nervös</td></tr><tr><td class="de">die Erfahrung, -en</td><td>名词（阴性）</td><td>经验</td><td>zu wenig Erfahrung</td></tr><tr><td class="de">das Semester, –</td><td>名词（中性）</td><td>学期</td><td>Am Ende vom Semester</td></tr></table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Ich habe Angst, dass …</div><div class="pzh">我害怕……（例句：Ich habe Angst, dass ich einen Fehler mache.）</div></div><div class="pat"><div class="pde">Ich glaube, ich bin nicht … genug.</div><div class="pzh">我觉得我不够……（例句：Ich glaube, ich bin nicht intelligent genug.）</div></div><div class="pat"><div class="pde">Wie soll ich das schaffen?</div><div class="pzh">我该怎么撑下去/做到呢？（例句：Ich muss so viel lernen. Wie soll ich das schaffen?）</div></div><div class="pat"><div class="pde">man muss total viel lernen</div><div class="pzh">必须学的东西特别多（man = 人们、得）</div></div></div>
+    </article>
+<article class="card" id="lesen03">
+      <span class="badge">课本 S. 93 · 练习 4a</span>
+      <h3 class="ctitle">Lernproblem gelöst? —— 四条回复</h3>
+      <p class="csub">„Ratschläge verstehen und geben“ —— 四位网友回复了上一篇的三帖。每条回复是写给谁的？注意：有一个人会收到两条回复。</p>
+      <p class="otext"><span class="who"><img class="avatar" src="assets/avatar-kaotin.jpg" alt="">ka_otin13：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich glaube, du hast zu viel Angst vor einem Fehler.<span class="zh">我觉得你太怕犯错了。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du musst nicht alles perfekt machen!<span class="zh">你不必把一切都做得完美！</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und nervöse Fahrer und Fahrerinnen kennen die Prüfenden – das ist doch ganz normal.<span class="zh">考官们见惯了紧张的考生——这很正常。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sieh es auch als Chance.<span class="zh">把它也看作一个机会吧。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du kannst endlich zeigen, was du kannst.<span class="zh">你终于可以展示你会什么了。</span></span>
+</p>
+<p class="otext"><span class="who"><img class="avatar" src="assets/avatar-lernhelfer.jpg" alt="">der Lernhelfer：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Natürlich kannst du schon früher für deine Prüfungen lernen und kommst besser zurecht.<span class="zh">当然，你可以早点开始为考试学习，这样会更从容。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein Tipp: Du solltest nicht deine ganze Zeit verplanen, lass „offene Zeiten“ in deinem Plan.<span class="zh">一个建议：你不该把时间全排满，在计划里留些「开放时间」。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man sollte auch Aktivitäten wie „Freunde treffen“ und „Sport“ notieren.<span class="zh">也应该把「见朋友」「运动」这样的活动写进计划。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann brauchst du auch nicht so viele Pausen.<span class="zh">这样你也不需要那么多休息了。</span></span>
+</p>
+<p class="otext"><span class="who"><img class="avatar" src="assets/avatar-erikson.jpg" alt="">Erikson123：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es gibt ein paar kleine Tricks gegen die Angst.<span class="zh">有几个对抗焦虑的小窍门。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Atme tief durch, das hilft schon.<span class="zh">深呼吸，这就有帮助。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sei freundlich und rede mit dem Prüfer oder der Prüferin.<span class="zh">友善一点，跟考官聊聊。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du kannst auch von deiner Nervosität erzählen.<span class="zh">你也可以说说你的紧张。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wollen ja auch, dass du es schaffst, und helfen dir vielleicht ein bisschen.<span class="zh">他们也希望你通过，也许还会帮你一点。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bei mir hat das funktioniert!<span class="zh">这招对我管用！</span></span>
+</p>
+<p class="otext"><span class="who"><img class="avatar" src="assets/avatar-eule.jpg" alt="">eule93：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zum Lernen brauchst du Energie, das ist am wichtigsten.<span class="zh">学习需要能量，这最重要。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mach unbedingt eine lange Pause nach der Arbeit und mach etwas ganz anderes, zum Beispiel Sport oder einen Spaziergang im Wald.<span class="zh">下班后一定要好好休息一下，做点完全不同的事，比如运动或者去林子里散步。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und du solltest einen Tag pro Woche freimachen – ganz ohne Arbeit oder Lernen, denn der Kopf braucht auch Erholung!<span class="zh">你应该每周空出一天——完全不工作、不学习，因为大脑也需要恢复！</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unternimm etwas mit Verwandten oder Freunden.<span class="zh">和亲戚或朋友一起做点什么吧。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Übrigens: Man sollte auch viel trinken – am besten Mineralwasser mit Zitrone!<span class="zh">顺便说：还应该多喝水——最好是加柠檬的矿泉水！</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen03_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und: Iss regelmäßig, aber kleine Portionen und keine fetten Sachen.<span class="zh">还有：规律饮食，但每顿少吃点，别吃油腻的东西。</span></span>
+</p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：ka_otin13、eule93 用女声，der Lernhelfer、Erikson123 用男声；整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇在原版录音中没有对应音轨。</p>
+      <div class="quiz"><div class="qhead">✏️ 练习 4a · Zu welchen Beiträgen aus 3a passen die Antworten? 每条回复是写给谁的？</div>
+<div class="qitem" data-answer="C">
+          <div class="qstem">ka_otin13 的回复写给 …</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C janjan02。</b><span class="basis">原文依据：„du hast zu viel Angst vor einem Fehler … nervöse Fahrer und Fahrerinnen kennen die Prüfenden“</span> 解析：提到「紧张的司机」和考官，只能是写给要考驾照的 janjan02。</div>
+        </div>
+<div class="qitem" data-answer="A">
+          <div class="qstem">der Lernhelfer 的回复写给 …</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Mona。</b><span class="basis">原文依据：„Du solltest nicht deine ganze Zeit verplanen, lass „offene Zeiten“ in deinem Plan. … Dann brauchst du auch nicht so viele Pausen.“</span> 解析：针对的正是 Mona 的两个问题——计划不现实、休息太多。</div>
+        </div>
+<div class="qitem" data-answer="C">
+          <div class="qstem">Erikson123 的回复写给 …</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C janjan02。</b><span class="basis">原文依据：„Sei freundlich und rede mit dem Prüfer oder der Prüferin.“</span> 解析：和考官聊天、把考试当机会——和 ka_otin13 一样是安慰考试焦虑的 janjan02。（C 会收到两条回复）</div>
+        </div>
+<div class="qitem" data-answer="B">
+          <div class="qstem">eule93 的回复写给 …</div>
+          <div class="opts"><button data-val="A">A Mona</button><button data-val="B">B Schrauber</button><button data-val="C">C janjan02</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Schrauber。</b><span class="basis">原文依据：„Mach unbedingt eine lange Pause nach der Arbeit … einen Tag pro Woche freimachen – ganz ohne Arbeit oder Lernen“</span> 解析：下班后休息、每周空一天，说的是白天上班、晚上学习的 Schrauber。（官方答案 4a：A der Lernhelfer, B eule93, C ka_otin13, Erikson123）</div>
+        </div>
+</div>
+      <button class="detail-toggle">重点词汇 · 核心句式（点开）</button>
+      <div class="detail"><h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">die Chance, -n</td><td>名词（阴性）</td><td>机会</td><td>Sieh es auch als Chance.</td></tr><tr><td class="de">der Prüfer / die Prüferin</td><td>名词</td><td>考官</td><td>rede mit dem Prüfer oder der Prüferin</td></tr><tr><td class="de">die Nervosität</td><td>名词（阴性）</td><td>紧张、焦虑</td><td>von deiner Nervosität erzählen</td></tr><tr><td class="de">durchatmen</td><td>动词</td><td>深呼吸</td><td>Atme tief durch</td></tr><tr><td class="de">die Erholung</td><td>名词（阴性）</td><td>休息、恢复</td><td>der Kopf braucht auch Erholung</td></tr><tr><td class="de">übrigens</td><td>副词</td><td>顺便说</td><td>Übrigens: Man sollte auch viel trinken</td></tr><tr><td class="de">regelmäßig</td><td>形容词/副词</td><td>规律地</td><td>Iss regelmäßig</td></tr><tr><td class="de">die Portion, -en</td><td>名词（阴性）</td><td>份量</td><td>kleine Portionen</td></tr><tr><td class="de">zurechtkommen</td><td>动词</td><td>应付得来、从容</td><td>du kommst besser zurecht</td></tr><tr><td class="de">unbedingt</td><td>副词</td><td>一定要</td><td>Mach unbedingt eine lange Pause</td></tr></table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Du solltest …</div><div class="pzh">你应该……（给建议，Konjunktiv II；例句：Du solltest einen Tag pro Woche freimachen.）</div></div><div class="pat"><div class="pde">Man sollte …</div><div class="pzh">人们应该……（例句：Man sollte auch viel trinken.）</div></div><div class="pat"><div class="pde">Sieh es als Chance.</div><div class="pzh">把它看作一个机会。（例句：Sieh die Prüfung als Chance.）</div></div><div class="pat"><div class="pde">Mach unbedingt …</div><div class="pzh">一定要……（祈使句给建议；例句：Mach unbedingt eine lange Pause.）</div></div><h4><span class="dot"></span>练习 4b 答案池（逐条点开）</h4><button class="detail-toggle">练习 4b · Tipps zum Lernen 学习建议汇总（官方 Lösungen 4b）</button>
+      <div class="detail"><p style="line-height:1.95">
+        1. keine Angst vor Fehlern haben 不要害怕犯错<br>
+        2. die Prüfung als Chance sehen: zeigen, was man kann 把考试看作机会：展示自己会什么<br>
+        3. auch „offene Zeiten“ im Lernplan lassen, Aktivitäten wie „Freunde treffen“ und „Sport“ notieren 在学习计划里留「开放时间」，把「见朋友」「运动」也写进去<br>
+        4. tief durchatmen 深呼吸<br>
+        5. freundlich mit dem Prüfer oder der Prüferin reden 友善地和考官交谈<br>
+        6. von deiner Nervosität erzählen 说说自己的紧张<br>
+        7. eine lange Pause und etwas ganz anderes nach der Arbeit machen 下班后长休息，做点完全不同的事<br>
+        8. einen Tag pro Woche freimachen 每周空出一天<br>
+        9. viel trinken (Mineralwasser mit Zitrone) 多喝水（加柠檬的矿泉水）<br>
+        10. regelmäßig essen, aber kleine Portionen und keine fetten Sachen 规律饮食，但少食多餐、不吃油腻食物
+        </p>
+        <p style="margin-top:8px">给建议的两种说法（课本 S. 93 语法框）：<b>Konjunktiv II</b> —— Du <b>solltest</b> Pausen machen. / Man <b>sollte</b> Freizeit einplanen. 也可以用<b>祈使句</b>：Mach mal Pause! Trink viel Wasser! 详见本章 kurz und klar 板块。</p></div></div>
+    </article>
+<article class="card" id="lesen04">
+      <span class="badge">课本 S. 94 · 练习 6b</span>
+      <h3 class="ctitle">Mit Sprache arbeiten: Sprachencafé</h3>
+      <p class="csub">„Mit Sprache arbeiten“（用语言工作）—— 一篇介绍语言咖啡馆的短文。读完做判断正误：有两道题专门考你读没读仔细。</p>
+      <p class="otext"><span class="who">课本原文（S. 94）：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es ist toll, dass es jetzt wieder ein Sprachencafé gibt.<span class="zh">太好了，现在又有语言咖啡馆了。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sprachencafé bedeutet: Man trifft sich mit anderen Leuten, trinkt einen Kaffee oder ein Bier und spricht in einer Fremdsprache miteinander.<span class="zh">语言咖啡馆的意思是：大家聚在一起，喝咖啡或啤酒，用一门外语交谈。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Treffen finden immer im kleinen Café bei der Sprachschule statt.<span class="zh">聚会总是在语言学校旁边的小咖啡馆举行。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Sprachschule hat das Café vor zwei Jahren gegründet.<span class="zh">这家咖啡馆是语言学校两年前创办的。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Letztes Jahr hat das Projekt eine Pause gemacht, aber jetzt soll es wieder losgehen.<span class="zh">去年项目暂停了一年，但现在要重新开始了。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Schöne daran ist, dass man hier auch andere Sprachen sprechen kann: Englisch, Deutsch, Chinesisch, Arabisch und sogar Tschechisch.<span class="zh">好就好在，这里还能说其他语言：英语、德语、中文、阿拉伯语，甚至捷克语。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>„Das Sprachencafé ist der perfekte Ort, um Sprachen zu üben und Freunde zu finden“ – das steht auf der Internetseite von der Sprachschule.<span class="zh">「语言咖啡馆是练语言、交朋友的完美场所」——这是语言学校网站上写的话。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Leute, die ins Sprachencafé kommen, sind nett und aufgeschlossen.<span class="zh">来语言咖啡馆的人都很友善、开放。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>„Hier sind alle sehr interessiert und geduldig“, sagt Fatma (24) aus der Türkei, die seit ein paar Monaten regelmäßig teilnimmt.<span class="zh">「这里的人都很有兴趣、很有耐心」，24 岁的 Fatma（来自土耳其）说，她几个月来一直定期参加。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Andere Treffen sind nur für Anfänger, aber hier üben alle zusammen.<span class="zh">其他聚会只面向初学者，但这里所有人一起练。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen04_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das nächste Treffen findet am 14. November um 19:30 Uhr statt.<span class="zh">下一次聚会是 11 月 14 日 19:30。</span></span>
+</p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen04_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen04_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：女声朗读；整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇在原版录音中没有对应音轨。</p>
+      <div class="quiz"><div class="qhead">✏️ 练习 6b · Lesen Sie den Text und kreuzen Sie an: richtig oder falsch? 读短文，判断正误</div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">1. Das Sprachencafé gibt es seit zwei Jahren.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Die Sprachschule hat das Café vor zwei Jahren gegründet.“</span> 解析：两年前创办，所以「已经存在两年了」正确。注意它去年暂停过一年，但「存在」的时间还是两年。（官方答案 6b：1 richtig）</div>
+        </div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">2. Die Treffen finden im Sprachencafé statt.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Die Treffen finden immer im kleinen Café bei der Sprachschule statt.“</span> 解析：聚会地点是语言学校旁边的小咖啡馆——这正是易混点：„Sprachencafé“ 是聚会的名字，不是这家咖啡馆的名字。（官方答案 6b：2 falsch）</div>
+        </div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">3. Das Sprachencafé findet nur auf Deutsch statt.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„… man hier auch andere Sprachen sprechen kann: Englisch, Deutsch, Chinesisch, Arabisch und sogar Tschechisch.“</span> 解析：不止德语，还能说英语、中文、阿拉伯语甚至捷克语。（官方答案 6b：3 falsch）</div>
+        </div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">4. Es gibt Treffen nur für Anfänger.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Andere Treffen sind nur für Anfänger, aber hier üben alle zusammen.“</span> 解析：课文说「其他（别处的）聚会只面向初学者」——所以「有只面向初学者的聚会」这个说法本身正确，别被 „aber hier“ 迷惑。（官方答案 6b：4 richtig）</div>
+        </div>
+</div>
+      <button class="detail-toggle">重点词汇 · 核心句式（点开）</button>
+      <div class="detail"><h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">die Fremdsprache, -n</td><td>名词（阴性）</td><td>外语</td><td>in einer Fremdsprache sprechen</td></tr><tr><td class="de">stattfinden</td><td>动词</td><td>举行、发生</td><td>Die Treffen finden … statt.</td></tr><tr><td class="de">gründen</td><td>动词</td><td>创办</td><td>hat das Café gegründet</td></tr><tr><td class="de">aufgeschlossen</td><td>形容词</td><td>开放的、开明的</td><td>nett und aufgeschlossen</td></tr><tr><td class="de">geduldig</td><td>形容词</td><td>有耐心的</td><td>interessiert und geduldig</td></tr><tr><td class="de">regelmäßig</td><td>副词</td><td>定期地</td><td>regelmäßig teilnimmt</td></tr><tr><td class="de">der Anfänger, –</td><td>名词（阳性）</td><td>初学者</td><td>nur für Anfänger</td></tr><tr><td class="de">teilnehmen (an + Dat.)</td><td>动词</td><td>参加</td><td>sie nimmt regelmäßig teil</td></tr></table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Sprachencafé bedeutet: …</div><div class="pzh">语言咖啡馆的意思是：……（解释一个概念时用）</div></div><div class="pat"><div class="pde">Das Schöne daran ist, dass …</div><div class="pzh">好就好在……（例句：Das Schöne daran ist, dass man Freunde findet.）</div></div><div class="pat"><div class="pde">… ist der perfekte Ort, um … zu üben.</div><div class="pzh">……是练习……的完美场所（例句：Das Café ist der perfekte Ort, um Deutsch zu üben.）</div></div></div>
+    </article>
+<article class="card" id="lesen05">
+      <span class="badge">课本 S. 96–97 · 练习 8a / 9a</span>
+      <h3 class="ctitle">Nachbarn für Nachbarn —— 邻里互助广告</h3>
+      <p class="csub">„Nachbarn für Nachbarn“（邻居帮邻居）—— 一则免费互助的小广告。先看 S. 96 的三张照片想一想，再读广告、做练习 9a 的看图配句。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s96-schach.jpg" alt="课本照片：下棋"><figcaption>下棋 · Schach spielen</figcaption></figure>
+        <figure><img src="assets/kb-s96-essen.jpg" alt="课本照片：一起做饭吃饭"><figcaption>一起做饭、吃饭 · zusammen kochen und essen</figcaption></figure>
+        <figure><img src="assets/kb-s96-repair.jpg" alt="课本照片：一起修东西"><figcaption>一起修东西 · zusammen etwas reparieren</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 96 练习 8a 的三张照片（先想一想：和邻居一起可以做哪些事？）。下面的练习 9a 四张配图（S. 97）也已高清重绘。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s97-praesent.jpg" alt="课本照片：课堂展示"><figcaption>S. 97 练习 10a/10b 的课堂场景：一位学员在展示（Präsentation）</figcaption></figure>
+      </div>
+      <p class="otext"><span class="who">课本原文（S. 97）：</span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir sind Ihre Nachbarn und wir bieten Hilfe an.<span class="zh">我们是您的邻居，我们来提供帮助。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie brauchen Hilfe beim Einkaufen?<span class="zh">您买东西需要帮忙？</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ihre Kinder brauchen Hilfe bei den Hausaufgaben?<span class="zh">您的孩子做作业需要帮忙？</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ihr Hund braucht Bewegung?<span class="zh">您的狗需要运动？</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kein Problem – wir helfen.<span class="zh">没问题——我们来帮。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Rufen Sie einfach an oder schreiben Sie eine E-Mail.<span class="zh">打个电话或写封邮件就行。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir sind für Sie da – ganz ohne Geld.<span class="zh">我们随时为您服务——完全免费。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_Lesen05_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie müssen nur nett zu uns sein.<span class="zh">您只要对我们友善就好。</span></span>
+</p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap08_Lesen05_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap08_Lesen05_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：女声朗读；整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇在原版录音中没有对应音轨。</p>
+      <div class="quiz"><div class="qhead">✏️ 练习 9a · Sehen Sie die Bilder an und ordnen Sie die Sätze zu. 看图，把句子配给图片（双语场景描述）</div>
+<div class="qitem" data-answer="die Einkäufe für eine Nachbarin tragen">
+          <div class="qstem">图片 A：一位年轻人帮老太太拎着两大袋东西上楼。</div>
+          <div class="opts"><button data-val="einen Brief für einen Nachbarn schreiben">帮邻居写一封信</button><button data-val="ein Möbelstück zusammen aufbauen">一起组装一件家具</button><button data-val="mit einer Nachbarin Gassi gehen">陪一位邻居遛狗</button><button data-val="den Nachbarn Musik vorspielen">给邻居演奏音乐</button><button data-val="die Einkäufe für eine Nachbarin tragen">帮一位邻居提购物袋</button><button data-val="für den Nachbarn einkaufen gehen">替邻居去买东西</button><button data-val="einer Nachbarin beim Einkaufen helfen">陪一位邻居购物</button><button data-val="mit den Nachbarn plaudern">和邻居们聊天</button><button data-val="die Nachbarn vom Flughafen abholen">去机场接邻居</button><button data-val="auf die Kinder von den Nachbarn aufpassen">照看邻居的孩子</button><button data-val="den Nachbarn bei den Hausaufgaben helfen">帮邻居做作业</button><button data-val="mit dem Hund von den Nachbarn Gassi gehen">遛邻居的狗</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Einkäufe für eine Nachbarin tragen。</b><span class="basis">原文依据：课本 S. 97 练习 9a 图片 A（官方答案 9a：A die Einkäufe für eine Nachbarin tragen）。</span> 解析：他拎的是「帮她买好的东西」，动作是 tragen（提、拎），不是 einkaufen gehen（去买）。</div>
+        </div>
+<div class="qitem" data-answer="einer Nachbarin beim Einkaufen helfen">
+          <div class="qstem">图片 B：一个女孩陪一位坐轮椅的邻居在超市里，帮她拿货架上的东西。</div>
+          <div class="opts"><button data-val="einen Brief für einen Nachbarn schreiben">帮邻居写一封信</button><button data-val="ein Möbelstück zusammen aufbauen">一起组装一件家具</button><button data-val="mit einer Nachbarin Gassi gehen">陪一位邻居遛狗</button><button data-val="den Nachbarn Musik vorspielen">给邻居演奏音乐</button><button data-val="die Einkäufe für eine Nachbarin tragen">帮一位邻居提购物袋</button><button data-val="für den Nachbarn einkaufen gehen">替邻居去买东西</button><button data-val="einer Nachbarin beim Einkaufen helfen">陪一位邻居购物</button><button data-val="mit den Nachbarn plaudern">和邻居们聊天</button><button data-val="die Nachbarn vom Flughafen abholen">去机场接邻居</button><button data-val="auf die Kinder von den Nachbarn aufpassen">照看邻居的孩子</button><button data-val="den Nachbarn bei den Hausaufgaben helfen">帮邻居做作业</button><button data-val="mit dem Hund von den Nachbarn Gassi gehen">遛邻居的狗</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：einer Nachbarin beim Einkaufen helfen。</b><span class="basis">原文依据：课本 S. 97 练习 9a 图片 B（官方答案 9a：B einer Nachbarin beim Einkaufen helfen）。</span> 解析：人在超市里陪着买 = beim Einkaufen helfen；für jemanden einkaufen gehen 是「替他去买」，人不用一起去。</div>
+        </div>
+<div class="qitem" data-answer="den Nachbarn bei den Hausaufgaben helfen">
+          <div class="qstem">图片 C：两个女孩坐在沙发上，茶几上放着课本和笔记本，一个在给另一个讲题。</div>
+          <div class="opts"><button data-val="einen Brief für einen Nachbarn schreiben">帮邻居写一封信</button><button data-val="ein Möbelstück zusammen aufbauen">一起组装一件家具</button><button data-val="mit einer Nachbarin Gassi gehen">陪一位邻居遛狗</button><button data-val="den Nachbarn Musik vorspielen">给邻居演奏音乐</button><button data-val="die Einkäufe für eine Nachbarin tragen">帮一位邻居提购物袋</button><button data-val="für den Nachbarn einkaufen gehen">替邻居去买东西</button><button data-val="einer Nachbarin beim Einkaufen helfen">陪一位邻居购物</button><button data-val="mit den Nachbarn plaudern">和邻居们聊天</button><button data-val="die Nachbarn vom Flughafen abholen">去机场接邻居</button><button data-val="auf die Kinder von den Nachbarn aufpassen">照看邻居的孩子</button><button data-val="den Nachbarn bei den Hausaufgaben helfen">帮邻居做作业</button><button data-val="mit dem Hund von den Nachbarn Gassi gehen">遛邻居的狗</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：den Nachbarn bei den Hausaufgaben helfen。</b><span class="basis">原文依据：课本 S. 97 练习 9a 图片 C（官方答案 9a：C den Nachbarn bei den Hausaufgaben helfen）。</span> 解析：课本、笔记本、讲题——是 Hausaufgaben。注意官方答案里这句的 Nachbarn 按复数理解（den Nachbarn = 复数与格）。</div>
+        </div>
+<div class="qitem" data-answer="mit dem Hund von den Nachbarn Gassi gehen">
+          <div class="qstem">图片 D：一个年轻人牵着一条小狗在公园的小路上散步。</div>
+          <div class="opts"><button data-val="einen Brief für einen Nachbarn schreiben">帮邻居写一封信</button><button data-val="ein Möbelstück zusammen aufbauen">一起组装一件家具</button><button data-val="mit einer Nachbarin Gassi gehen">陪一位邻居遛狗</button><button data-val="den Nachbarn Musik vorspielen">给邻居演奏音乐</button><button data-val="die Einkäufe für eine Nachbarin tragen">帮一位邻居提购物袋</button><button data-val="für den Nachbarn einkaufen gehen">替邻居去买东西</button><button data-val="einer Nachbarin beim Einkaufen helfen">陪一位邻居购物</button><button data-val="mit den Nachbarn plaudern">和邻居们聊天</button><button data-val="die Nachbarn vom Flughafen abholen">去机场接邻居</button><button data-val="auf die Kinder von den Nachbarn aufpassen">照看邻居的孩子</button><button data-val="den Nachbarn bei den Hausaufgaben helfen">帮邻居做作业</button><button data-val="mit dem Hund von den Nachbarn Gassi gehen">遛邻居的狗</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit dem Hund von den Nachbarn Gassi gehen。</b><span class="basis">原文依据：课本 S. 97 练习 9a 图片 D（官方答案 9a：D mit dem Hund von den Nachbarn Gassi gehen）。</span> 解析：牵着的是「邻居的狗」；另一个选项 „mit einer Nachbarin Gassi gehen“ 是陪邻居本人遛弯，狗不是主角。</div>
+        </div>
+</div>
+      <button class="detail-toggle">重点词汇 · 核心句式（点开）</button>
+      <div class="detail"><h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">der Nachbar, -n / die Nachbarin, -nen</td><td>名词</td><td>邻居（男/女）</td><td>Wir sind Ihre Nachbarn.</td></tr><tr><td class="de">anbieten (bot an, angeboten)</td><td>动词</td><td>提供</td><td>wir bieten Hilfe an</td></tr><tr><td class="de">die Hausaufgaben (Pl.)</td><td>名词（复数）</td><td>家庭作业</td><td>Hilfe bei den Hausaufgaben</td></tr><tr><td class="de">die Bewegung</td><td>名词（阴性）</td><td>运动、活动</td><td>Ihr Hund braucht Bewegung.</td></tr><tr><td class="de">Gassi gehen</td><td>短语</td><td>遛狗</td><td>mit dem Hund Gassi gehen</td></tr><tr><td class="de">aufpassen (auf + Akk.)</td><td>动词</td><td>照看</td><td>auf die Kinder aufpassen</td></tr><tr><td class="de">abholen</td><td>动词</td><td>去接（人）</td><td>die Nachbarn vom Flughafen abholen</td></tr><tr><td class="de">plaudern</td><td>动词</td><td>闲聊</td><td>mit den Nachbarn plaudern</td></tr></table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Sie brauchen Hilfe beim …?</div><div class="pzh">您在……方面需要帮忙吗？（例句：Sie brauchen Hilfe beim Einkaufen?）</div></div><div class="pat"><div class="pde">Kein Problem – wir helfen.</div><div class="pzh">没问题——我们来帮。（例句：Du brauchst Hilfe? Kein Problem – wir helfen.）</div></div><div class="pat"><div class="pde">Wir sind für Sie da – ganz ohne Geld.</div><div class="pzh">我们随时为您服务——完全免费。</div></div></div>
+    </article>
+<article class="card" id="kuk">
+      <span class="badge">课本 S. 99 · kurz und klar</span>
+      <h3 class="ctitle">kurz und klar · 重点句型与语法总结</h3>
+      <p class="csub">本章收尾板块：学习方法、学习经历、学习问题三组重点句，外加三块语法——完成时 haben/sein、连词 weil/denn、用 sollte 给建议。每句可点读（合成音频）。</p>
+      <h4><span class="dot"></span>Sätze · So lernen Sie am besten: 学习方法</h4><p class="otext"><span class="who"></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe das Sprachenlernen immer geliebt.<span class="zh">我一直很喜欢学语言。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Morgens lerne ich am besten.<span class="zh">我早上学得最好。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich lerne gern mit Musik.<span class="zh">我喜欢听着音乐学。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich lerne lieber allein.<span class="zh">我更喜欢一个人学。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich lerne am liebsten mit anderen zusammen.<span class="zh">我最喜欢和别人一起学。</span></span>
+</p><h4><span class="dot"></span>Sätze · Das ist meine Lernbiografie: 我的学习经历</h4><p class="otext"><span class="who"></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In der Schule habe ich Englisch gelernt.<span class="zh">我在学校学过英语。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Später habe ich dann Deutsch gelernt.<span class="zh">后来我学了德语。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In meiner Kindheit habe ich Geige gespielt.<span class="zh">我小时候拉过小提琴。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Früher habe ich viel Sport gemacht.<span class="zh">我以前经常运动。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Heute mache ich Yoga.<span class="zh">现在我练瑜伽。</span></span>
+</p><h4><span class="dot"></span>Sätze · Probleme beim Lernen: 学习中的问题</h4><p class="otext"><span class="who"></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich kann mir die Wörter nicht merken.<span class="zh">单词我记不住。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich vergesse alles schnell.<span class="zh">我什么都忘得快。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich kann mich nicht gut konzentrieren.<span class="zh">我没法好好集中注意力。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe immer Angst vor Fehlern.<span class="zh">我总是怕犯错。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mir ist alles zu viel.<span class="zh">事情太多了，我应付不过来。</span></span>
+</p><h4><span class="dot"></span>Grammatik · Perfekt mit haben oder sein （完成时助动词 haben 还是 sein）</h4><p class="otext"><span class="who"></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe viel gelernt.<span class="zh">我学了很多。（haben + 过去分词）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin gestern nach Berlin gefahren.<span class="zh">我昨天去了柏林。（位移 → sein）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin zu Hause geblieben.<span class="zh">我待在家里了。（bleiben → sein）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Zug ist schon abgefahren.<span class="zh">火车已经开走了。（出发 → sein）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe den Text gelesen.<span class="zh">我读了这篇课文。（haben）</span></span>
+</p><p style="margin:6px 0 14px">完成时 = haben/sein（现在时）+ 过去分词。绝大多数动词用 haben；表示<b>位移</b>（gehen, fahren, kommen …）或<b>状态变化</b>（aufwachen, sterben …）以及 sein、bleiben 用 sein。本章论坛里到处都是：Ich habe Gitarre spielen gelernt. / Ich habe ein Instrument gekauft. / Ich bin pensioniert.（sein 本身）</p><h4><span class="dot"></span>Grammatik · Konjunktionen: weil und denn （连词 weil 和 denn）</h4><p class="otext"><span class="who"></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.<span class="zh">我学德语，因为我想在德国工作。（weil：动词放句尾）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich lerne Deutsch, denn ich möchte in Deutschland arbeiten.<span class="zh">我学德语，因为我想在德国工作。（denn：正常语序）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich übe jeden Tag, weil ich die Prüfung schaffen möchte.<span class="zh">我每天练习，因为我想通过考试。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich übe jeden Tag, denn die Prüfung ist wichtig.<span class="zh">我每天练习，因为考试很重要。</span></span>
+</p><p style="margin:6px 0 14px">weil 和 denn 都表示「因为」，意思相同，语序不同：<b>weil</b> 引导的从句里变位动词放<b>句尾</b>；<b>denn</b> 后面是<b>正常语序</b>（动词在第二位）。课本原文对照：Karl 说 „…, weil es notwendig war.“（war 在句尾）；又说 „…, denn ich bin pensioniert.“（bin 在第二位）。</p><h4><span class="dot"></span>Grammatik · Ratschläge geben: Konjunktiv II von sollen （用 sollen 的第二虚拟式给建议）</h4><p class="otext"><span class="who"></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du solltest mehr Pausen machen.<span class="zh">你应该多休息。（对一个人）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ihr solltet mehr Pausen machen.<span class="zh">你们应该多休息。（对多个人）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man sollte Freizeit einplanen.<span class="zh">应该把休闲时间计划进去。（man = 人们）</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du solltest nicht deine ganze Zeit verplanen.<span class="zh">你不该把时间全排满。</span></span>
+ <span class="sent"><button class="sentplay" data-src="audio/sent/Kap08_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man sollte auch viel trinken.<span class="zh">还应该多喝水。</span></span>
+</p><p style="margin:6px 0 14px">sollen 的 Konjunktiv II 是 <b>sollte-</b>（du solltest, ihr solltet, man sollte），语气比 „Du musst …“ 委婉，是给建议的标准说法。也可以用祈使句给建议：Mach mal Pause! Trink viel Wasser! Lass offene Zeiten in deinem Plan!</p>
+    </article>
+<h2 class="sec"><span class="no">Hören</span>听力精讲</h2>
+<article class="card" id="hoeren01">
+      <span class="badge">课本 S. 90–91 · 练习 1c · 原版音频 2.10–2.12</span>
+      <h3 class="ctitle">Hören 1 · Finn, Miriam und Moritz stellen sich vor</h3>
+      <p class="csub">Lesen01 里 A–C 三张照片的主人公来了：Finn Steger、Miriam Polat、Moritz Ambach 各介绍自己在学什么。先听，再做练习 1c 的填空（课本原题）。</p>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.10 · Finn Steger</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-10_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.11 · Miriam Polat</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-11_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.12 · Moritz Ambach</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-12_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 1c · Hören Sie und ergänzen Sie. 听录音，补全句子（课本原题）</div>
+        <p class="qitem">1. Finn Steger: Ich möchte gern mal <span class="uline"></span> können.</p>
+        <p class="qitem">2. Miriam Polat: Ich spreche <span class="uline"></span> und <span class="uline"></span>.</p>
+        <p class="qitem">3. Moritz Ambach: Ich habe in der Schule <span class="uline"></span> und <span class="uline"></span> gelernt.</p>
+        <button class="detail-toggle">👀 看答案与解析（官方 Lösungen 1c + 听力原文）</button>
+      <div class="detail"><p style="line-height:2">
+        1. Finn Steger: Ich möchte gern mal <b>Chinesisch</b> können.<br>
+        2. Miriam Polat: Ich spreche <b>Deutsch</b> und <b>Türkisch</b>.<br>
+        3. Moritz Ambach: Ich habe in der Schule <b>Englisch</b> und <b>Spanisch</b> gelernt.</p>
+        <p style="margin-top:8px"><b>听力原文（Transkript）：</b></p>
+        <p style="line-height:1.95"><b>2.10 Finn Steger:</b> „Chinesisch ist eine tolle Sprache, finde ich. Die Zeichen sind so interessant, so anders. Ja, Chinesisch möchte ich gern mal können.“<br>
+        <b>2.11 Miriam Polat:</b> „Ich spreche Deutsch und Türkisch. Und jetzt will ich mein Englisch verbessern, weil ich es für meinen Job brauche. Ich lerne einmal pro Woche am Abend in einem Kurs.“<br>
+        <b>2.12 Moritz Ambach:</b> „Ich habe in der Schule Englisch und Spanisch gelernt, aber Chinesisch ist viel interessanter, finde ich. Ich habe ein Praktikum in China gemacht und jetzt mache ich einen Chinesisch-Kurs, weil ich die Sprache so spannend finde.“</p>
+        <p style="margin-top:8px">解析：三题都直接来自原文第一句，别被后面的补充信息绕晕。Moritz 的黑板照片（Lesen01）写的正是 „你好吗？“——他学的中文派上用场了。</p></div>
+      </div>
+    </article>
+<article class="card" id="hoeren02">
+      <span class="badge">课本 S. 93 · 练习 5 · 原版音频 2.13</span>
+      <h3 class="ctitle">Hören 2 · Interview mit einem Lerncoach</h3>
+      <p class="csub">„Ratschläge geben“ —— 电台采访一位学习教练（Lerncoach）。先做 5a 的听前猜测，再听 2.13 做 5b。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5a · Was meinen Sie? Hören Sie das Interview gleich … 您先猜一猜（听前）</div>
+        <p style="margin-top:10px;line-height:1.9">Was sagt der Lerncoach? Kreuzen Sie an. 教练会说什么？先凭直觉选，听完在 5b 里核对。</p>
+      </div>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.13 · Interview mit einem Lerncoach</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-13_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz"><div class="qhead">✏️ 练习 5b · Hören Sie das Interview und kreuzen Sie an. 听采访，选择教练说过的话</div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">a) Man sollte nie allein lernen.</div>
+          <div class="opts"><button data-val="richtig">hat er gesagt</button><button data-val="falsch">hat er nicht gesagt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：他没说。</b><span class="basis">原文依据：„Beim Sprachenlernen sollte man auch mit anderen zusammen lernen … Aber man kann natürlich auch allein lernen.“</span> 解析：他说可以和别人一起学，但一个人学当然也可以——„nie allein“ 是把话说反了。（官方答案 5b：a ✗）</div>
+        </div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">b) Man sollte die Sprache jeden Tag hören.</div>
+          <div class="opts"><button data-val="richtig">hat er gesagt</button><button data-val="falsch">hat er nicht gesagt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：他说了。</b><span class="basis">原文依据：„Wichtig ist, dass man die Sprache jeden Tag hört, also zum Beispiel Radio oder Podcasts.“</span> 解析：每天听——广播、播客都行。（官方答案 5b：b ✓）</div>
+        </div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">c) Man sollte zu Hause immer Deutsch sprechen.</div>
+          <div class="opts"><button data-val="richtig">hat er gesagt</button><button data-val="falsch">hat er nicht gesagt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：他没说。</b><span class="basis">原文依据：„Man muss nicht perfekt sein.“ 教练通篇没有要求在家里一直说德语。</span> 解析：这是中国学生常听到的说法，但不是这位教练的建议，别把愿望当原文。（官方答案 5b：c ✗）</div>
+        </div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">d) Man sollte keine Angst vor Fehlern haben.</div>
+          <div class="opts"><button data-val="richtig">hat er gesagt</button><button data-val="falsch">hat er nicht gesagt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：他说了。</b><span class="basis">原文依据：„… dass man keine Angst vor Fehlern hat. Man muss nicht perfekt sein.“</span> 解析：不要怕犯错、不必完美——和 Lesen03 里 ka_otin13 的回复完全呼应。（官方答案 5b：d ✓）</div>
+        </div>
+</div>
+    </article>
+<article class="card" id="hoeren03">
+      <span class="badge">课本 S. 94–95 · 练习 7a / 7c · 原版音频 2.14</span>
+      <h3 class="ctitle">Hören 3 · Radiosendung „Sprachen lernen – aber wie?“</h3>
+      <p class="csub">一档广播节目：Tom 和 Carina 怎么做语言练习？先听做 7a（判断正误），第二遍听做 7c（谁说什么）。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s94-tom.jpg" alt="课本照片：Tom"><figcaption>Tom</figcaption></figure>
+        <figure><img src="assets/kb-s94-carina.jpg" alt="课本照片：Carina"><figcaption>Carina</figcaption></figure>
+        <figure><img src="assets/kb-s94-duda.jpg" alt="课本照片：Moderatorin Frau Duda"><figcaption>Moderatorin: Frau Duda</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 94 的三位出场人物。</p>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.14 · Radiosendung</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-14_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz"><div class="qhead">✏️ 练习 7a · Hören Sie die Radiosendung. Sind die Aussagen richtig oder falsch? 听节目，判断正误</div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">1. Carina möchte in einem Jahr eine Prüfung machen.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Ich mache in ein paar Wochen meine B1-Prüfung.“</span> 解析：是「几周后」考 B1，不是「一年后」。（官方答案 7a：1 falsch）</div>
+        </div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">2. Carina hört viel Radio auf Deutsch.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：Tom 说：„Ich höre auch oft Radio auf Deutsch.“ Carina 说的是看电视剧：„Ich sehe oft Serien auf Deutsch.“</span> 解析：听广播的是 Tom，这题把两个人的方法对调了。（官方答案 7a：2 falsch）</div>
+        </div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">3. Tom möchte eine Weltreise machen.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Nächstes Jahr möchte ich eine Weltreise machen.“</span> 解析：环球旅行，所以他要多学几门语言。（官方答案 7a：3 richtig）</div>
+        </div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">4. Tom lernt gern allein.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„… aber allein lernen finde ich langweilig. Ich lerne lieber mit anderen zusammen.“</span> 解析：他觉得一个人学无聊，喜欢和别人一起学。（官方答案 7a：4 falsch）</div>
+        </div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">5. Carina lernt am liebsten in der Gruppe.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Und ich lerne am liebsten allein.“</span> 解析：Carina 最喜欢一个人学——和 Tom 正好相反，这一组对比是本课重点。（官方答案 7a：5 falsch）</div>
+        </div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">6. Tom und Carina hören beide gern Musik.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：Tom：„Und ich höre auch gern Musik.“ Carina：„Ja, klar, Musik höre ich auch gern.“</span> 解析：这是两人唯一的共同爱好。（官方答案 7a：6 richtig）</div>
+        </div>
+</div>
+      <div class="quiz"><div class="qhead">✏️ 练习 7c · Hören Sie noch einmal. Wer sagt was? 再听一遍：这句话是谁说的？</div>
+<div class="qitem" data-answer="Carina">
+          <div class="qstem">„Ich sehe oft Serien auf Deutsch.“</div>
+          <div class="opts"><button data-val="Tom">Tom</button><button data-val="Carina">Carina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Carina。</b><span class="basis">原文依据：„Ich sehe oft Serien auf Deutsch.“（Carina 在节目中的原话）</span> 解析：看剧学德语是 Carina 的方法。</div>
+        </div>
+<div class="qitem" data-answer="Tom">
+          <div class="qstem">„Ich höre oft Radio auf Deutsch.“</div>
+          <div class="opts"><button data-val="Tom">Tom</button><button data-val="Carina">Carina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Tom。</b><span class="basis">原文依据：„Ich höre auch oft Radio auf Deutsch.“（Tom 的原话）</span> 解析：和上一题对照记：Carina 看剧，Tom 听广播。</div>
+        </div>
+<div class="qitem" data-answer="Tom">
+          <div class="qstem">„Ich lerne lieber mit anderen zusammen.“</div>
+          <div class="opts"><button data-val="Tom">Tom</button><button data-val="Carina">Carina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Tom。</b><span class="basis">原文依据：„Ich lerne lieber mit anderen zusammen.“（Tom）</span> 解析：比较级 lieber + mit anderen —— 对照 Carina 的 am liebsten allein。</div>
+        </div>
+<div class="qitem" data-answer="Carina">
+          <div class="qstem">„Ich lerne am liebsten allein.“</div>
+          <div class="opts"><button data-val="Tom">Tom</button><button data-val="Carina">Carina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Carina。</b><span class="basis">原文依据：„Und ich lerne am liebsten allein.“（Carina）</span> 解析：最高级 am liebsten。这组对照正是 kurz und klar 里 gern–lieber–am liebsten 的原型。</div>
+        </div>
+</div>
+    </article>
+<article class="card" id="hoeren04">
+      <span class="badge">课本 S. 95 · 练习 8a / 8c · 原版音频 2.15 / 2.16</span>
+      <h3 class="ctitle">Hören 4 · Nachbarn: Was kann man zusammen machen?</h3>
+      <p class="csub">„Mit Nachbarn etwas unternehmen“ —— 先听 8a 的简短对话做判断，再听 8c 的完整版找细节。</p>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.15 · Übung 8a</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-15_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz"><div class="qhead">✏️ 练习 8a · Hören Sie und kreuzen Sie an: richtig oder falsch? 听对话，判断正误</div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">1. Die Nachbarn möchten zusammen Schach spielen.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Können wir nicht mal zusammen Schach spielen? – Ja, klar, gern.“</span> 解析：提议下棋，对方欣然同意。（官方答案 8a：1 richtig；对照 S. 96 第一张照片）</div>
+        </div>
+<div class="qitem" data-answer="falsch">
+          <div class="qstem">2. Die Nachbarn möchten zusammen einen Kuchen backen.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Hast du am Samstag Zeit? Da können wir einen Kuchen essen. – Ja, sehr gern. Und ich bringe einen Salat mit.“</span> 解析：是「一起吃蛋糕」，不是「一起烤蛋糕」——essen 和 backen 别听混。（官方答案 8a：2 falsch）</div>
+        </div>
+<div class="qitem" data-answer="richtig">
+          <div class="qstem">3. Die Nachbarn möchten zusammen einen Film sehen.</div>
+          <div class="opts"><button data-val="richtig">richtig</button><button data-val="falsch">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Wir können auch zusammen einen Film sehen. – Sehr gern!“</span> 解析：一起看电影，说话人还说这主意更好（„Das ist eine noch bessere Idee“）。（官方答案 8a：3 richtig）</div>
+        </div>
+</div>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.16 · Übung 8c（完整版对话）</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-16_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz"><div class="qhead">✏️ 练习 8c · Hören Sie das Gespräch in 8a noch einmal (längere Version). Was ist richtig? 听完整版，选正确答案</div>
+<div class="qitem" data-answer="allein zu Hause">
+          <div class="qstem">1. Die Frau ist oft …</div>
+          <div class="opts"><button data-val="allein zu Hause">allein zu Hause</button><button data-val="mit ihren Freunden zusammen">mit ihren Freunden zusammen</button><button data-val="auf Partys">auf Partys</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：allein zu Hause。</b><span class="basis">原文依据：„Ich bin neu hier und oft allein zu Hause.“</span> 解析：她刚搬来，常常一个人在家。（官方答案 8c：1 allein zu Hause）</div>
+        </div>
+<div class="qitem" data-answer="andere Leute kennenlernen">
+          <div class="qstem">2. Der Mann möchte …</div>
+          <div class="opts"><button data-val="nicht allein sein">nicht allein sein</button><button data-val="andere Leute kennenlernen">andere Leute kennenlernen</button><button data-val="gern mit der Frau zusammen sein">gern mit der Frau zusammen sein</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：andere Leute kennenlernen。</b><span class="basis">原文依据：„Ich möchte andere Leute kennenlernen.“</span> 解析：注意和第 1 题对照：女方说自己常独自在家，男方明确说的愿望是「认识其他人」。（官方答案 8c：2 andere Leute kennenlernen）</div>
+        </div>
+<div class="qitem" data-answer="ein Picknick">
+          <div class="qstem">3. Die beiden machen am Samstag …</div>
+          <div class="opts"><button data-val="einen Ausflug">einen Ausflug</button><button data-val="eine Party">eine Party</button><button data-val="ein Picknick">ein Picknick</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ein Picknick。</b><span class="basis">原文依据：„Am Samstag machen wir ein Picknick.“</span> 解析：周六野餐，她带沙拉（„ich bringe einen Salat mit“）。（官方答案 8c：3 ein Picknick）</div>
+        </div>
+</div>
+    </article>
+<article class="card" id="hoeren05">
+      <span class="badge">课本 S. 97 · 练习 9d · 原版音频 2.17</span>
+      <h3 class="ctitle">Hören 5 · Gespräch: Hilfe von den Nachbarn</h3>
+      <p class="csub">读完 Lesen05 的互助广告，再听这通电话：打电话来的人需要什么帮助？</p>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.17 · Telefongespräch</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-17_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz"><div class="qhead">✏️ 练习 9d · Hören Sie das Gespräch. Welche Hilfe braucht die Frau? 听对话：她需要什么帮助？</div>
+<div class="qitem" data-answer="sie keine Zeit für ihren Hund hat">
+          <div class="qstem">Die Frau braucht Hilfe, weil …</div>
+          <div class="opts"><button data-val="sie die Einkäufe nicht tragen kann">sie die Einkäufe nicht tragen kann</button><button data-val="sie keine Zeit für ihren Hund hat">sie keine Zeit für ihren Hund hat</button><button data-val="sie am Wochenende nicht zu Hause ist">sie am Wochenende nicht zu Hause ist</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：sie keine Zeit für ihren Hund hat。</b><span class="basis">原文依据：„Ich muss am Wochenende arbeiten und habe keine Zeit für meinen Hund. Können Sie mit ihm Gassi gehen?“</span> 解析：周末要上班，没时间照顾狗，请邻居帮忙遛狗——正好对上 Lesen05 图片 D 的 „mit dem Hund von den Nachbarn Gassi gehen“。（官方答案 9d）</p><p style="margin-top:8px"><b>听力原文（Transkript 2.17）：</b> „Guten Tag, hier ist „Nachbarn für Nachbarn“. Was kann ich für Sie tun? – Guten Tag, ich habe Ihre Anzeige gelesen. Ich muss am Wochenende arbeiten und habe keine Zeit für meinen Hund. Können Sie mit ihm Gassi gehen? – Ja, natürlich. Das machen wir gern.“</p></div>
+        </div>
+</div>
+    </article>
+<article class="card" id="hoeren06">
+      <span class="badge">课本 S. 97 · 练习 10a / 10b · 原版音频 2.18</span>
+      <h3 class="ctitle">Hören 6 · Eine Präsentation halten</h3>
+      <p class="csub">„Eine Präsentation halten“（做展示）—— 听一位学员的课堂展示，按课本的阶段框（10a）听结构，再回答 10b 的问题。</p>
+      <p class="track-label" style="font-weight:800;margin:16px 0 2px;color:var(--green-deep)">🎵 2.18 · Präsentation</p><audio class="orig" controls preload="metadata" src="audio/Kap08_Audio_2-18_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 10a · In welcher Reihenfolge hören Sie die Phasen? 展示的阶段顺序（课本原题）</div>
+        <p style="margin-top:10px;line-height:2">课本给了五个阶段框，听的时候标出先后顺序：</p>
+        <p class="qitem">a) ein Beispiel nennen <span class="uline" style="min-width:44px"></span></p>
+        <p class="qitem">b) das Thema nennen <span class="uline" style="min-width:44px"></span></p>
+        <p class="qitem">c) sich vorstellen <span class="uline" style="min-width:44px"></span></p>
+        <p class="qitem">d) Fragen beantworten <span class="uline" style="min-width:44px"></span></p>
+        <p class="qitem">e) die Präsentation beenden <span class="uline" style="min-width:44px"></span></p>
+        <button class="detail-toggle">👀 看答案与解析（据听力原文 2.18 与课本阶段框整理）</button>
+      <div class="detail"><p style="line-height:2">
+        顺序：<b>1 = c) sich vorstellen</b>（„Guten Tag, mein Name ist Aylin Demir.“）→ <b>2 = b) das Thema nennen</b>（„Ich spreche heute über das Sprachenlernen.“）→ <b>3 = a) ein Beispiel nennen</b>（„Zum Beispiel lerne ich am besten mit Musik.“）→ <b>4 = e) die Präsentation beenden</b>（„Vielen Dank für Ihre Aufmerksamkeit.“）→ <b>5 = d) Fragen beantworten</b>（„Haben Sie noch Fragen?“）</p>
+        <p style="margin-top:8px">⚠️ 说明：官方 Lösungen 教师版中<b>没有</b> 10a/10b 的条目，本页答案据<b>听力原文（Transkript 2.18）逐句对应课本 S. 97 的阶段框</b>整理；结尾先致谢、再答问，所以 e 在 d 之前。</p>
+        <p style="margin-top:8px"><b>听力原文（Transkript 2.18）：</b> „Guten Tag, mein Name ist Aylin Demir. Ich spreche heute über das Sprachenlernen. Ich lerne am liebsten allein zu Hause. Zum Beispiel lerne ich am besten mit Musik. Vielen Dank für Ihre Aufmerksamkeit. Haben Sie noch Fragen?“</p></div>
+      </div>
+      <div class="quiz"><div class="qhead">✏️ 练习 10b · Beantworten Sie die Fragen. 回答问题（据听力原文 2.18）</div>
+<div class="qitem" data-answer="allein zu Hause">
+          <div class="qstem">1. Wie lernt die Frau am liebsten?</div>
+          <div class="opts"><button data-val="allein zu Hause">allein zu Hause</button><button data-val="mit anderen zusammen">mit anderen zusammen</button><button data-val="in einem Kurs">in einem Kurs</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：allein zu Hause。</b><span class="basis">原文依据：„Ich lerne am liebsten allein zu Hause.“</span> 解析：最高级 am liebsten + allein——和 Carina 一样是「独学派」。</div>
+        </div>
+<div class="qitem" data-answer="mit Musik lernen">
+          <div class="qstem">2. Was ist ihr Beispiel für gutes Lernen?</div>
+          <div class="opts"><button data-val="mit Musik lernen">mit Musik lernen</button><button data-val="jeden Tag Radio hören">jeden Tag Radio hören</button><button data-val="viele Pausen machen">viele Pausen machen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit Musik lernen。</b><span class="basis">原文依据：„Zum Beispiel lerne ich am besten mit Musik.“</span> 解析：„Zum Beispiel“ 后面就是 10a 里的「举例」阶段。（⚠️ 官方 Lösungen 无 10b 条目，本题答案据 Transkript 2.18。）</div>
+        </div>
+</div>
+    </article>
+<p class="foot">Margitta专研 · Netzwerk neu A2 · Kapitel 8 „Gelernt ist gelernt!" Lesen &amp; Hören 互动精讲 —— 内容依据课本 Netzwerk neu A2（Kursbuch S. 90–99）、官方 Transkript 与 Lösungen；原版音频为课本配套录音，合成朗读已逐处标注。</p>
+</main>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
