@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netzwerk neu A2 · 第 7 章 „Ganz schön mobil“ · Lesen &amp; Hören 精讲</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style></head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a2">A2</span></span>
+    <span class="tag">第 7 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main>
+  <section class="unit-head">
+    <div class="no">KAPITEL 7 · LESEN &amp; HÖREN</div>
+    <h1>Ganz schön mobil</h1>
+    <div class="zh">出行方式真不少 —— 交通 · 问路 · 表达看法</div>
+    <p>紧贴《Netzwerk neu A2》课本第 7 章（书 S. 80–89）：阅读原文逐字录自课本，逐句点译；听力使用<b>出版社原版音频</b>（2.1–2.9），原文默认折叠、做完题再看。阅读朗读为合成音频（已标注）：整篇朗读分常速、慢速两档，每句可点 🔊 逐句点读。每道题的答案都对照官方 Lösungen 并给出原文依据；与官方答案有出入的一处（练习 8b）已在页面上注明。范围说明：S. 88 的 Netzwerk-WG 按惯例不收；S. 74–79 的 Plattform 2 是前面章节的复习板块，不属本章；口语、写作类练习（如 10c、12、13d）不在本页范围。</p>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>篇阅读原文</span></div>
+      <div class="stat"><b>9</b><span>段原版听力</span></div>
+      <div class="stat"><b>49</b><span>道互动小题</span></div>
+      <div class="stat"><b>108</b><span>句逐句点读</span></div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">本章精讲设计</h2>
+  <p class="sec-sub">从读懂、听懂，到自己开口读出来</p>
+  <section class="five">
+    <div class="f"><div class="thumb"><img src="assets/five-1.jpg" alt=""></div><div class="fbody"><h3><span class="num">01</span>原文精读</h3><p>阅读原文与课本逐字一致，保留页码、练习号；点任意一句，中文翻译立刻展开，读不懂的地方不跳过。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-2.jpg" alt=""></div><div class="fbody"><h3><span class="num">02</span>逐句对照</h3><p>每篇阅读、每段听力原文都做成「一句德语 + 一句中文」，先自己读、自己听，再点开核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-3.jpg" alt=""></div><div class="fbody"><h3><span class="num">03</span>整篇朗读 · 逐句点读</h3><p>阅读配合成朗读：整篇常速 / 慢速当听力材料练，每句可点 🔊 只听这一句。听力是原版录音，可用 0.75× 慢速播放。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-4.jpg" alt=""></div><div class="fbody"><h3><span class="num">04</span>原版听力</h3><p>第 7 章 9 段听力全部使用出版社原版 MP3（音频 2.1–2.9），不是合成音冒充原版。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-5.jpg" alt=""></div><div class="fbody"><h3><span class="num">05</span>互动做题 · 答案解析</h3><p>点选即判对错；每题展开「正确答案 + 原文依据 + 中文解析」，干扰项为什么错也讲清楚。</p></div></div>
+  </section>
+
+  <nav class="modnav" id="modnav">
+    <button class="on" data-go="lesen">📖 阅读精讲 Lesen</button>
+    <button data-go="kurzundklar">🧾 句式与语法 kurz und klar</button>
+    <button data-go="hoeren">🎧 听力精讲 Hören</button>
+  </nav>
+
+  <section class="module" id="lesen">
+    <div class="mod-head">
+      <h2>Lesen · 阅读精讲</h2>
+      <p class="meta">共 <b>6 篇</b>阅读原文（课本 S. 80–86）。用法：先自己读一遍 → 点句子看中文 → 听整篇朗读（常速 / 慢速）或逐句点读跟读 → 做互动题 → 展开下方看重点词汇与句式。课本 S. 89 的全章句式与语法总结在阅读之后单独成节。本章六篇阅读经逐篇比对本章 Transkript，均无对应的整篇原版录音，故整篇朗读用合成音频并逐处标注。</p>
+    </div>
+    <div class="cards">
+
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 80 · 练习 1a</span>
+      <h3 class="ctitle">约好去听音乐会（短信 A–D）</h3>
+      <p class="csub">Tamara 和 Leon 的四条短信（按课本原序 A–D 排列）。先读懂每条，再到练习里排出正确顺序。</p>
+      <div class="task"><b>课本任务：</b>Was haben Tamara und Leon vor? Ordnen Sie die Nachrichten in die richtige Reihenfolge.（两人有什么计划？给短信排序。）</div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s80-foto-a.jpg" alt="课本照片 A"><figcaption>Foto A</figcaption></figure><figure><img src="assets/kb-s80-foto-b.jpg" alt="课本照片 B"><figcaption>Foto B</figcaption></figure><figure><img src="assets/kb-s81-foto-c.jpg" alt="课本照片 C"><figcaption>Foto C</figcaption></figure><figure><img src="assets/kb-s81-foto-d.jpg" alt="课本照片 D"><figcaption>Foto D</figcaption></figure><figure><img src="assets/kb-s81-foto-e.jpg" alt="课本照片 E"><figcaption>Foto E</figcaption></figure><figure><img src="assets/kb-s81-foto-f.jpg" alt="课本照片 F"><figcaption>Foto F</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 80–81 的六张照片 A–F，属于练习 1b/1c（在下方 Hören 第一卡里配录音场景 2.1）。</p>
+      <p class="otext"><span class="who">A · Leon：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kein Problem!<span class="zh">没问题！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bin pünktlich, versprochen!<span class="zh">我会准时的，说到做到！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bleibe bis 6 Uhr in der Firma.<span class="zh">我在公司待到6点。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Fahre dann schnell nach Hause, essen und duschen.<span class="zh">然后快速回家，吃饭、洗澡。</span></span>
+      </p>
+      <p class="otext"><span class="who">B · Tamara：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Morgen Abend Konzert in der Philharmonie?<span class="zh">明晚去爱乐音乐厅听音乐会？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kommst du mit?<span class="zh">你一起来吗？</span></span>
+      </p>
+      <p class="otext"><span class="who">C · Tamara：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Habe die Karten.<span class="zh">票我买好了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Treffpunkt morgen 19:15 Uhr vor dem Konzertsaal.<span class="zh">明天19:15在音乐厅门口见。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bitte sei pünktlich!<span class="zh">请一定要准时！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bis dann.<span class="zh">到时候见。</span></span>
+      </p>
+      <p class="otext"><span class="who">D · Leon：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, gerne!<span class="zh">好啊，没问题！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kaufst du die Karten?<span class="zh">你来买票吗？</span></span>
+      </p>
+      <p class="audio-note" style="margin-top:2px">B 条最后的 „LG Tamara“ 是签名：LG = Liebe Grüße（致以亲切的问候），短信里常见的简写。</p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap07_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap07_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇课本无对应原版录音（已逐篇比对本章 Transkript）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 1a · Ordnen Sie die Nachrichten in die richtige Reihenfolge. 给四条短信排序</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Welche Nachricht ist die <b>erste</b>? / 哪条短信是<b>第一条</b>？</div>
+          <div class="opts"><button data-val="A">Nachricht A</button><button data-val="B">Nachricht B</button><button data-val="C">Nachricht C</button><button data-val="D">Nachricht D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据：„Morgen Abend Konzert in der Philharmonie? Kommst du mit? LG Tamara“</span> 解析：Tamara 先发出邀请，Leon 在 D 里答应并反问谁买票，Tamara 在 C 里说票已买好、定下集合时间和地点，最后 Leon 在 A 里保证准时。官方答案：B1, D2, C3, A4。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">2. Welche Nachricht ist die <b>zweite</b>? / 哪条短信是<b>第二条</b>？</div>
+          <div class="opts"><button data-val="A">Nachricht A</button><button data-val="B">Nachricht B</button><button data-val="C">Nachricht C</button><button data-val="D">Nachricht D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D。</b><span class="basis">原文依据：„Ja, gerne! Kaufst du die Karten?“</span> 解析：Leon 先答应（Ja, gerne!），再问 Tamara 是否买票——所以 D 紧跟在邀请 B 后面。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Welche Nachricht ist die <b>dritte</b>? / 哪条短信是<b>第三条</b>？</div>
+          <div class="opts"><button data-val="A">Nachricht A</button><button data-val="B">Nachricht B</button><button data-val="C">Nachricht C</button><button data-val="D">Nachricht D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C。</b><span class="basis">原文依据：„Habe die Karten. Treffpunkt morgen 19:15 Uhr vor dem Konzertsaal.“</span> 解析：C 回答了 D 的问题（票已买好），并给出集合时间和地点，排第三。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Welche Nachricht ist die <b>vierte</b>? / 哪条短信是<b>第四条</b>？</div>
+          <div class="opts"><button data-val="A">Nachricht A</button><button data-val="B">Nachricht B</button><button data-val="C">Nachricht C</button><button data-val="D">Nachricht D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A。</b><span class="basis">原文依据：„Kein Problem! Bin pünktlich, versprochen!“</span> 解析：A 是 Leon 对 C 里 „Bitte sei pünktlich!“ 的回应，是对话的收尾。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Übung 1b: Was ist das Problem auf den Fotos? / 练习 1b：照片里的问题是什么？</div>
+          <div class="opts"><button data-val="A">Leon kommt zu spät, Tamara wartet auf ihn.</button><button data-val="B">Tamara kommt zu spät, Leon wartet auf sie.</button><button data-val="C">Das Konzert ist ausverkauft.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Leon kommt zu spät, Tamara wartet auf ihn。</b><span class="basis">原文依据：Fotos A–F 与练习 1c 的六段录音场景</span> 解析：这是官方 1b 答案。照片里 Tamara 在车站等、打电话，Leon 还堵在车里或往车站赶——迟到的是 Leon。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 短信省略句</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Philharmonie, -n</td><td>名词（阴性）</td><td>爱乐音乐厅</td><td>Konzert in der Philharmonie</td></tr><tr><td class="de">der Konzertsaal, -säle</td><td>名词（阳性）</td><td>音乐厅（大厅）</td><td>vor dem Konzertsaal</td></tr><tr><td class="de">der Treffpunkt, -e</td><td>名词（阳性）</td><td>集合地点</td><td>Treffpunkt morgen 19:15 Uhr</td></tr><tr><td class="de">pünktlich</td><td>形容词</td><td>准时的</td><td>Bitte sei pünktlich!</td></tr><tr><td class="de">versprechen, verspricht, versprochen</td><td>动词</td><td>保证、承诺</td><td>Bin pünktlich, versprochen!</td></tr><tr><td class="de">die Firma, Firmen</td><td>名词（阴性）</td><td>公司</td><td>bis 6 Uhr in der Firma</td></tr><tr><td class="de">duschen</td><td>动词</td><td>洗澡、淋浴</td><td>essen und duschen</td></tr>
+        </table><h4><span class="dot"></span>短信里的省略句（口语 / 短信风格）</h4>
+        <p style="line-height:1.95">短信里常省掉主语 ich 和冠词，如 „Bleibe bis 6 Uhr in der Firma.“（= Ich bleibe …）、„Habe die Karten.“（= Ich habe die Karten.）、„Fahre dann schnell nach Hause.“正式写作时要把主语补全。</p>
+      </div>
+    </article>
+
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 83 · 练习 6a</span>
+      <h3 class="ctitle">„Flexi“共享出行广告</h3>
+      <p class="csub">广告 „MIT FLEXI DURCH DIE STADT“：用 App 租汽车、自行车或电动滑板车。</p>
+      <div class="task"><b>课本任务：</b>Lesen Sie die Werbung. Wie funktioniert „Flexi“? Ordnen Sie die Sätze in die richtige Reihenfolge.（读广告：Flexi 怎么用？给句子排序。）</div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s83-flexi.jpg" alt="Flexi 租赁自行车的车载电脑"><figcaption>Flexi · Bordcomputer</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 广告里的自行车车载电脑（输入 PIN 的地方）。</p>
+      <p class="otext"><span class="who">„Flexi“-Werbung：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Müssen Sie schnell von A nach B?<span class="zh">您需要快速从A地到B地吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wollen Sie flexibel sein?<span class="zh">您想出行灵活吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ab sofort können Sie Autos, Fahrräder und E-Scooter mit unserer Flexi-App leihen!<span class="zh">从现在起，您可以用我们的 Flexi 应用租汽车、自行车和电动滑板车！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist ganz einfach: Sie laden die App auf Ihr Handy herunter und registrieren sich.<span class="zh">很简单：您把应用下载到手机上，然后注册。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mit der App suchen Sie ein Fahrzeug in Ihrer Nähe.<span class="zh">用应用搜索您附近的车辆。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie können wählen, was Sie suchen: Auto, Fahrrad oder E-Scooter.<span class="zh">您可以选择要找的车型：汽车、自行车或电动滑板车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn Sie ein Fahrzeug gefunden haben, bekommen Sie eine PIN.<span class="zh">找到车辆后，您会得到一个 PIN 码。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Diese geben Sie in den Bordcomputer ein.<span class="zh">把 PIN 码输入车载电脑。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und dann geht’s los!<span class="zh">然后就可以出发了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unsere Tarife finden Sie online und in der App.<span class="zh">我们的价格可以在网上和应用里查看。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap07_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap07_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇课本无对应原版录音（已逐篇比对本章 Transkript）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6a · Wie funktioniert „Flexi“? Ordnen Sie die Sätze. „Flexi“怎么用？给步骤排序</div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">1. „Man gibt die PIN ein.“ ist Schritt ______? / 这是第几步？</div>
+          <div class="opts"><button data-val="A">Schritt 1</button><button data-val="B">Schritt 2</button><button data-val="C">Schritt 3</button><button data-val="D">Schritt 4</button><button data-val="E">Schritt 5</button><button data-val="F">Schritt 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Schritt 5。</b><span class="basis">原文依据：„Sie laden die App auf Ihr Handy herunter und registrieren sich. Mit der App suchen Sie ein Fahrzeug in Ihrer Nähe. … Wenn Sie ein Fahrzeug gefunden haben, bekommen Sie eine PIN. Diese geben Sie in den Bordcomputer ein. Und dann geht’s los!“</span> 解析：顺序完全按广告原文的叙述次序。官方答案：A5, B6, C2, D1, E3, F4（字母是课本练习里六个句子的编号）。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">2. „Man fährt los.“ ist Schritt ______? / 这是第几步？</div>
+          <div class="opts"><button data-val="A">Schritt 1</button><button data-val="B">Schritt 2</button><button data-val="C">Schritt 3</button><button data-val="D">Schritt 4</button><button data-val="E">Schritt 5</button><button data-val="F">Schritt 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Schritt 6。</b><span class="basis">原文依据：„Sie laden die App auf Ihr Handy herunter und registrieren sich. Mit der App suchen Sie ein Fahrzeug in Ihrer Nähe. … Wenn Sie ein Fahrzeug gefunden haben, bekommen Sie eine PIN. Diese geben Sie in den Bordcomputer ein. Und dann geht’s los!“</span> 解析：顺序完全按广告原文的叙述次序。官方答案：A5, B6, C2, D1, E3, F4（字母是课本练习里六个句子的编号）。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. „Man registriert sich.“ ist Schritt ______? / 这是第几步？</div>
+          <div class="opts"><button data-val="A">Schritt 1</button><button data-val="B">Schritt 2</button><button data-val="C">Schritt 3</button><button data-val="D">Schritt 4</button><button data-val="E">Schritt 5</button><button data-val="F">Schritt 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Schritt 2。</b><span class="basis">原文依据：„Sie laden die App auf Ihr Handy herunter und registrieren sich. Mit der App suchen Sie ein Fahrzeug in Ihrer Nähe. … Wenn Sie ein Fahrzeug gefunden haben, bekommen Sie eine PIN. Diese geben Sie in den Bordcomputer ein. Und dann geht’s los!“</span> 解析：顺序完全按广告原文的叙述次序。官方答案：A5, B6, C2, D1, E3, F4（字母是课本练习里六个句子的编号）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. „Man lädt die App herunter.“ ist Schritt ______? / 这是第几步？</div>
+          <div class="opts"><button data-val="A">Schritt 1</button><button data-val="B">Schritt 2</button><button data-val="C">Schritt 3</button><button data-val="D">Schritt 4</button><button data-val="E">Schritt 5</button><button data-val="F">Schritt 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Schritt 1。</b><span class="basis">原文依据：„Sie laden die App auf Ihr Handy herunter und registrieren sich. Mit der App suchen Sie ein Fahrzeug in Ihrer Nähe. … Wenn Sie ein Fahrzeug gefunden haben, bekommen Sie eine PIN. Diese geben Sie in den Bordcomputer ein. Und dann geht’s los!“</span> 解析：顺序完全按广告原文的叙述次序。官方答案：A5, B6, C2, D1, E3, F4（字母是课本练习里六个句子的编号）。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">5. „Man sucht ein Fahrzeug.“ ist Schritt ______? / 这是第几步？</div>
+          <div class="opts"><button data-val="A">Schritt 1</button><button data-val="B">Schritt 2</button><button data-val="C">Schritt 3</button><button data-val="D">Schritt 4</button><button data-val="E">Schritt 5</button><button data-val="F">Schritt 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Schritt 3。</b><span class="basis">原文依据：„Sie laden die App auf Ihr Handy herunter und registrieren sich. Mit der App suchen Sie ein Fahrzeug in Ihrer Nähe. … Wenn Sie ein Fahrzeug gefunden haben, bekommen Sie eine PIN. Diese geben Sie in den Bordcomputer ein. Und dann geht’s los!“</span> 解析：顺序完全按广告原文的叙述次序。官方答案：A5, B6, C2, D1, E3, F4（字母是课本练习里六个句子的编号）。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">6. „Man bekommt eine PIN.“ ist Schritt ______? / 这是第几步？</div>
+          <div class="opts"><button data-val="A">Schritt 1</button><button data-val="B">Schritt 2</button><button data-val="C">Schritt 3</button><button data-val="D">Schritt 4</button><button data-val="E">Schritt 5</button><button data-val="F">Schritt 6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Schritt 4。</b><span class="basis">原文依据：„Sie laden die App auf Ihr Handy herunter und registrieren sich. Mit der App suchen Sie ein Fahrzeug in Ihrer Nähe. … Wenn Sie ein Fahrzeug gefunden haben, bekommen Sie eine PIN. Diese geben Sie in den Bordcomputer ein. Und dann geht’s los!“</span> 解析：顺序完全按广告原文的叙述次序。官方答案：A5, B6, C2, D1, E3, F4（字母是课本练习里六个句子的编号）。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">flexibel</td><td>形容词</td><td>灵活的</td><td>Wollen Sie flexibel sein?</td></tr><tr><td class="de">leihen, lieh, geliehen</td><td>动词</td><td>租、借</td><td>Autos … mit unserer Flexi-App leihen</td></tr><tr><td class="de">herunterladen, lädt herunter, heruntergeladen</td><td>可分动词</td><td>下载</td><td>Sie laden die App … herunter</td></tr><tr><td class="de">sich registrieren</td><td>反身动词</td><td>注册</td><td>und registrieren sich</td></tr><tr><td class="de">das Fahrzeug, -e</td><td>名词（中性）</td><td>车辆</td><td>ein Fahrzeug in Ihrer Nähe</td></tr><tr><td class="de">der Bordcomputer, –</td><td>名词（阳性）</td><td>车载电脑</td><td>in den Bordcomputer eingeben</td></tr><tr><td class="de">der Tarif, -e</td><td>名词（阳性）</td><td>价格、费率</td><td>Unsere Tarife finden Sie online</td></tr><tr><td class="de">die PIN, -s</td><td>名词（阴性）</td><td>PIN 码、密码</td><td>bekommen Sie eine PIN</td></tr>
+        </table><h4><span class="dot"></span>核心句式</h4>
+        <p style="line-height:1.95">„Müssen Sie schnell von A nach B?“（您急着从 A 地到 B 地吗？）—— von A nach B 是「从一地到另一地」的固定说法，本章短文里还会再遇到。</p>
+      </div>
+    </article>
+
+    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 83 · 练习 6c</span>
+      <h3 class="ctitle">论坛提问：六个人想知道什么？</h3>
+      <p class="csub">Simon、Ahmad、Bine、Jan、Paulina、Antoni 在 Flexi 论坛里的提问——注意哪些是直接疑问句、哪些是间接疑问句。</p>
+      <div class="task"><b>课本任务：</b>Was möchten die Personen wissen? Markieren Sie die direkten und indirekten Fragesätze in unterschiedlichen Farben.（这些人想知道什么？用不同颜色标出直接疑问句和间接疑问句。）</div>
+      <p class="otext"><span class="who">Simon：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe drei Fragen: Braucht man für den E-Scooter einen Führerschein?<span class="zh">我有三个问题：骑电动滑板车需要驾照吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Muss man auf dem E-Scooter einen Helm tragen?<span class="zh">骑电动滑板车必须戴头盔吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ist eine Kaution nötig?<span class="zh">需要交押金吗？</span></span>
+      </p>
+      <p class="otext"><span class="who">Ahmad：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hatte öfter Probleme.<span class="zh">我以前经常遇到问题。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann ich den Kundenservice immer telefonisch erreichen?<span class="zh">我能随时通过电话联系到客服吗？</span></span>
+      </p>
+      <p class="otext"><span class="who">Bine：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe kein Auto, aber manchmal brauche ich eins.<span class="zh">我没有车，但有时需要用车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte gern wissen, ob ich das Auto überall abstellen kann.<span class="zh">我想知道能不能把车停在任何地方。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gibt es vielleicht einen bestimmten Parkplatz?<span class="zh">有没有专门的停车场？</span></span>
+      </p>
+      <p class="otext"><span class="who">Jan：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hey Leute, eine Frage: Kann man mit Kreditkarte zahlen?<span class="zh">嗨大家，一个问题：能用信用卡付款吗？</span></span>
+      </p>
+      <p class="otext"><span class="who">Paulina：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe am Wochenende Besuch und wir möchten Fahrräder leihen.<span class="zh">周末我有客人来，我们想租自行车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Muss man 18 Jahre alt sein, wenn man etwas leihen möchte?<span class="zh">租东西必须年满18岁吗？</span></span>
+      </p>
+      <p class="otext"><span class="who">Antoni：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ist man bei der Fahrt versichert?<span class="zh">骑行的时候有保险吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und mich interessiert, ob man ein Fahrzeug reservieren kann.<span class="zh">另外我想知道，能不能预订车辆。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap07_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap07_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇课本无对应原版录音（已逐篇比对本章 Transkript）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6c · Direkte oder indirekte Frage? 是直接疑问句还是间接疑问句？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Simon: „Braucht man für den E-Scooter einen Führerschein?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：疑问动词 Braucht 居首，是标准的 Ja-/Nein-Frage。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Simon: „Muss man auf dem E-Scooter einen Helm tragen?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：Muss 居首提问。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Simon: „Ist eine Kaution nötig?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：Ist 居首提问。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Ahmad: „Kann ich den Kundenservice immer telefonisch erreichen?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：Kann ich …? 本人直接发问。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. Bine: „Ich möchte gern wissen, ob ich das Auto überall abstellen kann.“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：indirekte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：间接疑问句：主句 „Ich möchte gern wissen“ + ob 从句，从句动词 kann 放句末。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Bine: „Gibt es vielleicht einen bestimmten Parkplatz?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：Gibt es …? 独立成问句。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">7. Jan: „Kann man mit Kreditkarte zahlen?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：Kann man …?</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">8. Paulina: „Muss man 18 Jahre alt sein, wenn man etwas leihen möchte?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：主句 Muss man …? 是直接提问（wenn 从句只是附加条件）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">9. Antoni: „Ist man bei der Fahrt versichert?“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：direkte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：直接疑问句：Ist man …?</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">10. Antoni: „Mich interessiert, ob man ein Fahrzeug reservieren kann.“ —— Das ist eine ______ Frage. / 这是______疑问句。</div>
+          <div class="opts"><button data-val="A">direkte</button><button data-val="B">indirekte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：indirekte Frage。</b><span class="basis">原文依据：官方 Lösungen 6c 的分类</span> 解析：间接疑问句：„Mich interessiert“ + ob 从句，动词 kann 在句末。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 练习 6d 改写（官方答案）</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Führerschein, -e</td><td>名词（阳性）</td><td>驾照</td><td>einen Führerschein brauchen</td></tr>
+          <tr><td class="de">der Helm, -e</td><td>名词（阳性）</td><td>头盔</td><td>einen Helm tragen</td></tr>
+          <tr><td class="de">die Kaution, -en</td><td>名词（阴性）</td><td>押金</td><td>Ist eine Kaution nötig?</td></tr>
+          <tr><td class="de">der Kundenservice</td><td>名词（阳性）</td><td>客户服务</td><td>den Kundenservice erreichen</td></tr>
+          <tr><td class="de">abstellen</td><td>动词</td><td>停放（车辆）</td><td>das Auto überall abstellen</td></tr>
+          <tr><td class="de">bestimmt</td><td>形容词</td><td>特定的、专门的</td><td>einen bestimmten Parkplatz</td></tr>
+          <tr><td class="de">versichert sein</td><td>短语</td><td>有保险（保障）</td><td>Ist man bei der Fahrt versichert?</td></tr>
+          <tr><td class="de">reservieren</td><td>动词</td><td>预订</td><td>ein Fahrzeug reservieren</td></tr>
+        </table>
+        <h4><span class="dot"></span>练习 6d · 把问题改成间接疑问句（官方答案，先自己改再看）</h4>
+        <p style="line-height:1.95">
+        <b>Simon</b> fragt, ob man für den E-Scooter einen Führerschein braucht. Er möchte auch wissen, ob man auf dem E-Scooter einen Helm tragen muss. Und er fragt, ob eine Kaution nötig ist.<br>
+        <b>Ahmad</b> interessiert, ob er den Kundenservice immer telefonisch erreichen kann.<br>
+        <b>Bine</b> fragt, ob es vielleicht einen bestimmten Parkplatz gibt.（她帖中的 „Ich möchte gern wissen, ob ich das Auto überall abstellen kann.“ 本身已是间接问句。）<br>
+        <b>Jan</b> möchte wissen, ob man mit Kreditkarte zahlen kann.<br>
+        <b>Paulina</b> interessiert, ob man 18 Jahre alt sein muss, wenn man etwas leihen möchte.<br>
+        <b>Antoni</b> fragt, ob man bei der Fahrt versichert ist.（他的 „Mich interessiert, ob man ein Fahrzeug reservieren kann.“ 本身已是间接问句。）<br>
+        规律：Ja-/Nein-Frage 改间接问句用 ob 引导，原问句里的 ich 要按说话人调整（如 Ahmad 的 ich → er），动词移到句末。</p>
+      </div>
+    </article>
+
+    <article class="card" id="lesen04">
+      <span class="badge">课本 S. 84 · 练习 8a</span>
+      <h3 class="ctitle">Jana 的短信</h3>
+      <p class="csub">Jana 周二在慕尼黑有个约，周一就到，想和 Meike 见面。</p>
+      <div class="task"><b>课本任务：</b>Lesen Sie die SMS von Jana und fassen Sie sie in einem Satz zusammen.（读 Jana 的短信，用一句话概括。）</div>
+      <p class="otext"><span class="who">SMS von Jana：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hi Meike, ich habe am Dienstag einen Termin in München.<span class="zh">嗨，迈克，我周二在慕尼黑有个约。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich komme schon am Montagmittag an.<span class="zh">我周一中午就到了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bist du da?<span class="zh">你在吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können wir uns treffen?<span class="zh">我们能见面吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich kann im Hotel schlafen oder ich übernachte bei dir.<span class="zh">我可以住酒店，或者住在你家。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was dir lieber ist …<span class="zh">看你觉得哪种更好……（口语省略句）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoffentlich klappt’s!<span class="zh">希望能成！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bis bald!<span class="zh">回头见！</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap07_Lesen04_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap07_Lesen04_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇课本无对应原版录音（已逐篇比对本章 Transkript）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8a · Fassen Sie die SMS in einem Satz zusammen. 用一句话概括这条短信</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Welcher Satz fasst die SMS richtig zusammen? / 哪句概括正确？</div>
+          <div class="opts"><button data-val="A">Jana kommt am Montag nach München und möchte Meike treffen.</button><button data-val="B">Meike kommt am Dienstag nach München und möchte Jana treffen.</button><button data-val="C">Jana hat am Dienstag einen Termin und kommt erst am Dienstag an.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：„Jana kommt am Montag nach München und möchte Meike treffen.“。</b><span class="basis">原文依据：„Ich komme schon am Montagmittag an. … Können wir uns treffen?“</span> 解析：这是官方 8a 答案。注意细节：Jana 周一中午就到，周二的 Termin 在慕尼黑；发短信的是 Jana，不是 Meike。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Termin, -e</td><td>名词（阳性）</td><td>约会、约定事项</td><td>einen Termin in München</td></tr><tr><td class="de">ankommen, kommt an, angekommen</td><td>可分动词</td><td>到达</td><td>Ich komme schon am Montagmittag an.</td></tr><tr><td class="de">sich treffen, trifft sich, getroffen</td><td>反身动词</td><td>见面</td><td>Können wir uns treffen?</td></tr><tr><td class="de">übernachten</td><td>动词</td><td>过夜</td><td>ich übernachte bei dir</td></tr><tr><td class="de">klappen</td><td>动词（口语）</td><td>（事情）办成、顺利</td><td>Hoffentlich klappt’s!</td></tr><tr><td class="de">Bis bald!</td><td>告别语</td><td>回头见！</td><td>短信结尾</td></tr>
+        </table><h4><span class="dot"></span>核心句式</h4>
+        <p style="line-height:1.95">„Was dir lieber ist …“ 是口语句 „Du kannst wählen, was dir lieber ist.“（哪种你更喜欢，你挑）的省略说法；本章练习 8 的对话里 Jana 去 Meike 家过夜，正是这条短信的后续。</p>
+      </div>
+    </article>
+
+    <article class="card" id="lesen05">
+      <span class="badge">课本 S. 85 · 练习 10</span>
+      <h3 class="ctitle">短文 „Neue Wege durch die Stadt“</h3>
+      <p class="csub">城市交通问题与出路：哥本哈根的自行车、电动车、拉巴斯的缆车，以及未来的组合方案。</p>
+      <div class="task"><b>课本任务：</b>Lesen Sie den Artikel über Verkehrsprobleme in Städten. Welche Lösungsvorschläge gibt es? Notieren Sie.（读短文：有哪些解决建议？记下来。）</div>
+      <p class="otext"><span class="who">Überall Stau und Stress：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>London, Berlin, Mexiko-Stadt oder Tokio – überall die gleiche Situation: Die Menschen müssen zur Arbeit fahren.<span class="zh">伦敦、柏林、墨西哥城或东京——到处都是同样的情形：人们必须去上班。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie kommen sie dorthin?<span class="zh">他们怎么去呢？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie fahren mit vielen anderen Menschen in zu vollen U-Bahnen, wo sie sich nicht setzen können oder stehen mit ihrem Auto im Stau.<span class="zh">他们和许多人一起挤在满员的地铁里，没座位可坐，或者开着车堵在路上。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Luft ist schlecht und alle sind genervt.<span class="zh">空气很差，人人烦躁。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Muss das so sein?<span class="zh">必须这样吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nein, sagen Experten und es gibt viele Ideen, wie man das Problem lösen kann.<span class="zh">不，专家说，有很多解决这个问题的想法。</span></span>
+      </p>
+      <p class="otext"><span class="who">Es geht auch anders：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kopenhagen – die Hauptstadt von Dänemark – ist ein gutes Beispiel: breite Radwege, viele Parkplätze für Fahrräder und besondere Ampeln für Radfahrer.<span class="zh">哥本哈根——丹麦的首都——是个好例子：宽阔的自行车道、许多自行车停车位和专门给骑车人的信号灯。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie werden schnell grün, wenn ein Radfahrer kommt.<span class="zh">骑车人一来，信号灯很快就变绿。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Konsequenz?<span class="zh">结果呢？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mehr als 50 Prozent der Stadtbewohner fahren mit dem Fahrrad ins Büro.<span class="zh">50%以上的市民骑车去上班。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber natürlich will oder kann nicht jeder mit dem Fahrrad fahren – und manche Städte sind viel größer als Kopenhagen …<span class="zh">但当然不是每个人都想骑车或能骑车——而且有些城市比哥本哈根大得多……</span></span>
+      </p>
+            <figure class="kbfig"><img src="assets/kb-s85-kopenhagen.jpg" alt="哥本哈根市政厅前的骑行者"><figcaption>Kopenhagen · Fahrradstadt</figcaption></figure>
+      <p class="otext"><span class="who">E-Bikes und E-Scooter：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht sind E-Bikes oder E-Scooter die Lösung für die Zukunft.<span class="zh">也许电动自行车或电动滑板车是未来的解决方案。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Diese elektrischen Fahrzeuge machen Spaß und man ist schnell.<span class="zh">这些电动车骑起来有趣，速度也快。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber Untersuchungen zeigen, dass die meisten Menschen sie in der Freizeit nutzen.<span class="zh">但调查显示，大多数人只在休闲时使用它们。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nur wenige Leute fahren mit dem E-Bike zur Arbeit.<span class="zh">只有很少的人骑电动自行车上班。</span></span>
+      </p>
+      <p class="otext"><span class="who">Seilbahnen in La Paz：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In La Paz in Bolivien haben Seilbahnen das Verkehrsproblem in der Stadt reduziert.<span class="zh">在玻利维亚的拉巴斯，缆车缓解了城市的交通问题。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Inzwischen kann man dort mit zehn Seilbahn-Linien über der Stadt ohne Stau von A nach B fahren.<span class="zh">如今在那里可以乘坐十条缆车线路，在城市上空不堵车地从A地到B地。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Seilbahnen sind umweltfreundlich, aber teuer.<span class="zh">缆车环保，但价格昂贵。</span></span>
+      </p>
+            <figure class="kbfig"><img src="assets/kb-s85-lapaz.jpg" alt="拉巴斯上空的缆车"><figcaption>La Paz · Seilbahn</figcaption></figure>
+      <p class="otext"><span class="who">Was ist die Lösung?：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie sieht die Zukunft der Großstädte aus?<span class="zh">大城市的未来会是什么样？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Lösung ist eine Kombination von diesen Ideen und anderen Vorschlägen.<span class="zh">解决办法是把这些想法和其他建议结合起来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen05_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht dürfen Autos in Zukunft nicht mehr in die Innenstädte fahren oder es kostet Geld – wie zum Beispiel in Mailand.<span class="zh">也许将来汽车不能再开进市中心，或者要收费——比如米兰那样。</span></span>
+      </p>
+            <figure class="kbfig"><img src="assets/kb-s85-maut.jpg" alt="MAUT 通行费标志"><figcaption>Maut-Schild</figcaption></figure>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap07_Lesen05_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap07_Lesen05_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇课本无对应原版录音（已逐篇比对本章 Transkript）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 10 · Fragen zum Artikel 回答关于短文的问题</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Warum sind alle genervt? / 为什么人人烦躁？</div>
+          <div class="opts"><button data-val="A">Die Luft ist schlecht und die U-Bahnen sind zu voll.</button><button data-val="B">Die Ampeln sind immer rot.</button><button data-val="C">Es gibt keine Parkplätze für Fahrräder.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Die Luft ist schlecht und die U-Bahnen sind zu voll。</b><span class="basis">原文依据：„Sie fahren mit vielen anderen Menschen in zu vollen U-Bahnen … Die Luft ist schlecht und alle sind genervt.“</span> 解析：原文并列了两个原因：地铁太挤、空气差。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Was ist das Besondere an den Ampeln in Kopenhagen? / 哥本哈根的信号灯有什么特别？</div>
+          <div class="opts"><button data-val="A">Sie werden schnell grün, wenn ein Radfahrer kommt.</button><button data-val="B">Sie sind nur für Autos da.</button><button data-val="C">Es gibt dort keine Ampeln.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Sie werden schnell grün, wenn ein Radfahrer kommt。</b><span class="basis">原文依据：„… besondere Ampeln für Radfahrer. Sie werden schnell grün, wenn ein Radfahrer kommt.“</span> 解析：这是为骑车人专设的信号灯，感应到骑车人就快速变绿。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Wie viele Seilbahn-Linien gibt es in La Paz? / 拉巴斯有几条缆车线路？</div>
+          <div class="opts"><button data-val="A">Zehn.</button><button data-val="B">Zwei.</button><button data-val="C">Fünfzig.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Zehn。</b><span class="basis">原文依据：„Inzwischen kann man dort mit zehn Seilbahn-Linien über der Stadt ohne Stau von A nach B fahren.“</span> 解析：zehn Seilbahn-Linien = 十条缆车线路。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Was nutzen die meisten Menschen nur in der Freizeit? / 大多数人只在休闲时用什么？</div>
+          <div class="opts"><button data-val="A">E-Bikes oder E-Scooter.</button><button data-val="B">Die U-Bahn.</button><button data-val="C">Das Auto.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E-Bikes oder E-Scooter。</b><span class="basis">原文依据：„Aber Untersuchungen zeigen, dass die meisten Menschen sie in der Freizeit nutzen. Nur wenige Leute fahren mit dem E-Bike zur Arbeit.“</span> 解析：sie 指上文的 elektrische Fahrzeuge（E-Bikes / E-Scooter）。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 练习 10a/10b 要点（官方）</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Stau, -s</td><td>名词（阳性）</td><td>堵车</td><td>mit ihrem Auto im Stau stehen</td></tr><tr><td class="de">genervt</td><td>形容词</td><td>烦躁的、不耐烦的</td><td>alle sind genervt</td></tr><tr><td class="de">die Lösung, -en</td><td>名词（阴性）</td><td>解决办法</td><td>die Lösung für die Zukunft</td></tr><tr><td class="de">der Radweg, -e</td><td>名词（阳性）</td><td>自行车道</td><td>breite Radwege</td></tr><tr><td class="de">die Ampel, -n</td><td>名词（阴性）</td><td>信号灯</td><td>besondere Ampeln für Radfahrer</td></tr><tr><td class="de">der Stadtbewohner, –</td><td>名词（阳性）</td><td>市民</td><td>50 Prozent der Stadtbewohner</td></tr><tr><td class="de">die Untersuchung, -en</td><td>名词（阴性）</td><td>调查</td><td>Untersuchungen zeigen, dass …</td></tr><tr><td class="de">die Seilbahn, -en</td><td>名词（阴性）</td><td>缆车</td><td>mit zehn Seilbahn-Linien</td></tr><tr><td class="de">umweltfreundlich</td><td>形容词</td><td>环保的</td><td>Seilbahnen sind umweltfreundlich</td></tr><tr><td class="de">der Vorschlag, Vorschläge</td><td>名词（阳性）</td><td>建议</td><td>anderen Vorschlägen</td></tr><tr><td class="de">die Kombination, -en</td><td>名词（阴性）</td><td>组合、结合</td><td>eine Kombination von diesen Ideen</td></tr><tr><td class="de">die Innenstadt, -städte</td><td>名词（阴性）</td><td>市中心</td><td>in die Innenstädte fahren</td></tr>
+        </table><h4><span class="dot"></span>练习 10a / 10b · 文中的解决建议（官方要点，先自己找再看）</h4>
+        <p style="line-height:1.95">
+        <b>10a 建议清单：</b>Fahrräder（自行车）；elektrische Fahrzeuge: E-Bikes oder E-Scooter（电动车）；Seilbahnen（缆车）。<br>
+        <b>10b 要点：</b>Fahrräder: breite Radwege, viele Parkplätze, Ampeln für Radfahrer werden schnell grün（自行车道宽、停车位多、骑车人信号灯很快变绿）。E-Bikes und E-Scooter: machen Spaß, man ist schnell, meist nur für Freizeit und nicht für den Weg zur Arbeit（有趣、快，但多用于休闲，不用于通勤）。Seilbahnen: in La Paz 10 Seilbahnlinien, umweltfreundlich, aber teuer（拉巴斯有 10 条缆车线，环保但贵）。</p>
+      </div>
+    </article>
+
+    <article class="card" id="lesen06">
+      <span class="badge">课本 S. 86 · 练习 11a</span>
+      <h3 class="ctitle">三个人的通勤方式</h3>
+      <p class="csub">Anna（汉堡，平面设计师）、Felix（医生，通勤去伯尔尼）、Milan（维也纳，大学生）各自怎么上班 / 上学。</p>
+      <div class="task"><b>课本任务：</b>Lesen Sie. Wie kommen die drei Personen zur Arbeit? Welche Verkehrsmittel benutzen sie? Wie lange brauchen sie? Notieren Sie.（读一读：三个人怎么去上班？用什么交通工具？要多久？记下来。）</div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s86-anna.jpg" alt="课本照片 · Anna Franze"><figcaption>Anna Franze</figcaption></figure><figure><img src="assets/kb-s86-felix.jpg" alt="课本照片 · Felix Pinto"><figcaption>Felix Pinto</figcaption></figure><figure><img src="assets/kb-s86-milan.jpg" alt="课本照片 · Milan Jurić"><figcaption>Milan Jurić</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 86 三位人物的肖像。</p>
+      <p class="otext"><span class="who">Anna Franze, 34, Grafikerin, Hamburg：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bei mir ist das ganz einfach.<span class="zh">我这边很简单。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich fahre immer mit dem Fahrrad, nur bei Gewitter und Glatteis nicht.<span class="zh">我总是骑自行车，只有打雷和路面结冰时不骑。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das dauert eine halbe Stunde und ich bin viel schneller als mit dem Bus oder der U-Bahn, weil ich nie warten muss.<span class="zh">路上要半小时，我比坐公交或地铁快得多，因为我从不用等车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Außerdem bin ich dann im Büro richtig wach!<span class="zh">而且到了办公室我特别清醒！</span></span>
+      </p>
+      <p class="otext"><span class="who">Felix Pinto, 56, Arzt, Vernay am Neuenburger See：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wohne auf dem Land und fahre jeden Tag nach Bern, d. h. ich pendle.<span class="zh">我住在乡下，每天去伯尔尼，也就是通勤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich fahre mit dem Auto zum Bahnhof, das sind 30 Minuten.<span class="zh">我开车去火车站，要30分钟。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann fahre ich mit dem Zug.<span class="zh">然后坐火车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zum Glück ist meine Praxis gleich beim Bahnhof.<span class="zh">幸好我的诊所就在火车站旁边。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Zugfahrt dauert 40 Minuten.<span class="zh">火车要坐40分钟。</span></span>
+      </p>
+      <p class="otext"><span class="who">Milan Jurić, 22, Student, Wien：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wohne noch bei meinen Eltern und muss täglich zur Uni fahren.<span class="zh">我还和父母住，每天要去大学。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zuerst nehme ich den Bus, dann fahre ich mit der Straßenbahn und am Ende noch mit der U-Bahn.<span class="zh">我先坐公交，再坐有轨电车，最后还坐地铁。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_Lesen06_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Insgesamt dauert das etwa 50 Minuten, manchmal sogar eine Stunde – in eine Richtung!<span class="zh">总共大约50分钟，有时甚至一小时——还是单程！</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap07_Lesen06_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap07_Lesen06_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本篇课本无对应原版录音（已逐篇比对本章 Transkript）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 11a · Wie kommen die drei Personen zur Arbeit / zur Uni? 三个人怎么上班 / 上学？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Wie kommt Anna zur Arbeit? / Anna 怎么上班？</div>
+          <div class="opts"><button data-val="A">Mit dem Fahrrad, eine halbe Stunde.</button><button data-val="B">Mit dem Auto, 30 Minuten.</button><button data-val="C">Mit dem Bus und der U-Bahn, 50 Minuten.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Mit dem Fahrrad, eine halbe Stunde。</b><span class="basis">原文依据：„Ich fahre immer mit dem Fahrrad … Das dauert eine halbe Stunde …“</span> 解析：官方 11a：Anna Franze — Fahrrad（eine halbe Stunde）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Wie kommt Felix zur Arbeit? / Felix 怎么上班？</div>
+          <div class="opts"><button data-val="A">Erst mit dem Auto (30 Minuten), dann mit dem Zug (40 Minuten).</button><button data-val="B">Nur mit dem Zug (40 Minuten).</button><button data-val="C">Mit dem Fahrrad, eine halbe Stunde.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Erst mit dem Auto, dann mit dem Zug。</b><span class="basis">原文依据：„Ich fahre mit dem Auto zum Bahnhof, das sind 30 Minuten. … Die Zugfahrt dauert 40 Minuten.“</span> 解析：Felix 住在乡下，先开车到火车站，再坐火车去 Bern（pendeln 通勤）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Wie kommt Milan zur Uni? / Milan 怎么去大学？</div>
+          <div class="opts"><button data-val="A">Mit dem Bus, der Straßenbahn und der U-Bahn, 50 bis 60 Minuten.</button><button data-val="B">Mit dem Auto, 30 Minuten.</button><button data-val="C">Mit dem Fahrrad, eine halbe Stunde.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Mit dem Bus, der Straßenbahn und der U-Bahn。</b><span class="basis">原文依据：„Zuerst nehme ich den Bus, dann fahre ich mit der Straßenbahn und am Ende noch mit der U-Bahn. Insgesamt dauert das etwa 50 Minuten, manchmal sogar eine Stunde …“</span> 解析：三种交通工具换乘，单程 50–60 分钟。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Wer muss nie warten? / 谁从不用等车？</div>
+          <div class="opts"><button data-val="A">Anna.</button><button data-val="B">Felix.</button><button data-val="C">Milan.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Anna。</b><span class="basis">原文依据：„… ich bin viel schneller als mit dem Bus oder der U-Bahn, weil ich nie warten muss.“</span> 解析：骑车不用等车，这是 Anna 骑车的一大好处。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Wer pendelt jeden Tag nach Bern? / 谁每天通勤去伯尔尼？</div>
+          <div class="opts"><button data-val="A">Felix.</button><button data-val="B">Anna.</button><button data-val="C">Milan.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Felix。</b><span class="basis">原文依据：„Ich wohne auf dem Land und fahre jeden Tag nach Bern, d. h. ich pendle.“</span> 解析：pendeln = 在居住地与工作地之间定期往返通勤。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Wo ist Felix’ Praxis? / Felix 的诊所在哪儿？</div>
+          <div class="opts"><button data-val="A">Gleich beim Bahnhof.</button><button data-val="B">In Hamburg.</button><button data-val="C">In Wien.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Gleich beim Bahnhof。</b><span class="basis">原文依据：„Zum Glück ist meine Praxis gleich beim Bahnhof.“</span> 解析：Hamburg 是 Anna 的城市，Wien 是 Milan 的城市，别张冠李戴。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">das Gewitter, –</td><td>名词（中性）</td><td>雷雨</td><td>nur bei Gewitter und Glatteis nicht</td></tr><tr><td class="de">das Glatteis</td><td>名词（中性）</td><td>路面薄冰、结冰</td><td>bei Gewitter und Glatteis</td></tr><tr><td class="de">pendeln</td><td>动词</td><td>通勤（两地往返）</td><td>d. h. ich pendle</td></tr><tr><td class="de">die Praxis, Praxen</td><td>名词（阴性）</td><td>（医生）诊所</td><td>meine Praxis gleich beim Bahnhof</td></tr><tr><td class="de">zum Glück</td><td>短语</td><td>幸好</td><td>Zum Glück ist meine Praxis …</td></tr><tr><td class="de">täglich</td><td>形容词/副词</td><td>每天的</td><td>muss täglich zur Uni fahren</td></tr><tr><td class="de">insgesamt</td><td>副词</td><td>总共</td><td>Insgesamt dauert das etwa 50 Minuten</td></tr><tr><td class="de">die Richtung, -en</td><td>名词（阴性）</td><td>方向</td><td>in eine Richtung</td></tr>
+        </table><h4><span class="dot"></span>核心句式</h4>
+        <p style="line-height:1.95">„Zuerst …, dann …, am Ende noch …“（先……，然后……，最后还……）是描述一串先后动作的实用框架，Milan 的换乘路线就是这样说的。</p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="module" id="kurzundklar">
+    <div class="mod-head">
+      <h2>kurz und klar · 重点句式与语法总结</h2>
+      <p class="meta">课本 <b>S. 89</b> 的全章总结页 „kurz und klar: Redemittel und Grammatik“ —— 打听信息、表达看法、描述图表三组句式，加上间接疑问句与地点介词两大语法点，内容逐项录自原页。带 🔊 的句子点开就能听、能跟读；含 „/“ 的句式有可替换变体，录音读第一个变体。本节朗读为<b>合成音频</b>（AI 配音，非原版录音）。</p>
+    </div>
+    <div class="cards">
+    <article class="card" id="kk">
+      <span class="badge">课本 S. 89 · kurz und klar</span>
+      <h3 class="ctitle">Redemittel und Grammatik 句式与语法</h3>
+      <h4><span class="dot"></span>Redemittel · Informationen erfragen 打听信息</h4>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Könnten Sie / Könntest du mir sagen, …?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können Sie / Kannst du mir sagen, …?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Entschuldigung, wissen Sie / weißt du, …?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Darf ich (Sie/dich) fragen, …?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte gern wissen, …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mich interessiert, …</span><br>
+      <h4><span class="dot"></span>Redemittel · die eigene Meinung sagen 表达自己的看法（allgemein 一般）</h4>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin der Meinung, dass …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich meine, dass …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde, dass …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich denke, …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich glaube, …</span><br>
+      <h4><span class="dot"></span>Redemittel · Meinung sagen（positiv 积极）</h4>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin für … / dafür, weil …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde … gut, weil …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>… ist sehr interessant.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich denke, das ist richtig, weil …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für mich ist … gut/praktisch/sinnvoll/…</span><br>
+      <h4><span class="dot"></span>Redemittel · Meinung sagen（negativ 消极）</h4>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin gegen … / dagegen, weil …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde … keine gute Idee, weil …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich glaube, … funktioniert nicht.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde nicht gut, wenn man …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für mich ist … schlecht/unpraktisch/nicht sinnvoll/…</span><br>
+      <h4><span class="dot"></span>Redemittel · eine Grafik beschreiben 描述图表</h4>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>… Prozent brauchen weniger/mehr als …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die meisten / Nur wenige brauchen/finden/sind …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Über … Prozent / Nur … Prozent finden/denken …</span><br>
+      <p style="line-height:1.9">配 S. 86 练习 12 的两张图表用：Grafik A „Langes Pendeln nervt“（不同通勤时长的人对 „Ich genieße den Weg zur Arbeit.“ 的赞同率）、Grafik B „Der Weg zur Arbeit“（2016 年德国 100 名就业者的通勤时长分布）。</p>
+      <h4><span class="dot"></span>Grammatik · indirekte Fragesätze 间接疑问句</h4>
+      <p style="line-height:1.9">用法有二：Redewiedergabe（转述提问）和 Höflichkeit（礼貌提问）。W-Frage 变成间接问句时，疑问词引导、动词放句末；Ja-/Nein-Frage 用 ob 引导、动词放句末。</p>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>„Warum fährt der Zug nicht weiter?“ → Der Mann fragt, warum der Zug nicht weiterfährt.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>„Wohin kann ich den Koffer stellen?“ → Die Frau weiß nicht, wohin sie den Koffer stellen kann.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>„Braucht man für den E-Scooter einen Führerschein?“ → Simon fragt, ob man für den E-Scooter einen Führerschein braucht.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>„Kann ich den Kundenservice immer telefonisch erreichen?“ → Ahmad möchte wissen, ob er den Kundenservice immer telefonisch erreichen kann.</span><br>
+      <h4><span class="dot"></span>Grammatik · Ortsangaben: Präpositionen 地点介词</h4>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>an … vorbei + Dativ：Sie geht am Kaufhaus vorbei.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>durch + Akkusativ：Dann geht sie durch den Park.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>bis zu + Dativ：Geh bis zum Kaufhaus und dann links.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap07_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>gegenüber von + Dativ：Das Haus ist gegenüber vom Park.</span><br>
+    </article>
+    </div>
+  </section>
+
+  <section class="module" id="hoeren">
+    <div class="mod-head">
+      <h2>Hören · 听力精讲</h2>
+      <p class="meta">第 7 章共 <b>9 段听力（音频 2.1–2.9）</b>，全部使用 Reese 提供的<b>出版社原版 MP3</b>，不是合成音。做法：先听原版录音做题 → 再展开听力原文逐句核对。觉得快可用卡片里的 <b>0.75× 慢速</b>（仍是原版录音，只是放慢）。</p>
+    </div>
+    <div class="cards">
+
+    <article class="card" id="hoeren21">
+      <span class="badge orig">🎧 原版音频 2.1 · 课本 S. 80–81 · 练习 1c</span>
+      <h3 class="ctitle">六段路上场景</h3>
+      <p class="csub">六段短场景（堵车、等车、赶车……）分别对应照片 A–F。先看照片说说问题（练习 1b：Leon kommt zu spät, Tamara wartet auf ihn），再听录音配对。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s80-foto-a.jpg" alt="课本照片 A"><figcaption>Foto A</figcaption></figure><figure><img src="assets/kb-s80-foto-b.jpg" alt="课本照片 B"><figcaption>Foto B</figcaption></figure><figure><img src="assets/kb-s81-foto-c.jpg" alt="课本照片 C"><figcaption>Foto C</figcaption></figure><figure><img src="assets/kb-s81-foto-d.jpg" alt="课本照片 D"><figcaption>Foto D</figcaption></figure><figure><img src="assets/kb-s81-foto-e.jpg" alt="课本照片 E"><figcaption>Foto E</figcaption></figure><figure><img src="assets/kb-s81-foto-f.jpg" alt="课本照片 F"><figcaption>Foto F</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 照片 A–F 与 Lesen 01 同一组。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-1_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 1c · Hören Sie die Szenen (2.1) und ordnen Sie sie den Fotos zu. 听六段场景，给照片配场景</div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">1. Welche Szene passt zu Foto A? / 哪段场景配 Foto A？</div>
+          <div class="opts"><button data-val="A">Eine Frau wartet an der U-Bahn-Station auf ihren Freund.</button><button data-val="B">Ein Mann benutzt im Auto ein Navi.</button><button data-val="C">Eine Frau fährt mit der Straßenbahn in die Stadt.</button><button data-val="D">Eine Frau wartet auf die Straßenbahn und telefoniert.</button><button data-val="E">Ein Mann fährt mit dem Auto und steht im Stau.</button><button data-val="F">Ein Mann rennt zur Straßenbahn.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 5。</b><span class="basis">原文依据：官方 Lösungen 1c：A5, B1, C2, D4, E3, F6</span> 解析：按照片内容对：A 堵车的司机=场景5，B 车站等人的女士=场景1，C 用导航的司机=场景2，D 打电话等车的女士=场景4，E 车里的女士=场景3，F 奔跑的男子=场景6。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Welche Szene passt zu Foto B? / 哪段场景配 Foto B？</div>
+          <div class="opts"><button data-val="A">Eine Frau wartet an der U-Bahn-Station auf ihren Freund.</button><button data-val="B">Ein Mann benutzt im Auto ein Navi.</button><button data-val="C">Eine Frau fährt mit der Straßenbahn in die Stadt.</button><button data-val="D">Eine Frau wartet auf die Straßenbahn und telefoniert.</button><button data-val="E">Ein Mann fährt mit dem Auto und steht im Stau.</button><button data-val="F">Ein Mann rennt zur Straßenbahn.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 1。</b><span class="basis">原文依据：官方 Lösungen 1c：A5, B1, C2, D4, E3, F6</span> 解析：按照片内容对：A 堵车的司机=场景5，B 车站等人的女士=场景1，C 用导航的司机=场景2，D 打电话等车的女士=场景4，E 车里的女士=场景3，F 奔跑的男子=场景6。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Welche Szene passt zu Foto C? / 哪段场景配 Foto C？</div>
+          <div class="opts"><button data-val="A">Eine Frau wartet an der U-Bahn-Station auf ihren Freund.</button><button data-val="B">Ein Mann benutzt im Auto ein Navi.</button><button data-val="C">Eine Frau fährt mit der Straßenbahn in die Stadt.</button><button data-val="D">Eine Frau wartet auf die Straßenbahn und telefoniert.</button><button data-val="E">Ein Mann fährt mit dem Auto und steht im Stau.</button><button data-val="F">Ein Mann rennt zur Straßenbahn.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 2。</b><span class="basis">原文依据：官方 Lösungen 1c：A5, B1, C2, D4, E3, F6</span> 解析：按照片内容对：A 堵车的司机=场景5，B 车站等人的女士=场景1，C 用导航的司机=场景2，D 打电话等车的女士=场景4，E 车里的女士=场景3，F 奔跑的男子=场景6。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">4. Welche Szene passt zu Foto D? / 哪段场景配 Foto D？</div>
+          <div class="opts"><button data-val="A">Eine Frau wartet an der U-Bahn-Station auf ihren Freund.</button><button data-val="B">Ein Mann benutzt im Auto ein Navi.</button><button data-val="C">Eine Frau fährt mit der Straßenbahn in die Stadt.</button><button data-val="D">Eine Frau wartet auf die Straßenbahn und telefoniert.</button><button data-val="E">Ein Mann fährt mit dem Auto und steht im Stau.</button><button data-val="F">Ein Mann rennt zur Straßenbahn.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 4。</b><span class="basis">原文依据：官方 Lösungen 1c：A5, B1, C2, D4, E3, F6</span> 解析：按照片内容对：A 堵车的司机=场景5，B 车站等人的女士=场景1，C 用导航的司机=场景2，D 打电话等车的女士=场景4，E 车里的女士=场景3，F 奔跑的男子=场景6。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">5. Welche Szene passt zu Foto E? / 哪段场景配 Foto E？</div>
+          <div class="opts"><button data-val="A">Eine Frau wartet an der U-Bahn-Station auf ihren Freund.</button><button data-val="B">Ein Mann benutzt im Auto ein Navi.</button><button data-val="C">Eine Frau fährt mit der Straßenbahn in die Stadt.</button><button data-val="D">Eine Frau wartet auf die Straßenbahn und telefoniert.</button><button data-val="E">Ein Mann fährt mit dem Auto und steht im Stau.</button><button data-val="F">Ein Mann rennt zur Straßenbahn.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 3。</b><span class="basis">原文依据：官方 Lösungen 1c：A5, B1, C2, D4, E3, F6</span> 解析：按照片内容对：A 堵车的司机=场景5，B 车站等人的女士=场景1，C 用导航的司机=场景2，D 打电话等车的女士=场景4，E 车里的女士=场景3，F 奔跑的男子=场景6。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">6. Welche Szene passt zu Foto F? / 哪段场景配 Foto F？</div>
+          <div class="opts"><button data-val="A">Eine Frau wartet an der U-Bahn-Station auf ihren Freund.</button><button data-val="B">Ein Mann benutzt im Auto ein Navi.</button><button data-val="C">Eine Frau fährt mit der Straßenbahn in die Stadt.</button><button data-val="D">Eine Frau wartet auf die Straßenbahn und telefoniert.</button><button data-val="E">Ein Mann fährt mit dem Auto und steht im Stau.</button><button data-val="F">Ein Mann rennt zur Straßenbahn.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 6。</b><span class="basis">原文依据：官方 Lösungen 1c：A5, B1, C2, D4, E3, F6</span> 解析：按照片内容对：A 堵车的司机=场景5，B 车站等人的女士=场景1，C 用导航的司机=场景2，D 打电话等车的女士=场景4，E 车里的女士=场景3，F 奔跑的男子=场景6。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· 音频 2.1 六段场景</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05"><span class="who">Szene 1 · Foto B：</span><span class="sent">Ah, super, die U-Bahn kommt gleich.<span class="zh">太好了，地铁马上就来。</span></span><span class="sent">Am Max-Weber-Platz steige ich dann in die Tram.<span class="zh">我在 Max-Weber-Platz 换乘有轨电车。</span></span>
+          <span class="who">Szene 2 · Foto C：</span><span class="sent">Und jetzt noch zum Verkehr: Es ist immer noch viel los auf den Straßen.<span class="zh">接下来是路况：路上车还是很多。</span></span><span class="sent">Am Isartor nach einem Unfall Stau in alle Richtungen. Auf dem mittleren Ring …<span class="zh">Isartor 一带因一起事故，各方向都堵车。环路上……</span></span><span class="sent">So ein Mist! Wo fahr’ ich denn jetzt am besten?<span class="zh">真倒霉！我现在走哪条路最好？</span></span><span class="sent">Komm, Navi, sag mir mal schnell einen besseren Weg.<span class="zh">快，导航，给我说条更好的路。</span></span><span class="sent">Jetzt rechts abbiegen. Danach in 50 Metern links abbiegen.<span class="zh">（导航声）现在右转。然后50米后左转。</span></span><span class="sent">Na, hoffentlich geht das dann schneller.<span class="zh">唉，希望那样能快点。</span></span>
+          <span class="who">Szene 3 · Foto E：</span><span class="sent">Nächster Halt: „Am Gasteig“.<span class="zh">（车内广播）下一站：Am Gasteig。</span></span>
+          <span class="who">Szene 4 · Foto D：</span><span class="sent">Wie immer! Leon ist echt nie pünktlich.<span class="zh">又这样！莱昂从来不准时。</span></span><span class="sent">Ich rufe ihn jetzt mal an. Das Konzert geht ja gleich los.<span class="zh">我现在给他打个电话。音乐会马上要开始了。</span></span><span class="sent">Die Nummer ist vorübergehend nicht erreichbar.<span class="zh">（电话提示音）该号码暂时无法接通。</span></span>
+          <span class="who">Szene 5 · Foto A：</span><span class="sent">Geht es hier nie weiter? Warum fahren die nicht? Ist das nervig!<span class="zh">这儿怎么总不动？他们为什么不开？真烦人！</span></span><span class="sent">Immer ist so viel Verkehr und immer steh’ ich im Stau, wenn ich es eilig habe.<span class="zh">总是车这么多，我一赶时间就堵车。</span></span><span class="sent">Jetzt fahrt doch mal, Mensch! Das gibt es doch nicht! Halloooo?!?<span class="zh">快开啊，老天！真是没法儿了！喂——？！</span></span>
+          <span class="who">Szene 6 · Foto F：</span><span class="sent">Jetzt aber schnell. Hoffentlich schaffe ich es noch. Tamara ist bestimmt sauer.<span class="zh">得快点了。希望还来得及。塔玛拉肯定生气了。</span></span><span class="sent">Komm, jetzt müssen wir uns wirklich beeilen.<span class="zh">来吧，我们现在真的得抓紧了。</span></span><span class="sent">Oh ja, du hast recht. Das Konzert beginnt gleich.<span class="zh">哦对，你说得对。音乐会马上开始。</span></span><span class="sent">Ah, gut. Das nächste Mal fahre ich auch nicht mit dem Auto.<span class="zh">啊，好。下次我也不开车了。</span></span></p>
+      </div>
+    </article>
+
+    <article class="card" id="hoeren22">
+      <span class="badge orig">🎧 原版音频 2.2 · 课本 S. 81 · 练习 2</span>
+      <h3 class="ctitle">对话：Leon 终于到了</h3>
+      <p class="csub">Tamara 在等 Leon。Leon 一路堵车、绕路、找停车位；Tamara 的地铁和有轨电车却一路顺利。</p>
+      <div class="task"><b>课本任务：</b>Hören Sie das Gespräch. Was ist richtig? Ordnen Sie zu.（听对话：哪些说法正确？配对。）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-2_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 2 · Fragen zum Gespräch 回答关于对话的问题（自拟题，答案均有原文依据）</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Warum kommt Leon zu spät? / 莱昂为什么迟到？</div>
+          <div class="opts"><button data-val="A">Er stand im Stau und hat dann keinen Parkplatz gefunden.</button><button data-val="B">Die U-Bahn hatte Verspätung.</button><button data-val="C">Er hat den Zug verpasst.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Er stand im Stau und hat dann keinen Parkplatz gefunden。</b><span class="basis">原文依据：„Und am Isartor war auch noch ein Stau. … Aber dann hab’ ich keinen Parkplatz gefunden.“</span> 解析：两个原因都在原文里：先堵车，绕路后又找不到停车位。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Was hat Leon im Stau gemacht? / 堵车时莱昂做了什么？</div>
+          <div class="opts"><button data-val="A">Er hat mit dem Navi einen anderen Weg gesucht.</button><button data-val="B">Er hat Tamara angerufen.</button><button data-val="C">Er ist ausgestiegen und zu Fuß gegangen.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Er hat mit dem Navi einen anderen Weg gesucht。</b><span class="basis">原文依据：„Ich habe ja ein Navi. Das hat einen anderen Weg gefunden.“</span> 解析：导航帮他找了另一条路（der andere Weg）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Wo steht Leons Auto jetzt? / 莱昂的车现在停在哪儿？</div>
+          <div class="opts"><button data-val="A">Im Parkhaus.</button><button data-val="B">Am Isartor.</button><button data-val="C">Vor dem Konzertsaal.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Im Parkhaus。</b><span class="basis">原文依据：„Im Parkhaus.“</span> 解析：找不到路边停车位，最后停进了停车楼。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Wo war der Stau? / 堵车在哪儿？</div>
+          <div class="opts"><button data-val="A">Am Isartor.</button><button data-val="B">Am Max-Weber-Platz.</button><button data-val="C">Am Gasteig.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Am Isartor。</b><span class="basis">原文依据：„Und am Isartor war auch noch ein Stau.“</span> 解析：Max-Weber-Platz 和 Am Gasteig 是录音 2.1 场景里的地名，别混。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Wie war Tamaras Fahrt? / 塔玛拉的路程怎么样？</div>
+          <div class="opts"><button data-val="A">Alles hat geklappt: keine Verspätung, die Straßenbahn ist gleich gekommen.</button><button data-val="B">Die U-Bahn ist nicht gekommen.</button><button data-val="C">Sie musste lange warten.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Alles hat geklappt。</b><span class="basis">原文依据：„Ja, keine Verspätung bei der U-Bahn. Und die Straßenbahn ist auch gleich gekommen.“</span> 解析：和 Leon 的一路折腾正好相反，Tamara 一路顺利。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· 音频 2.2 对话</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05">
+          <span class="sent">Da bist du ja endlich! War so viel Verkehr?<span class="zh">你总算来了！路上车很多吗？</span></span>
+          <span class="sent">Ja, total. Und am Isartor war auch noch ein Stau.<span class="zh">是啊，特别多。Isartor 那边还堵车了。</span></span>
+          <span class="sent">Und was hast du dann gemacht?<span class="zh">那你后来怎么办的？</span></span>
+          <span class="sent">Ich habe ja ein Navi. Das hat einen anderen Weg gefunden.<span class="zh">我有导航嘛。它找到了一条别的路。</span></span>
+          <span class="sent">Und, war der andere Weg schneller?<span class="zh">那条路更快吗？</span></span>
+          <span class="sent">Ja, schon. Aber dann hab’ ich keinen Parkplatz gefunden.<span class="zh">是快些。但后来我找不到停车位。</span></span>
+          <span class="sent">Oh, und wo stehst du jetzt?<span class="zh">哦，那你现在停在哪儿？</span></span>
+          <span class="sent">Im Parkhaus. Und bei dir? Hat alles geklappt?<span class="zh">在停车楼。你呢？一切顺利吗？</span></span>
+          <span class="sent">Ja, keine Verspätung bei der U-Bahn. Und die Straßenbahn ist auch gleich gekommen.<span class="zh">嗯，地铁没晚点，有轨电车也马上就来了。</span></span>
+        </p>
+      </div>
+    </article>
+
+    <article class="card" id="hoeren23">
+      <span class="badge">课本 S. 82 · 练习 4–5（音频 2.3）</span>
+      <h3 class="ctitle">„Unterwegs“：在火车上提问</h3>
+      <p class="csub">车厢插图里的六个人各问了一个问题（练习 4a）。练习 4b 把它们改成间接问句；„Gut gesagt“（2.3）是乘客不耐烦时的说法；练习 5a 练礼貌提问。</p>
+      <figure class="kbfig"><img src="assets/kb-s82-zug.jpg" alt="课本插图：火车车厢里的乘客与六个问句"><figcaption>Zug-Illustration · S. 82</figcaption></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 六个气泡文字与原图逐字一致。</p>
+      <div class="task"><b>课本任务 4b：</b>Was sagt die Frau am Handy? Ergänzen Sie die Sätze.（把图中的六个直接问句改写成间接问句，先自己改，再展开核对。）</div>
+      <button class="detail-toggle">👀 看答案 · 练习 4b 间接问句（官方 completions）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        1. „Warum fährt der Zug nicht weiter?“ → Ein Mann fragt, <b>warum der Zug nicht weiterfährt</b>.<br>
+        2. „Wo ist hier das Kinderabteil?“ → Jemand fragt, <b>wo hier das Kinderabteil ist</b>.<br>
+        3. „Wann sind wir bei Mama?“ → Ein Kind fragt, <b>wann sie bei Mama sind</b>.<br>
+        4. „Warum ist es hier so warm?“ → Eine Frau fragt, <b>warum es hier so warm ist</b>.<br>
+        5. „Wann kommt der Zug in Berlin an?“ → Eine Frau fragt, <b>wann der Zug in Berlin ankommt</b>.<br>
+        6. „Wohin kann ich den Koffer stellen?“ → Eine Frau will wissen, <b>wohin sie den Koffer stellen kann</b>.<br>
+        规律：W-Frage 变间接问句，疑问词不变，动词移到句末（ankommen 是可分动词：… in Berlin <b>ankommt</b>）。</p>
+      </div>
+      <p style="margin-top:16px"><span class="badge orig">🎧 原版音频 2.3 · „Gut gesagt: Sie sind ungeduldig.“</span></p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-3_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· 音频 2.3</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05"><span class="sent">Jetzt steht der Zug schon eine halbe Stunde!<span class="zh">火车已经停了半个小时了！</span></span>
+          <span class="sent">Mensch, wann geht es weiter?<span class="zh">天哪，什么时候才走啊？</span></span>
+          <span class="sent">Wird die blöde Ampel denn nie grün!?<span class="zh">这该死的信号灯就永远不变绿吗！？</span></span>
+          <span class="sent">Ist das nervig!<span class="zh">真烦人！</span></span>
+          <span class="sent">Das dauert ja ewig!<span class="zh">这也太久了！</span></span></p><p style="line-height:1.9"><b>重点表达：</b>„Mensch, …!“（天哪，……！表不耐烦）、„Das dauert ja ewig!“（这也太久了！）、„blöd“（讨厌的、该死的，口语）。</p>
+      </div>
+      <figure class="kbfig"><img src="assets/kb-s82-schaffnerin.jpg" alt="课本插图：列车员"><figcaption>Die Schaffnerin</figcaption></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 列车员（die Schaffnerin）——有问题就问她。</p>
+      <div class="task"><b>课本任务 5a：</b>Stellen Sie die W-Fragen auf verschiedene Arten.（用不同方式礼貌地提出问题：先自己说，再展开看官方参考说法。）</div>
+      <button class="detail-toggle">👀 看参考说法 · 练习 5a 礼貌提问（官方 Lösungsvorschlag）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        · Könnten Sie mir sagen, wo ich Getränke kaufen kann?<br>
+        · Darf ich fragen, wo ich das Bordbistro finde?<br>
+        · Könnten Sie mir sagen, wann der Zug in Hannover ist?<br>
+        · Entschuldigung, wissen Sie, wo die Toilette ist?<br>
+        · Darf ich fragen, wo es Platz für einen Kinderwagen gibt?<br>
+        这是官方「建议答案」（Lösungsvorschlag）：用 Könnten Sie mir sagen, …? / Darf ich fragen, …? / Wissen Sie, …? 开头，把直接问句变成礼貌的间接问句。</p>
+      </div>
+    </article>
+
+    <article class="card" id="hoeren24">
+      <span class="badge orig">🎧 原版音频 2.4 · 课本 S. 84 · 练习 8b–8d</span>
+      <h3 class="ctitle">对话：Jana 去 Meike 家的路</h3>
+      <p class="csub">Jana 周一中午到慕尼黑，先自己去 Meike 家：钥匙在邻居 Frau Schröter 那里，Meike 在电话里给她指路（练习 8a 的短信就是这段对话的引子）。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-4_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <figure class="kbfig"><img src="assets/kb-s84-plan.jpg" alt="课本 Stadtplan 地图"><figcaption>Stadtplan · S. 84</figcaption></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 84 Stadtplan：BAHNHOF / POST / KIRCHE / KAUFHAUS / SUPERMARKT / SCHULE / PARK / FLUSS，地名与原图逐字一致。对照地图听 2.4 的路线描述。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8b / 8c · Zum Gespräch 2.4 关于对话 2.4</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Übung 8b: Wann und wo treffen sich Jana und Meike? / 两人何时何地见面？</div>
+          <div class="opts"><button data-val="A">Um ungefähr halb zwei bei Meike zu Hause.</button><button data-val="B">Um ungefähr halb zwei bei Jana zu Hause.</button><button data-val="C">Am Montagmittag am Bahnhof.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Um ungefähr halb zwei bei Meike zu Hause。</b><span class="basis">原文依据：„Und natürlich kannst du bei mir übernachten …“ / „Ich hoffe, dass ich um halb zwei da sein kann.“</span> 解析：Jana 是去 Meike 家过夜的人，Meike 争取 halb zwei（一点半）回到自己家，两人是在 <b>Meike 家</b>见面。<b>注意：官方答案册 8b 印作 „… bei Jana zu Hause“，与录音原文矛盾，应为答案册笔误，本页按录音原文作答。</b></div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Übung 8c: Welche Wegbeschreibung ist richtig? / 哪段路线描述正确？</div>
+          <div class="opts"><button data-val="A">Geh über die Kreuzung und dann durch das Kaufhaus gegenüber vom Bahnhof. Danach gehst du die erste Straße links am Park vorbei. Dann bist du schon bei Hausnummer 12.</button><button data-val="B">Geh am Kaufhaus vorbei und dann an der zweiten Straße rechts bis zum Park. Geh links in die Straße und immer geradeaus. Dann bist du schon da. Hausnummer 12 ist rechts.</button><button data-val="C">Geh am Kaufhaus vorbei und dann die zweite Straße links bis zum Park. Jetzt nur noch geradeaus durch den Park, dann bist du schon da. Hausnummer 12 ist gegenüber vom Park.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Text C。</b><span class="basis">原文依据：„… du gehst einfach aus dem Bahnhof raus und dann am Kaufhaus vorbei. Hinter dem Kaufhaus gehst du an der zweiten Straße links und dann bis zum Park. Du gehst dann einfach durch den Park, immer geradeaus. … Die Hausnummer 12 ist gegenüber vom Park.“</span> 解析：官方答案 8c = C。A 错在 „durch das Kaufhaus“ 和 „erste Straße“；B 错在 „zweite Straße rechts“ 和 „Hausnummer 12 ist rechts“。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">👀 看答案 · 练习 8d 介词与格（官方）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>an … vorbei + Dativ</b>（am Kaufhaus vorbei 从商场旁边经过）· <b>durch + Akkusativ</b>（durch den Park 穿过公园）· <b>bis zu + Dativ</b>（bis zum Park 到公园为止）· <b>gegenüber von + Dativ</b>（gegenüber vom Park 在公园对面）。<br>
+        对照录音原文：„… dann am Kaufhaus vorbei“ / „… bis zum Park“ / „… durch den Park“ / „Die Hausnummer 12 ist gegenüber vom Park.“</p>
+      </div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· 音频 2.4 对话</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05">
+          <span class="sent">Hallo Meike!<span class="zh">嗨，迈克！</span></span>
+          <span class="sent">Hallo Jana! Super, dass du nach München kommst.<span class="zh">嗨，亚娜！你能来慕尼黑太好了。</span></span>
+          <span class="sent">Und natürlich kannst du bei mir übernachten, dann haben wir mehr Zeit.<span class="zh">你当然可以住在我家，这样我们相处的时间更多。</span></span>
+          <span class="sent">Oh, super, das freut mich!<span class="zh">哦，太好了，我很高兴！</span></span>
+          <span class="sent">Du kommst mittags an, oder?<span class="zh">你是中午到，对吧？</span></span>
+          <span class="sent">Ja, warte kurz … Der Zug kommt um 11:37 Uhr an.<span class="zh">对，等一下……火车11点37分到。</span></span>
+          <span class="sent">Okay, da muss ich leider noch arbeiten.<span class="zh">好吧，那会儿我还得工作。</span></span>
+          <span class="sent">Aber du kannst einfach allein zu mir kommen.<span class="zh">不过你可以自己先去我家。</span></span>
+          <span class="sent">Den Wohnungsschlüssel gebe ich der Nachbarin, Frau Schröter. Die ist immer da.<span class="zh">公寓钥匙我会给邻居 Schröter 女士。她一直在。</span></span>
+          <span class="sent">Cool, danke dir. Sag mal, wie komme ich noch mal am schnellsten zu dir?<span class="zh">太好了，谢谢你。对了，我怎么去你家最快来着？</span></span>
+          <span class="sent">Letztes Mal sind wir am Bahnhof rechts gegangen, oder?<span class="zh">上次我们是从火车站往右走的，对吧？</span></span>
+          <span class="sent">Ja, genau, du gehst einfach aus dem Bahnhof raus und dann am Kaufhaus vorbei.<span class="zh">对，没错，你从火车站出来，然后经过商场。</span></span>
+          <span class="sent">Hinter dem Kaufhaus gehst du an der zweiten Straße links und dann bis zum Park.<span class="zh">在商场后面，你在第二个路口往左，然后走到公园。</span></span>
+          <span class="sent">Du gehst dann einfach durch den Park, immer geradeaus.<span class="zh">然后你穿过公园，一直往前走。</span></span>
+          <span class="sent">Am Ende vom Park ist schon meine Straße. Die Hausnummer 12 ist gegenüber vom Park.<span class="zh">公园尽头就是我住的街。12号在公园对面。</span></span>
+          <span class="sent">Okay, wie lange dauert das?<span class="zh">好的，要走多久？</span></span>
+          <span class="sent">Zu Fuß brauchst du ungefähr zehn Minuten. Hast du viel Gepäck?<span class="zh">步行大约十分钟。你行李多吗？</span></span>
+          <span class="sent">Nein, nur einen Rucksack. Das ist kein Problem.<span class="zh">不多，就一个背包。没问题。</span></span>
+          <span class="sent">Und wann kommst du nach Hause?<span class="zh">你什么时候回家？</span></span>
+          <span class="sent">Ich hoffe, dass ich um halb zwei da sein kann. Dann können wir noch was essen gehen, okay?<span class="zh">我希望一点半能到家。然后我们还能一起去吃点东西，好吗？</span></span>
+          <span class="sent">Ja, super. Bis Montag also.<span class="zh">好，太好了。那周一见。</span></span>
+          <span class="sent">Ja, bis Montag.<span class="zh">嗯，周一见。</span></span>
+        </p>
+      </div>
+    </article>
+
+    <article class="card" id="hoeren25">
+      <span class="badge orig">🎧 原版音频 2.5 · 课本 S. 84 · 练习 9a</span>
+      <h3 class="ctitle">发音练习：长复合词</h3>
+      <p class="csub">练习 9a „Gut gesagt“ 发音：八个交通主题的长复合词。听原版录音，注意重音落在每个词的第一个组成部分上，跟读时按组成部分切分。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-5_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <button class="detail-toggle">👀 看词汇表 · 音频 2.5 的八个词</button>
+      <div class="detail">
+        <p style="line-height:2.05"><b>das Parkhaus</b> — 停车楼<br>
+          <b>der Kundenservice</b> — 客户服务<br>
+          <b>der Führerschein</b> — 驾照<br>
+          <b>das Verkehrsmittel</b> — 交通工具<br>
+          <b>der Wohnungsschlüssel</b> — 公寓钥匙<br>
+          <b>die Stadtbesichtigung</b> — 城市观光<br>
+          <b>die Platzreservierung</b> — 座位预订<br>
+          <b>die Wegbeschreibung</b> — 路线说明</p><p style="line-height:1.9">切分示例：der Woh-nungs-schlüs-sel（公寓钥匙）、die Weg-be-schrei-bung（路线说明）、das Ver-kehrs-mit-tel（交通工具）。复合词的词性由最后一个组成部分决定。</p>
+      </div>
+    </article>
+
+    <article class="card" id="hoeren26">
+      <span class="badge orig">🎧 原版音频 2.6–2.9 · 课本 S. 87 · 练习 13</span>
+      <h3 class="ctitle">四个火车故事</h3>
+      <p class="csub">四段 „Zug-Geschichten“：大声打电话的女商人、上错车的通勤者、堵门的城铁、提前到达的 ICE。先看照片集词（13a），听故事配对（13b），再用 weil 补全句子（13c）。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s87-foto-a.jpg" alt="课本照片 A"><figcaption>Foto A</figcaption></figure><figure><img src="assets/kb-s87-foto-b.jpg" alt="课本照片 B"><figcaption>Foto B</figcaption></figure><figure><img src="assets/kb-s87-foto-c.jpg" alt="课本照片 C"><figcaption>Foto C</figcaption></figure><figure><img src="assets/kb-s87-foto-d.jpg" alt="课本照片 D"><figcaption>Foto D</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 87 照片 A–D。</p>
+      <p class="who" style="margin-top:18px">Geschichte 1 · 音频 2.6</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-6_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="who" style="margin-top:18px">Geschichte 2 · 音频 2.7</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-7_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="who" style="margin-top:18px">Geschichte 3 · 音频 2.8</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-8_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div><p class="who" style="margin-top:18px">Geschichte 4 · 音频 2.9</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap07_Audio_2-9_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 13b · Ordnen Sie die Geschichten den Fotos zu. 给照片配故事</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Welche Geschichte passt zu Foto A? / 哪个故事配 Foto A？</div>
+          <div class="opts"><button data-val="A">Die Geschäftsfrau telefoniert laut im Zug.</button><button data-val="B">Ein Mann steigt in den falschen Zug.</button><button data-val="C">Eine S-Bahn kann nicht weiterfahren – jemand steht in der Tür.</button><button data-val="D">Ein ICE ist zu früh in Berlin.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Geschichte 2。</b><span class="basis">原文依据：官方 Lösungen 13b：1C, 2A, 3B, 4D</span> 解析：A 奔跑赶车的男子=故事2（上错车）；B 站在车门口的男子=故事3（有人堵门）；C 在车厢里办公的女士=故事1（女商人大声打电话）；D 站台上的 ICE 与行李箱=故事4（提前到达）。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Welche Geschichte passt zu Foto B? / 哪个故事配 Foto B？</div>
+          <div class="opts"><button data-val="A">Die Geschäftsfrau telefoniert laut im Zug.</button><button data-val="B">Ein Mann steigt in den falschen Zug.</button><button data-val="C">Eine S-Bahn kann nicht weiterfahren – jemand steht in der Tür.</button><button data-val="D">Ein ICE ist zu früh in Berlin.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Geschichte 3。</b><span class="basis">原文依据：官方 Lösungen 13b：1C, 2A, 3B, 4D</span> 解析：A 奔跑赶车的男子=故事2（上错车）；B 站在车门口的男子=故事3（有人堵门）；C 在车厢里办公的女士=故事1（女商人大声打电话）；D 站台上的 ICE 与行李箱=故事4（提前到达）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Welche Geschichte passt zu Foto C? / 哪个故事配 Foto C？</div>
+          <div class="opts"><button data-val="A">Die Geschäftsfrau telefoniert laut im Zug.</button><button data-val="B">Ein Mann steigt in den falschen Zug.</button><button data-val="C">Eine S-Bahn kann nicht weiterfahren – jemand steht in der Tür.</button><button data-val="D">Ein ICE ist zu früh in Berlin.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Geschichte 1。</b><span class="basis">原文依据：官方 Lösungen 13b：1C, 2A, 3B, 4D</span> 解析：A 奔跑赶车的男子=故事2（上错车）；B 站在车门口的男子=故事3（有人堵门）；C 在车厢里办公的女士=故事1（女商人大声打电话）；D 站台上的 ICE 与行李箱=故事4（提前到达）。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">4. Welche Geschichte passt zu Foto D? / 哪个故事配 Foto D？</div>
+          <div class="opts"><button data-val="A">Die Geschäftsfrau telefoniert laut im Zug.</button><button data-val="B">Ein Mann steigt in den falschen Zug.</button><button data-val="C">Eine S-Bahn kann nicht weiterfahren – jemand steht in der Tür.</button><button data-val="D">Ein ICE ist zu früh in Berlin.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Geschichte 4。</b><span class="basis">原文依据：官方 Lösungen 13b：1C, 2A, 3B, 4D</span> 解析：A 奔跑赶车的男子=故事2（上错车）；B 站在车门口的男子=故事3（有人堵门）；C 在车厢里办公的女士=故事1（女商人大声打电话）；D 站台上的 ICE 与行李箱=故事4（提前到达）。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">👀 看参考词表 · 练习 13a 给照片集词（官方 Lösungsvorschlag）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>Foto A:</b> … (nicht) pünktlich, abfahren<br>
+        <b>Foto B:</b> Mann, S-Bahn, telefonieren, konzentriert, warten<br>
+        <b>Foto C:</b> Sitzplatz, Laptop, Fenster, arbeiten, unterwegs<br>
+        <b>Foto D:</b> Bahnsteig, ICE, ankommen, schnell fahren, Achtung!<br>
+        这是官方「建议答案」：13a 是开放集词题，答案不唯一，先自己集词再对照。</p>
+      </div>
+      <button class="detail-toggle">👀 看答案 · 练习 13c 用 weil 补全句子（官方）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        1. Im Zug kann man oft nicht arbeiten, weil <b>zum Beispiel eine lustige und laute Reisegruppe im Zug ist oder weil jemand laut telefoniert</b>.<br>
+        2. Die Menschen im Zug haben geklatscht, weil <b>die Geschäftsfrau ihr Telefonat beendet hat</b>.<br>
+        3. Der Mann hat den Zug noch bekommen, aber <b>er ist in den falschen Zug gestiegen</b>.<br>
+        4. Eine S-Bahn konnte nicht weiterfahren, weil <b>jemand in der Tür stand und auf seinen Freund gewartet hat</b>.<br>
+        5. Der Zug nach Berlin ist schneller gefahren, weil <b>er Verspätung hatte</b>.<br>
+        6. Der Zug ist in Berlin angekommen und war <b>10 Minuten zu früh</b>（依据录音 2.9 原文：„Wir sind jetzt 10 Minuten zu früh in Berlin.“）。<br>
+        注意 weil 从句里动词放句末：… weil jemand in der Tür <b>stand</b> und … <b>gewartet hat</b>。</p>
+      </div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· Geschichte 1 · 音频 2.6</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05">
+          <span class="sent">Eine Geschichte aus dem Zug? Ja, da weiß ich was.<span class="zh">火车上的故事？有，我知道一个。</span></span>
+          <span class="sent">Das kennt ja jeder: Man sitzt im Zug, möchte lesen oder arbeiten, aber es geht nicht, weil zum Beispiel eine lustige und laute Reisegruppe im Zug ist oder weil jemand laut telefoniert – wie die Geschäftsfrau letzte Woche im Zug.<span class="zh">大家都遇到过：坐在火车上想看书或工作，却不行，因为比如车上有个又热闹又吵的旅行团，或者有人大声打电话——就像上周火车上那位女商人。</span></span>
+          <span class="sent">Sie hat sehr laut telefoniert und über Details wie Zahlen, Probleme in der Firma mit Geschäftspartnern oder auch mit Kollegen gesprochen.<span class="zh">她打电话声音很大，谈数字、公司里的问题，跟合作伙伴或同事聊。</span></span>
+          <span class="sent">Alle im Abteil konnten und mussten mithören.<span class="zh">整个车厢的人都能听到，也不得不听。</span></span>
+          <span class="sent">Nach einiger Zeit hat die Geschäftsfrau plötzlich gesagt: „Ach, entschuldige, ich muss jetzt Schluss machen. Ich schreibe dir alles andere in einer Mail.“<span class="zh">过了一会儿，那位女商人突然说：“啊，不好意思，我得挂了。其他的事我写邮件告诉你。”</span></span>
+          <span class="sent">Mein Nachbar hat geklatscht, ich habe sofort mitgemacht und dann haben fast alle Leute im Wagen geklatscht.<span class="zh">我旁边的乘客鼓起掌来，我立刻跟着鼓，然后车厢里几乎所有人都鼓掌了。</span></span>
+          <span class="sent">Ich glaube, so schnell telefoniert die Frau nicht mehr laut im Zug …<span class="zh">我想，这位女士不会再这么快在火车上大声打电话了……</span></span>
+        </p>
+      </div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· Geschichte 2 · 音频 2.7</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05">
+          <span class="sent">Eine Zug-Geschichte von mir? Ach ja.<span class="zh">我的一个火车故事？啊，有了。</span></span>
+          <span class="sent">Ich fahre viel mit dem Zug: Ich pendle jeden Morgen nach Frankfurt zur Arbeit.<span class="zh">我经常坐火车：每天早上通勤去法兰克福上班。</span></span>
+          <span class="sent">Einmal war ich morgens sehr spät dran. Ich hatte es eilig und der Zug war schon am Gleis und sollte gleich losfahren.<span class="zh">有一次我早上特别赶。时间很紧，火车已经在站台了，马上要开。</span></span>
+          <span class="sent">Ich bin, so schnell ich konnte, zum Zug gelaufen und habe ihn noch bekommen.<span class="zh">我以最快的速度跑向火车，总算赶上了。</span></span>
+          <span class="sent">Hinter mir sind die Türen zugegangen und der Zug ist losgefahren.<span class="zh">我身后的门关上了，火车开动了。</span></span>
+          <span class="sent">Ich habe mich auf einen Platz gesetzt und ein Buch gelesen.<span class="zh">我找了个座位坐下，看起书来。</span></span>
+          <span class="sent">An der dritten oder vierten Haltestelle habe ich aus dem Fenster gesehen. Wo war ich? Ich habe den Bahnhof noch nie gesehen!<span class="zh">到第三或第四站时，我往窗外一看。我这是在哪儿？这个车站我从没见过！</span></span>
+          <span class="sent">Ich habe meinen Nachbarn gefragt: „Entschuldigung, ist das der Zug nach Frankfurt?“ – „Frankfurt? Nein, der Zug fährt nach Hamburg.“<span class="zh">我问旁边的乘客：“不好意思，这是去法兰克福的火车吗？”——“法兰克福？不，这趟车去汉堡。”</span></span>
+          <span class="sent">Ich bin in den falschen Zug gestiegen! An dem Tag bin ich zwei Stunden zu spät zur Arbeit gekommen.<span class="zh">我上错车了！那天我上班迟到了两个小时。</span></span>
+        </p>
+      </div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· Geschichte 3 · 音频 2.8</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05">
+          <span class="sent">Letzte Woche war ich mal wieder mit der S-Bahn auf dem Weg zur Arbeit.<span class="zh">上周我又坐城铁去上班。</span></span>
+          <span class="sent">Am Ostbahnhof hat der Zug sehr lange gestanden und die Türen sind nicht zugegangen.<span class="zh">在东站，火车停了很久，门一直关不上。</span></span>
+          <span class="sent">Ich war nervös, denn ich hatte einen wichtigen Termin.<span class="zh">我很紧张，因为我有个重要的约会。</span></span>
+          <span class="sent">Was war da schon wieder los???<span class="zh">又出什么事了？？？</span></span>
+          <span class="sent">Dann ist eine Durchsage gekommen und alle im Zug mussten lachen, ich auch.<span class="zh">然后广播响了，车上所有人都笑了，我也笑了。</span></span>
+          <span class="sent">Die Durchsage war ungefähr so: „Gehen Sie bitte aus der Tür, wir können sonst nicht weiterfahren! Wenn Sie auf einen Freund warten möchten, fahren Sie bitte mit dem Auto!“<span class="zh">广播大概是这样说的：“请您离开车门，否则我们无法继续行驶！如果您想等朋友，请您开车吧！”</span></span>
+          <span class="sent">Das war lustig, aber zu meinem Termin bin ich an diesem Tag trotzdem zu spät gekommen.<span class="zh">是挺好笑的，但那天我还是迟到了。</span></span>
+        </p>
+      </div>
+      <button class="detail-toggle">👀 看听力原文（逐句点译）· Geschichte 4 · 音频 2.9</button>
+      <div class="detail">
+        <p class="otext" style="line-height:2.05">
+          <span class="sent">Eine lustige Zug-Geschichte? Ja, also, ich war mal im ICE von Augsburg nach Berlin unterwegs.<span class="zh">一个有趣的火车故事？有啊，我有一次坐 ICE 从奥格斯堡去柏林。</span></span>
+          <span class="sent">Alles war in Ordnung. Auf einmal hat es eine Durchsage gegeben:<span class="zh">一切正常。突然广播响了：</span></span>
+          <span class="sent">„Sehr geehrte Fahrgäste, im Moment haben wir leider Verspätung. Wir kommen 20 Minuten später in Berlin an.“<span class="zh">“尊敬的旅客，我们很抱歉，目前列车晚点。我们将晚20分钟到达柏林。”</span></span>
+          <span class="sent">„Wir möchten aber gerne pünktlich sein, also fahren wir jetzt schneller und hoffen, dass wir doch noch pünktlich ankommen.“<span class="zh">“但我们想准点，所以现在加速行驶，希望还能准时到达。”</span></span>
+          <span class="sent">Kurz vor dem Bahnhof in Berlin ist dann die nächste Durchsage gekommen:<span class="zh">快到柏林站时，又响起了广播：</span></span>
+          <span class="sent">„Sehr geehrte Fahrgäste, wir sind jetzt 10 Minuten zu früh in Berlin. Leider ist unser Gleis noch nicht frei. Wir kommen deshalb auf Gleis 7 an und nicht auf Gleis 15.“<span class="zh">“尊敬的旅客，我们现在提前10分钟到达柏林。很抱歉，我们的站台还没空出来。所以我们改在7站台到达，不在15站台。”</span></span>
+          <span class="sent">Alle Leute im Zug haben gelacht.<span class="zh">车上所有人都笑了。</span></span>
+        </p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <div class="end-card">
+    <h3>第 7 章 Lesen &amp; Hören 到此完成 🎉</h3>
+    <p>学完自检：六篇阅读能不看翻译读下来吗？九段听力能不看原文听懂大意吗？S. 89 的句式与语法，能自己说出几个？<br>下一章（Kapitel 8 „Gelernt ist gelernt!“）</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="l1">Netzwerk neu A2 · 第 7 章 Lesen &amp; Hören 精讲</div>
+  <div class="l2">教材原文与官方答案 © Ernst Klett Sprachen GmbH；本页为课堂教学辅助材料，听力为出版社原版音频，阅读朗读为合成音频（已逐处标注）。<br>Margitta专研 · 你好德语</div>
+</footer>
+
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
