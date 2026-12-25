@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netzwerk neu A2 · 第 2 章 Lesen &amp; Hören 精讲 | Margitta专研</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a2">A2</span></span>
+    <span class="tag">第 2 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main>
+  <section class="unit-head">
+    <div class="no">KAPITEL 2 · LESEN &amp; HÖREN</div>
+    <h1>Nach der Schulzeit</h1>
+    <div class="zh">毕业之后 —— 回忆上学时光 · 谈毕业后的路 · 说自己的看法</div>
+    <p>紧贴《Netzwerk neu A2》课本第 2 章（书 S. 18–27）：阅读原文逐字录自课本，逐句点译；听力使用<b>出版社原版音频</b>（音频 1.8–1.17），原文默认折叠、做完题再看。阅读朗读为合成音频（已标注）：整篇朗读分常速、慢速两档，每句可点 🔊 逐句点读。每道题的答案都对照官方 Lösungen，并给出原文依据。本章末尾的 Netzwerk-WG 视频部分按惯例不收录。</p>
+    <div class="stats">
+      <div class="stat"><b>2</b><span>组阅读原文</span></div>
+      <div class="stat"><b>10</b><span>段原版听力</span></div>
+      <div class="stat"><b>26</b><span>道互动小题</span></div>
+      <div class="stat"><b>3</b><span>档朗读语速</span></div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">本章精讲设计</h2>
+  <p class="sec-sub">从读懂、听懂，到自己开口读出来</p>
+  <section class="five">
+    <div class="f"><div class="thumb"><img src="assets/five-1.jpg" alt=""></div><div class="fbody"><h3><span class="num">01</span>原文精读</h3><p>阅读原文与课本逐字一致，保留页码、练习号；点任意一句，中文翻译立刻展开，读不懂的地方不跳过。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-2.jpg" alt=""></div><div class="fbody"><h3><span class="num">02</span>逐句对照</h3><p>每篇阅读、每段听力原文都做成「一句德语 + 一句中文」，先自己读、自己听，再点开核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-3.jpg" alt=""></div><div class="fbody"><h3><span class="num">03</span>整篇朗读 · 逐句点读</h3><p>阅读配合成朗读：整篇常速 / 慢速当听力材料练，每句可点 🔊 只听这一句。听力是原版录音，可用 0.75× 慢速播放。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-4.jpg" alt=""></div><div class="fbody"><h3><span class="num">04</span>原版听力</h3><p>第 2 章 10 段听力全部使用出版社原版 MP3（音频 1.8–1.17），不是合成音冒充原版。音频与课本编号的对应按文件顺序与时长核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-5.jpg" alt=""></div><div class="fbody"><h3><span class="num">05</span>互动做题 · 答案解析</h3><p>点选即判对错；每题展开「正确答案 + 原文依据 + 中文解析」，干扰项为什么错也讲清楚。</p></div></div>
+  </section>
+
+  <nav class="modnav" id="modnav">
+    <button class="on" data-go="lesen">📖 阅读精讲 Lesen</button>
+    <button data-go="kurzundklar">🧾 句式与语法 kurz und klar</button>
+    <button data-go="hoeren">🎧 听力精讲 Hören</button>
+  </nav>
+
+<section class="module" id="lesen">
+    <div class="mod-head">
+      <h2>Lesen · 阅读精讲</h2>
+      <p class="meta">共 <b>2 组</b>阅读原文（课本 S. 20 与 S. 24–25）。用法：先自己读一遍 → 点句子看中文 → 听整篇朗读（常速 / 慢速）或逐句点读跟读 → 做互动题 → 展开下方看重点词汇与句式。课本 S. 27 的全章句式与语法总结在阅读之后单独成节。</p>
+    </div>
+    <div class="cards">
+
+<article class="card" id="lesen01">
+      <span class="badge">课本 S. 20 · 练习 3a</span>
+      <h3 class="ctitle">Schule – eine schöne Zeit? 学校——一段美好的时光？</h3>
+      <p class="csub">学校平台上的八条留言（1–4 与 A–D）：每个人回忆自己的学生时代，其中两两呼应。</p>
+      <figure><img src="assets/kb-s20-plattform.jpg" alt="课本 S. 20 学校平台页面" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 20 学校平台页眉（Suche / Plattform / Schule / Finde Freunde 与原图逐字一致）；留言正文见下方逐句精读。</p>
+      <div class="task"><b>练习 3a · Erinnerungen an die Schule. Lesen Sie die Einträge auf der Schulplattform. Je zwei Einträge passen zusammen. Ordnen Sie zu.</b>（读学校平台上的留言：两条两条互相呼应，把它们配起来。先读原文，下面的互动题就是这一题。）</div>
+      <p class="otext"><span class="who">1 · Ole Jansen · Schulzeit: 2005–2014：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wollte immer erwachsen sein.<span class="zh">我以前一直想长大成人。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das verstehe ich jetzt gar nicht mehr.<span class="zh">现在我完全不能理解这一点了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In der Schule hatte ich so viel Freizeit.<span class="zh">上学时我有那么多空闲时间。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und sechs Wochen Sommerferien!<span class="zh">还有六周暑假！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da musste man nichts machen und konnte immer ins Schwimmbad fahren.<span class="zh">那时候什么都不用做，还能总去游泳池。</span></span>
+      </p><p class="otext"><span class="who">2 · Sorin Popa · Schulzeit: 1993–1998：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin erst mit 14 Jahren nach Deutschland gekommen.<span class="zh">我 14 岁才来到德国。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Anfang war es schwer, ich konnte ja die Sprache nicht richtig sprechen.<span class="zh">一开始很难，我当时语言说得不好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber nach ein paar Monaten hatte ich viele Freunde und dann war alles gut.<span class="zh">但几个月后我有了很多朋友，一切就都好了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hatte mit ihnen immer einen Riesenspaß!<span class="zh">和他们在一起总是特别开心！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hauptsache, wir konnten uns jeden Tag sehen.<span class="zh">最重要的是，我们每天都能见面。</span></span>
+      </p><p class="otext"><span class="who">3 · Sybille Michel · Schulzeit: 1996–2002：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wer kennt noch die Englischlehrerin Frau Lindner?<span class="zh">谁还记得英语老师 Lindner 女士？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir sollten jeden Tag 30 Wörter lernen und mussten dreimal pro Woche einen Vokabeltest schreiben.<span class="zh">我们每天要学 30 个单词，每周还要考三次词汇。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man durfte keinen Fehler machen, sie war sofort wütend.<span class="zh">一个错误都不能犯，她会立刻生气。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zum Glück hatte ich auch tolle Lehrer und der Direktor war nett!<span class="zh">幸好我也有很棒的老师，校长人也很好！</span></span>
+      </p><p class="otext"><span class="who">4 · Nael Sanchez · Schulzeit: 2003–2012：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich musste jeden Tag schon um sechs Uhr aufstehen.<span class="zh">我每天早上六点就得起床。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Schrecklich!<span class="zh">太可怕了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe auf dem Land gewohnt und musste mit dem Bus um sieben Uhr zur Schule fahren.<span class="zh">我住在乡下，必须七点坐公交去学校。</span></span>
+      </p><p class="otext"><span class="who">A · Kati Grubens · Schulzeit: 1993–2000：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, Frau Lindner war sehr streng.<span class="zh">是的，Lindner 女士非常严格。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ich denke gern an die Schule.<span class="zh">但我很喜欢回忆学校时光。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hatte gute Lehrer und der Unterricht hat meistens Spaß gemacht.<span class="zh">我的老师都很好，上课大多很有趣。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe kurz vor dem Abitur die Schule gewechselt, aber mit vielen Freunden von der alten Schule habe ich heute noch Kontakt.<span class="zh">我在高考前不久转了学，但和老学校的很多朋友至今还有联系。</span></span>
+      </p><p class="otext"><span class="who">B · Anna Keindl · Schulzeit: 2010–2019：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich musste erst um Viertel nach sieben aufstehen, immer noch früh …<span class="zh">我早上七点一刻才必须起床，还是很早……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt bin ich an der Uni und kann wenigstens an zwei Tagen später kommen.<span class="zh">现在我上大学了，至少有两天可以晚点到。</span></span>
+      </p><p class="otext"><span class="who">C · Liam Davis · Schulzeit: 1989–1998：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Oh ja, die Freunde waren auch für mich immer wichtig.<span class="zh">哦是的，朋友对我来说也一直很重要。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe viele lustige Erinnerungen an die Schulzeit.<span class="zh">我对学生时代有很多有趣的回忆。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Partys waren auch immer witzig.<span class="zh">聚会也总是很有意思。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nur das Essen in der Cafeteria war furchtbar.<span class="zh">只有食堂的饭难吃极了。</span></span>
+      </p><p class="otext"><span class="who">D · Emin Özer · Schulzeit: 2006–2015：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, das kenne ich gut.<span class="zh">是的，这个我太懂了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt arbeite ich in einem Reisebüro und habe so wenig Zeit.<span class="zh">现在我在一家旅行社工作，时间特别少。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In der Schulzeit konnte ich nachmittags meine Freunde treffen und alle paar Wochen waren Ferien.<span class="zh">上学时我下午能和朋友见面，每隔几周就有假期。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich konnte ausschlafen!<span class="zh">我能睡懒觉！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen01_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber heute …<span class="zh">但现在……</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap02_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap02_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 3a · Je zwei Einträge passen zusammen. Ordnen Sie zu. 哪两条留言互相呼应？</div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">1. Eintrag 1 (Ole Jansen) passt zu ______</div>
+          <div class="opts"><button data-val="A">A Eintrag A</button><button data-val="B">B Eintrag B</button><button data-val="C">C Eintrag C</button><button data-val="D">D Eintrag D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D Eintrag D。</b><span class='basis'>原文依据：Ole: „Da musste man nichts machen und konnte immer ins Schwimmbad fahren.“ – Emin (D): „In der Schulzeit konnte ich nachmittags meine Freunde treffen … Ich konnte ausschlafen!“</span> 解析：两条都怀念上学时的空闲与假期：Ole 说那时什么都不用做、还能去游泳，Emin 说那时下午能见朋友、还能睡懒觉，如今工作了没时间。官方答案 1D。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Eintrag 2 (Sorin Popa) passt zu ______</div>
+          <div class="opts"><button data-val="A">A Eintrag A</button><button data-val="B">B Eintrag B</button><button data-val="C">C Eintrag C</button><button data-val="D">D Eintrag D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Eintrag C。</b><span class='basis'>原文依据：Sorin: „Hauptsache, wir konnten uns jeden Tag sehen.“ – Liam (C): „Oh ja, die Freunde waren auch für mich immer wichtig.“</span> 解析：两条的核心都是 Freunde（朋友）：Sorin 说最重要的是每天能和朋友见面，Liam 开头就用 „auch für mich“ 呼应。官方答案 2C。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Eintrag 3 (Sybille Michel) passt zu ______</div>
+          <div class="opts"><button data-val="A">A Eintrag A</button><button data-val="B">B Eintrag B</button><button data-val="C">C Eintrag C</button><button data-val="D">D Eintrag D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Eintrag A。</b><span class='basis'>原文依据：Sybille: „Wer kennt noch die Englischlehrerin Frau Lindner?“ – Kati (A): „Ja, Frau Lindner war sehr streng.“</span> 解析：Kati 直接接上 Frau Lindner 这个名字，并评价她 „sehr streng“，正好回应 Sybille 对这位老师的回忆。官方答案 3A。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Eintrag 4 (Nael Sanchez) passt zu ______</div>
+          <div class="opts"><button data-val="A">A Eintrag A</button><button data-val="B">B Eintrag B</button><button data-val="C">C Eintrag C</button><button data-val="D">D Eintrag D</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Eintrag B。</b><span class='basis'>原文依据：Nael: „Ich musste jeden Tag schon um sechs Uhr aufstehen.“ – Anna (B): „Ich musste erst um Viertel nach sieben aufstehen, immer noch früh …“</span> 解析：两条都谈 aufstehen（起床时间）：Nael 六点，Anna 七点一刻——Anna 的 „erst“ 正是拿自己的时间跟早起的人比。官方答案 4B。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">erwachsen sein</td><td>短语</td><td>成年、长大成人</td><td>Ich wollte immer erwachsen sein.</td></tr><tr><td class="de">die Freizeit</td><td>名词（阴性）</td><td>空闲时间</td><td>In der Schule hatte ich so viel Freizeit.</td></tr><tr><td class="de">das Schwimmbad, -bäder</td><td>名词（中性）</td><td>游泳池</td><td>konnte immer ins Schwimmbad fahren</td></tr><tr><td class="de">die Sprache, -n</td><td>名词（阴性）</td><td>语言</td><td>ich konnte ja die Sprache nicht richtig sprechen</td></tr><tr><td class="de">der Riesenspaß</td><td>名词（阳性）</td><td>特别大的乐趣</td><td>Ich hatte mit ihnen immer einen Riesenspaß!</td></tr><tr><td class="de">streng</td><td>形容词</td><td>严格的</td><td>Frau Lindner war sehr streng.</td></tr><tr><td class="de">wütend</td><td>形容词</td><td>生气的</td><td>sie war sofort wütend</td></tr><tr><td class="de">der Direktor, -en</td><td>名词（阳性）</td><td>校长</td><td>der Direktor war nett</td></tr><tr><td class="de">auf dem Land wohnen</td><td>短语</td><td>住在乡下</td><td>Ich habe auf dem Land gewohnt.</td></tr><tr><td class="de">die Schule wechseln</td><td>短语</td><td>转学</td><td>Ich habe kurz vor dem Abitur die Schule gewechselt.</td></tr><tr><td class="de">das Abitur</td><td>名词（中性）</td><td>德国高中毕业考（大学入学资格）</td><td>kurz vor dem Abitur</td></tr><tr><td class="de">das Reisebüro, -s</td><td>名词（中性）</td><td>旅行社</td><td>Jetzt arbeite ich in einem Reisebüro.</td></tr><tr><td class="de">die Cafeteria</td><td>名词（阴性）</td><td>食堂、小吃部</td><td>das Essen in der Cafeteria war furchtbar</td></tr><tr><td class="de">furchtbar</td><td>形容词</td><td>可怕的、糟透的</td><td>war furchtbar</td></tr><tr><td class="de">ausschlafen</td><td>动词（可分）</td><td>睡懒觉、睡足</td><td>Ich konnte ausschlafen!</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">Ich wollte immer … sein.</div><div class="pzh">我以前一直想……（wollen 的过去时 wollte：谈过去的愿望）　例句：Ich wollte immer erwachsen sein.</div></div><div class="pat"><div class="pde">Da musste man nichts machen und konnte immer …</div><div class="pzh">那时候什么都不用做，还能总是……（müssen/können 过去时 + man）　例句：Da musste man nichts machen und konnte immer ausschlafen.</div></div><div class="pat"><div class="pde">Man durfte keinen Fehler machen.</div><div class="pzh">一个错误都不许犯。（dürfen 过去时 durfte + 否定）　例句：Man durfte nicht zu spät kommen.</div></div><div class="pat"><div class="pde">Hauptsache, wir konnten uns jeden Tag sehen.</div><div class="pzh">最重要的是，我们每天都能见面。　例句：Hauptsache, wir konnten zusammen lernen.</div></div><div class="pat"><div class="pde">Zum Glück hatte ich auch …</div><div class="pzh">幸好我也有……　例句：Zum Glück hatte ich auch nette Lehrer.</div></div><h4><span class='dot'></span>练习 3b · Modalverben im Präteritum（课本原题：标出 3a 中的情态动词过去时）</h4><p>原文里出现的过去时形式：<b>wollte</b>（wollen）、<b>musste / mussten</b>（müssen）、<b>konnte / konnten</b>（können）、<b>sollten</b>（sollen）、<b>durfte</b>（dürfen）。完整变位表在本页 kurz und klar 板块里。</p></div>
+    </article>
+
+<article class="card" id="lesen02">
+      <span class="badge">课本 S. 24–25 · 练习 11</span>
+      <h3 class="ctitle">Schultypen in Deutschland 德国的学校类型</h3>
+      <p class="csub">四个人介绍自己上过的学校：Realschule（实科中学）、Hauptschule（主干中学）、Gymnasium（文理中学）、Gesamtschule（综合中学）。</p>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 四张圆形肖像照与课本原图人物特征一致，按原比例完整呈现。</p>
+      <figure><img src="assets/kb-s24-sebastian.jpg" alt="课本照片 · Sebastian Lamm" style="width:150px;height:auto;border-radius:50%"></figure>
+      <p class="otext"><span class="who">Sebastian Lamm：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich war in der Realschule, dort hat es mir eigentlich gut gefallen.<span class="zh">我上的是实科中学，我在那里其实挺开心的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir haben viel gelernt.<span class="zh">我们学了很多东西。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir hatten auch Praktika und die Schule dauert nur sechs Jahre.<span class="zh">我们还有实习，学校总共只读六年。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mathe war für mich ziemlich schwer – das muss ich jetzt nicht mehr lernen!<span class="zh">数学对我来说相当难——现在不用再学啦！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe meinen Realschulabschluss geschafft und beginne jetzt eine Ausbildung zum Physiotherapeuten.<span class="zh">我拿到了实科中学毕业证，现在开始接受物理治疗师的职业培训。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht mache ich später noch das Abitur und studiere.<span class="zh">也许我以后还会考 Abitur 再上大学。</span></span>
+      </p><figure><img src="assets/kb-s24-vanessa.jpg" alt="课本照片 · Vanessa Freytag" style="width:150px;height:auto;border-radius:50%"></figure>
+      <p class="otext"><span class="who">Vanessa Freytag：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich war fünf Jahre in der Hauptschule.<span class="zh">我在主干中学读了五年。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir hatten nicht so viele Fächer, zum Beispiel nur eine Fremdsprache – das ist schade.<span class="zh">我们的科目不多，比如只有一门外语——很可惜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Deutsch, Mathe und die Vorbereitung auf die Arbeitswelt waren besonders wichtig.<span class="zh">德语、数学和为职场做准备特别重要。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir haben oft Projekte gemacht, das war super.<span class="zh">我们经常做项目，特别棒。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Seit dem Hauptschulabschluss bin ich Azubi in einer Arztpraxis.<span class="zh">拿到主干中学毕业证后，我在一家诊所当学徒。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bald bin ich fertig und kann zum Glück als Arzthelferin bleiben.<span class="zh">我马上就结业了，幸运的是可以留下来做医师助理。</span></span>
+      </p><figure><img src="assets/kb-s25-defne.jpg" alt="课本照片 · Defne Yilmaz" style="width:150px;height:auto;border-radius:50%"></figure>
+      <p class="otext"><span class="who">Defne Yilmaz：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe vor zwei Monaten Abitur gemacht.<span class="zh">我两个月前通过了 Abitur。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte später Biologie studieren, aber jetzt mache ich erst mal ein Praktikum.<span class="zh">我想以后学生物学，但现在先做一份实习。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte endlich das Berufsleben kennenlernen.<span class="zh">我想终于了解一下职场生活。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich war acht Jahre im Gymnasium.<span class="zh">我在文理中学读了八年。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Physik, Chemie und Biologie waren meine Lieblingsfächer.<span class="zh">物理、化学和生物是我最喜欢的科目。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe auch zwei Sprachen gelernt: Englisch und Spanisch.<span class="zh">我还学了两门语言：英语和西班牙语。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Nachmittag hatten wir fast jeden Tag Unterricht, das war oft stressig.<span class="zh">我们几乎每天下午都有课，常常很紧张忙碌。</span></span>
+      </p><figure><img src="assets/kb-s25-darian.jpg" alt="课本照片 · Darian Kulprin" style="width:150px;height:auto;border-radius:50%"></figure>
+      <p class="otext"><span class="who">Darian Kulprin：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich war nach der Grundschule sechs Jahre in einer Gesamtschule.<span class="zh">小学之后我在综合中学读了六年。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde den Schultyp gut, weil man dort alle Abschlüsse machen kann.<span class="zh">我觉得这种学校很好，因为在那里所有毕业证都能考。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man muss also nicht schon mit zehn Jahren wählen.<span class="zh">也就是说不用十岁就做选择。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für mich war der Realschulabschluss perfekt, weil ich eine Ausbildung machen wollte.<span class="zh">对我来说实科毕业证最合适，因为我想做职业培训。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir mussten viel lernen, manchmal zu viel, finde ich.<span class="zh">我们要学很多，有时太多了，我觉得。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_Lesen02_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt bin ich fertig und habe eine Lehre als Bankkaufmann angefangen.<span class="zh">现在我毕业了，开始做银行职员的学徒培训。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap02_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap02_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="task"><b>练习 11a · Das Schulsystem in Hessen. Sehen Sie die Grafik an. Welche Schultypen gibt es? Wie lange dauern sie? Welchen Abschluss macht man dort?</b>（黑森州学制图，课本 S. 24：）Grundschule 小学 4 年之后分四路——<b>Hauptschule</b>（5 年 → Hauptschulabschluss → Ausbildung）；<b>Realschule</b>（6 年 → Realschulabschluss → Ausbildung oder Fachoberschule）；<b>Gymnasium</b>（8 oder 9 Jahre → Abitur → Ausbildung oder Universität）；<b>Gesamtschule</b>（bis zu 9 Jahre → 三种 Abschluss 都可以 → Ausbildung oder Universität）。注：Mit einem Haupt- oder Realschulabschluss kann man auch noch länger in die Schule gehen und einen anderen Abschluss machen.</div>
+      <button class="detail-toggle" type="button">👀 练习 11b 参考答案（官方 Lösungen · 点开逐人看）</button>
+      <div class="detail"><p>课本原题是填表（Schultyp / Dauer / Fächer / Schulabschluss / gut / nicht so gut），这里按课本原样逐人折叠给出官方答案，自己先填完再核对。</p><button class="detail-toggle" type="button">Sebastian Lamm 的答案</button>
+      <div class="detail"><p>Realschule；6 Jahre；Realschulabschluss；gut: Praktika；nicht so gut: fand Mathe schwer</p></div><button class="detail-toggle" type="button">Vanessa Freytag 的答案</button>
+      <div class="detail"><p>Hauptschule；5 Jahre；Fächer: nicht so viele, nur eine Fremdsprache；besonders wichtig: Deutsch und Mathe, Vorbereitung auf die Arbeitswelt；Hauptschulabschluss；gut: Projekte (zur Vorbereitung auf die Arbeitswelt)；nicht so gut: nur eine Fremdsprache</p></div><button class="detail-toggle" type="button">Defne Yilmaz 的答案</button>
+      <div class="detail"><p>Gymnasium；8 Jahre；Lieblingsfächer: Physik, Chemie, Biologie；zwei Fremdsprachen: Englisch und Spanisch；Abitur；gut: Physik, Chemie, Biologie；nicht so gut: Unterricht am Nachmittag, stressig (Berufsleben nicht kennengelernt)</p></div><button class="detail-toggle" type="button">Darian Kulprin 的答案</button>
+      <div class="detail"><p>Gesamtschule；6 Jahre；Realschulabschluss；gut: man muss sich nicht mit 10 Jahren für einen Schultyp entscheiden, man kann auf der Gesamtschule alle Abschlüsse machen；nicht so gut: mussten manchmal zu viel lernen</p></div></div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">die Realschule, -n</td><td>名词（阴性）</td><td>实科中学</td><td>Ich war in der Realschule.</td></tr><tr><td class="de">die Hauptschule, -n</td><td>名词（阴性）</td><td>主干中学</td><td>Ich war fünf Jahre in der Hauptschule.</td></tr><tr><td class="de">das Gymnasium, Gymnasien</td><td>名词（中性）</td><td>文理中学</td><td>Ich war acht Jahre im Gymnasium.</td></tr><tr><td class="de">die Gesamtschule, -n</td><td>名词（阴性）</td><td>综合中学</td><td>sechs Jahre in einer Gesamtschule</td></tr><tr><td class="de">das Praktikum, Praktika</td><td>名词（中性）</td><td>实习</td><td>Wir hatten auch Praktika.</td></tr><tr><td class="de">der Abschluss, -schlüsse</td><td>名词（阳性）</td><td>毕业（证）</td><td>meinen Realschulabschluss geschafft</td></tr><tr><td class="de">die Ausbildung, -en</td><td>名词（阴性）</td><td>职业培训</td><td>eine Ausbildung zum Physiotherapeuten</td></tr><tr><td class="de">der Physiotherapeut, -en</td><td>名词（阳性）</td><td>物理治疗师</td><td>Ausbildung zum Physiotherapeuten</td></tr><tr><td class="de">die Fremdsprache, -n</td><td>名词（阴性）</td><td>外语</td><td>nur eine Fremdsprache</td></tr><tr><td class="de">die Arbeitswelt</td><td>名词（阴性）</td><td>职场、就业世界</td><td>Vorbereitung auf die Arbeitswelt</td></tr><tr><td class="de">der Azubi, -s</td><td>名词（阳性）</td><td>学徒、培训生</td><td>bin ich Azubi in einer Arztpraxis</td></tr><tr><td class="de">die Arztpraxis, -praxen</td><td>名词（阴性）</td><td>诊所</td><td>Azubi in einer Arztpraxis</td></tr><tr><td class="de">die Arzthelferin, -nen</td><td>名词（阴性）</td><td>医师助理（女）</td><td>als Arzthelferin bleiben</td></tr><tr><td class="de">das Lieblingsfach, -fächer</td><td>名词（中性）</td><td>最喜欢的科目</td><td>waren meine Lieblingsfächer</td></tr><tr><td class="de">die Lehre, -n</td><td>名词（阴性）</td><td>学徒培训</td><td>eine Lehre als Bankkaufmann angefangen</td></tr><tr><td class="de">der Bankkaufmann, -leute</td><td>名词（阳性）</td><td>银行职员</td><td>eine Lehre als Bankkaufmann</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">Ich war … Jahre in der / im …</div><div class="pzh">我在……（学校）读了……年　例句：Ich war sechs Jahre in der Realschule.</div></div><div class="pat"><div class="pde">… waren besonders wichtig.</div><div class="pzh">……特别重要　例句：Deutsch und Mathe waren besonders wichtig.</div></div><div class="pat"><div class="pde">Ich finde den Schultyp gut, weil man dort … kann.</div><div class="pzh">我觉得这种学校好，因为在那里可以……（weil + 动词放句尾）　例句：Ich finde die Gesamtschule gut, weil man dort alle Abschlüsse machen kann.</div></div><div class="pat"><div class="pde">Vielleicht mache ich später noch … und …</div><div class="pzh">也许我以后还会……　例句：Vielleicht mache ich später noch das Abitur und studiere.</div></div><div class="pat"><div class="pde">Seit dem … bin ich …</div><div class="pzh">自从……之后我是……（seit + 第三格）　例句：Seit dem Abschluss bin ich Azubi in einer Praxis.</div></div></div>
+    </article>
+    </div>
+  </section>
+<section class="module" id="kurzundklar">
+    <div class="mod-head">
+      <h2>kurz und klar · 句式与语法总结</h2>
+      <p class="meta">照课本 <b>S. 27</b> 总结页 „kurz und klar: Redemittel und Grammatik“ 原样整理。能成句的句式都配了 🔊 合成朗读；带 „…“ 的框架句式只呈现不配音，„/“ 变体录第一个变体。</p>
+    </div>
+    <div class="cards">
+    <article class="card">
+      <span class="badge">课本 S. 27 · kurz und klar</span>
+      <h3 class="ctitle">Redemittel und Grammatik</h3>
+      <h4><span class="dot"></span>über die Schulzeit sprechen 谈上学时光（问与答成对听）</h4>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie lange musstest du Hausaufgaben machen?</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zwei Stunden am Tag.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Konntest du am Wochenende Sport machen?</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, da hatte ich Zeit.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Durftest du am Abend Freunde treffen?</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nein, nur am Wochenende.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Musstest du eine Schuluniform tragen?</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nein, ich konnte meine Kleidung selbst wählen.</span><br></p>
+      <h4><span class="dot"></span>Kommentare schreiben 写评论</h4>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das kann ich gut verstehen.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das war bei mir auch so.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das kenne ich auch.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das kenne ich gut.</span><br>
+      <span class="sent">Das ist interessant, denn ich …</span><br>
+      <span class="sent">Das überrascht mich, weil …</span></p>
+      <h4><span class="dot"></span>seine Meinung sagen / zustimmen / ablehnen 表态 · 赞同 · 反对</h4>
+      <p class="otext">
+      <span class="sent">Ich finde … (nicht) gut/schlecht/toll.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist meine Meinung.</span><br>
+      <span class="sent">…, denke/finde ich.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das stimmt.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist richtig.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Genau.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist eine super Idee.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das stimmt nicht.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So einfach ist das nicht.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das sehe ich anders.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich denke, das geht nicht.</span><br></p>
+      <h4><span class="dot"></span>eine Universität oder Ausbildung präsentieren 介绍大学或培训（框架句式，照原页呈现）</h4>
+      <p>Die Universität in … gibt es seit … · Sie hat … Studenten. · Man kann dort zum Beispiel … studieren. · Sie ist bekannt für …<br>
+      Die Ausbildung zum/zur … dauert … · Man macht die Ausbildung in einem Büro / einer Werkstatt / … · In der Ausbildung lernt man …</p>
+      <h4><span class="dot"></span>Modalverben im Präteritum 情态动词过去时（照原页变位表）</h4>
+      <table class="vocab">
+        <tr><th></th><th>müssen</th><th>können</th><th>wollen</th><th>dürfen</th><th>sollen</th></tr>
+        <tr><td class="de">ich</td><td>musste</td><td>konnte</td><td>wollte</td><td>durfte</td><td>sollte</td></tr>
+        <tr><td class="de">du</td><td>musstest</td><td>konntest</td><td>wolltest</td><td>durftest</td><td>solltest</td></tr>
+        <tr><td class="de">er/es/sie</td><td>musste</td><td>konnte</td><td>wollte</td><td>durfte</td><td>sollte</td></tr>
+        <tr><td class="de">wir</td><td>mussten</td><td>konnten</td><td>wollten</td><td>durften</td><td>sollten</td></tr>
+        <tr><td class="de">ihr</td><td>musstet</td><td>konntet</td><td>wolltet</td><td>durftet</td><td>solltet</td></tr>
+        <tr><td class="de">sie/Sie</td><td>mussten</td><td>konnten</td><td>wollten</td><td>durften</td><td>sollten</td></tr>
+      </table>
+      <p>点睛：谈过去的「必须 / 能 / 想 / 可以 / 应该」，动词用过去时（musste, konnte, wollte, durfte, sollte），后面的实义动词仍用原形放句尾，如 „Ich musste jeden Tag um sechs Uhr aufstehen.“</p>
+      <h4><span class="dot"></span>bestimmter und unbestimmter Artikel, Negationsartikel, Possessivartikel 冠词与物主词（照原页表格）</h4>
+      <table class="vocab">
+        <tr><th></th><th>Nominativ</th><th>Akkusativ</th><th>Dativ</th></tr>
+        <tr><td class="de">der</td><td>der / ein / kein / mein Job</td><td>den / einen / keinen / meinen Job</td><td>dem / einem / keinem / meinem Job</td></tr>
+        <tr><td class="de">das</td><td>das / ein / kein / mein Jahr</td><td>das / ein / kein / mein Jahr</td><td>dem / einem / keinem / meinem Jahr</td></tr>
+        <tr><td class="de">die</td><td>die / eine / keine / meine Schule</td><td>die / eine / keine / meine Schule</td><td>der / einer / keiner / meiner Schule</td></tr>
+        <tr><td class="de">die (Pl.)</td><td>die / – / keine / meine Eltern</td><td>die / – / keine / meine Eltern</td><td>den / – / keinen / meinen Eltern</td></tr>
+      </table>
+      <h4><span class="dot"></span>Possessivartikel im Dativ 第三格物主词（例句配 🔊）</h4>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie ist mit ihrem Job zufrieden.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er ist nach seinem Praktikum nach Indien gereist.</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann man in deiner Schule Abitur machen?</span><br><span class="sent"><button class="sentplay" data-src="audio/sent/Kap02_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Sommer fahrt ihr mit euren Freunden nach Berlin.</span><br></p>
+      <p>原页搭配：der Job → mit ihrem Job；das Praktikum → nach seinem Praktikum；die Schule → in deiner Schule；ihr (复数) → mit euren Freunden。点睛：第三格里物主词词尾跟着格走：阳性/中性 -em，阴性 -er，复数 -en。</p>
+      <p class="audio-note">🔊 本板块朗读为<b>合成音频</b>（AI 配音，非原版录音），共 25 句。</p>
+    </article>
+    </div>
+  </section>
+
+<section class="module" id="hoeren">
+    <div class="mod-head">
+      <h2>Hören · 听力精讲</h2>
+      <p class="meta">第 2 章共 <b>10 段听力（音频 1.8–1.17）</b>，全部使用 Reese 提供的<b>出版社原版 MP3</b>，不是合成音；音频与课本编号的对应按文件顺序与时长核对。做法：先听原版录音做题 → 再展开听力原文核对（原文默认折叠，点句可看中文）。</p>
+    </div>
+    <div class="cards">
+
+<article class="card">
+      <span class="badge orig">原版音频 1.8–1.12 · 课本 S. 18–19 · 练习 1c</span>
+      <h3 class="ctitle">Das Klassentreffen 同学聚会：五段对话</h3>
+      <p class="csub">毕业五年聚会上，五个人（Ayla, Luis, Simone, Pablo, Frida）各自讲毕业后做了什么、现在做什么。先看聚会图猜一猜（练习 1a/1b 为口头讨论，无标准答案），再逐段听、补全每个人的 Steckbrief（个人小档案）。</p>
+      <figure><img src="assets/kb-s18-klassentreffen.jpg" alt="课本 S. 18 聚会插图" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 横幅 „5 Jahre Abi“ 与原图逐字一致。</p>
+      <div class="task"><b>练习 1c · Hören Sie die fünf Gespräche und ergänzen Sie die Steckbriefe.</b>（听五段对话，补全小档案。词池照课本原样：Informatik studieren | Krankenschwester | Grafikerin bei einer Zeitschrift | als Verkäufer arbeiten | Altenpfleger | Hotelkaufmann | Au-pair in England | Praktikum bei einer Werbeagentur | Grafik studieren | durch Südamerika reisen | auf Messen jobben | Medizin studieren）</div>
+      <p style='margin-top:10px'><b>1.8 · Gespräch 1 · Ayla Kaya</b></p><audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-8_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div><p style='margin-top:10px'><b>1.9 · Gespräch 2 · Luis Mürrle</b></p><audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-9_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div><p style='margin-top:10px'><b>1.10 · Gespräch 3 · Simone Kowalski</b></p><audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-10_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div><p style='margin-top:10px'><b>1.11 · Gespräch 4 · Pablo Esposito</b></p><audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-11_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div><p style='margin-top:10px'><b>1.12 · Gespräch 5 · Frida Müller</b></p><audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-12_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">👀 Steckbriefe 参考答案（官方 Lösungen · 逐人点开）</button>
+      <div class="detail"><button class="detail-toggle" type="button">Ayla Kaya 的 Steckbrief 答案</button>
+      <div class="detail"><p>nach der Schule: Praktikum bei einer Werbeagentur, Grafik studieren (in Augsburg)；jetzt: Grafikerin bei einer Zeitschrift</p></div><button class="detail-toggle" type="button">Luis Mürrle 的 Steckbrief 答案</button>
+      <div class="detail"><p>nach der Schule: durch Südamerika gereist, dann 2 Jahre gejobbt (auf Messen)；jetzt: Ausbildung zum Altenpfleger</p></div><button class="detail-toggle" type="button">Simone Kowalski 的 Steckbrief 答案</button>
+      <div class="detail"><p>nach der Schule: Au-pair in England；später: Informatik studieren (in Dresden)</p></div><button class="detail-toggle" type="button">Pablo Esposito 的 Steckbrief 答案</button>
+      <div class="detail"><p>nach der Schule: als Verkäufer in einem Sportgeschäft arbeiten；jetzt: Ausbildung zum Hotelkaufmann</p></div><button class="detail-toggle" type="button">Frida Müller 的 Steckbrief 答案</button>
+      <div class="detail"><p>nach der Schule: Ausbildung zur Krankenschwester；jetzt: Medizin studieren (in Ulm)</p></div></div>
+      <button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><h4><span class='dot'></span>1.8 · Gespräch 1 · Ayla Kaya</h4><p class='otext'><span class="who">○：</span><span class="sent">Hallo Ayla, wie geht's?<span class="zh">你好 Ayla，你怎么样？</span></span><br><span class="who">●：</span><span class="sent">Ganz gut. Und dir?<span class="zh">挺好的。你呢？</span></span><br><span class="who">○：</span><span class="sent">Auch gut. Schön so ein Klassentreffen. Jetzt sind es schon fünf Jahre, dass wir Abitur gemacht haben. Sag mal, was hast du denn nach der Schule gemacht? Du wolltest doch Kunst studieren, oder?<span class="zh">我也挺好。同学聚会真好。我们 Abitur 已经五年了。说说，你毕业后做什么了？你当时不是想学艺术吗？</span></span><br><span class="who">●：</span><span class="sent">Genau, ich wollte etwas Kreatives machen. Zuerst habe ich ein Praktikum bei einer Werbeagentur gemacht, also in der Grafik-Abteilung.<span class="zh">对，我想做有创意的工作。先在一家广告公司实习，在平面设计部门。</span></span><br><span class="who">○：</span><span class="sent">Ach, wirklich? Und, hat dir das Spaß gemacht?<span class="zh">啊，真的？那你做得开心吗？</span></span><br><span class="who">●：</span><span class="sent">Ja, das hat mir sehr gut gefallen, und deshalb habe ich dann in Augsburg Grafik studiert.<span class="zh">是的，我很喜欢，所以后来在奥格斯堡学了平面设计。</span></span><br><span class="who">○：</span><span class="sent">Ah, gut. Und was machst du jetzt?<span class="zh">啊，好的。你现在做什么？</span></span><br><span class="who">●：</span><span class="sent">Jetzt arbeite ich seit einem Jahr als Grafikerin bei einer Zeitschrift. Das ist toll. Und du?<span class="zh">我现在在一家杂志社做平面设计师，已经一年了。很棒。你呢？</span></span><br><span class="who">○：</span><span class="sent">Also, ich habe nach der Schule …<span class="zh">嗯，我毕业后……</span></span><br></p><h4><span class='dot'></span>1.9 · Gespräch 2 · Luis Mürrle</h4><p class='otext'><span class="who">○：</span><span class="sent">Du, Luis, was hast du eigentlich nach der Schule gemacht? Hast du gleich eine Ausbildung angefangen?<span class="zh">Luis，你毕业后到底做什么了？直接开始职业培训了吗？</span></span><br><span class="who">●：</span><span class="sent">Nee, nach der Schule habe ich erst mal überhaupt nicht gewusst, was ich machen soll: eine Ausbildung oder studieren? Ich hatte keine Ahnung. Dann bin ich ein Jahr durch Südamerika gereist.<span class="zh">没有，毕业后我先是完全不知道该做什么：培训还是上大学？我一点主意都没有。然后我去南美旅行了一年。</span></span><br><span class="who">○：</span><span class="sent">Echt? Klingt ja interessant. Wie war das?<span class="zh">真的？听起来很有意思。怎么样？</span></span><br><span class="who">●：</span><span class="sent">Echt cool. Ich habe viel gesehen und viele Leute aus der ganzen Welt kennengelernt.<span class="zh">特别酷。我看了很多，认识了来自世界各地的人。</span></span><br><span class="who">○：</span><span class="sent">Und was machst du jetzt?<span class="zh">你现在做什么？</span></span><br><span class="who">●：</span><span class="sent">Na ja, ich bin zurückgekommen und habe erst noch zwei Jahre auf Messen gejobbt. Und jetzt mache ich eine Ausbildung zum Altenpfleger. Das gefällt mir total gut. Und sag mal, was machst du denn jetzt?<span class="zh">嗯，我回来后又在展会上打了两年工。现在我在做老年护理员的培训。我特别喜欢。哎，你现在做什么呢？</span></span><br><span class="who">○：</span><span class="sent">Ich bin seit ein paar Jahren …<span class="zh">我这几年……</span></span><br></p><h4><span class='dot'></span>1.10 · Gespräch 3 · Simone Kowalski</h4><p class='otext'><span class="who">○：</span><span class="sent">Hey Simone, was machst du denn jetzt? Hast du nicht eine Ausbildung gemacht? Was war das noch mal?<span class="zh">嘿 Simone，你现在做什么呢？你不是做过一个培训吗？是什么来着？</span></span><br><span class="who">●：</span><span class="sent">Nee. Nach der Schule war ich erst mal ein Jahr als Au-pair in England.<span class="zh">不是。毕业后我先去英国做了一年互惠生。</span></span><br><span class="who">○：</span><span class="sent">Ach, Au-pair in England. Interessant.<span class="zh">啊，去英国做互惠生。有意思。</span></span><br><span class="who">●：</span><span class="sent">Ja, ich studiere Informatik und ohne Englisch geht da gar nichts. Und in der Schule war ich ja nicht so gut in Englisch.<span class="zh">是的，我学计算机，没有英语根本不行。而且我上学时英语就不太好。</span></span><br><span class="who">○：</span><span class="sent">Wo studierst du denn?<span class="zh">你在哪儿上学？</span></span><br><span class="who">●：</span><span class="sent">In Dresden. Sag mal, hast du eigentlich mal Leo getroffen?<span class="zh">在德累斯顿。哎，你见过 Leo 吗？</span></span><br><span class="who">○：</span><span class="sent">Ja, letzte Woche erst …<span class="zh">见过，就上周……</span></span><br></p><h4><span class='dot'></span>1.11 · Gespräch 4 · Pablo Esposito</h4><p class='otext'><span class="who">○：</span><span class="sent">Na, was hast du denn nach der Schule gemacht, Pablo?<span class="zh">Pablo，你毕业后做什么了？</span></span><br><span class="who">●：</span><span class="sent">Na ja, ich wollte schnell Geld verdienen. Deshalb habe ich als Verkäufer in einem großen Sportgeschäft gearbeitet.<span class="zh">嗯，我想快点赚钱。所以在一家大体育用品店当售货员。</span></span><br><span class="who">○：</span><span class="sent">Und bist du da immer noch?<span class="zh">你还在那儿吗？</span></span><br><span class="who">●：</span><span class="sent">Nee, nach drei Jahren wollte ich doch etwas anderes tun.<span class="zh">不在了，三年后我想做点别的。</span></span><br><span class="who">○：</span><span class="sent">Und was?<span class="zh">做什么？</span></span><br><span class="who">●：</span><span class="sent">Ich mache jetzt eine Ausbildung zum Hotelkaufmann. Das ist klasse! Und ich reise ja selbst auch gern.<span class="zh">我现在在做酒店管理专员的培训。太棒了！而且我自己也喜欢旅行。</span></span><br><span class="who">○：</span><span class="sent">In welchem Hotel denn? Hier in der Stadt?<span class="zh">在哪家酒店？就在本市吗？</span></span><br><span class="who">●：</span><span class="sent">Ja, im Hotel am Marktplatz. Kennst du …?<span class="zh">是的，市场广场酒店。你知道……？</span></span><br></p><h4><span class='dot'></span>1.12 · Gespräch 5 · Frida Müller</h4><p class='otext'><span class="who">○：</span><span class="sent">Ach, Frida, wir haben uns ja lange nicht gesehen.<span class="zh">啊 Frida，我们好久没见了。</span></span><br><span class="who">●：</span><span class="sent">Ja, das stimmt.<span class="zh">是啊，没错。</span></span><br><span class="who">○：</span><span class="sent">Wolltest du nicht Medizin studieren?<span class="zh">你不是想学医吗？</span></span><br><span class="who">●：</span><span class="sent">Doch. Ich wollte gleich nach der Schule an die Uni, aber ich habe ja keinen Studienplatz bekommen.<span class="zh">是想的。我本想毕业后直接上大学，但没拿到录取名额。</span></span><br><span class="who">○：</span><span class="sent">Echt? Wie schade!<span class="zh">真的？太可惜了！</span></span><br><span class="who">●：</span><span class="sent">Ja, aber dann habe ich einfach erst mal eine Ausbildung zur Krankenschwester gemacht.<span class="zh">是啊，但我就先做了一个护士培训。</span></span><br><span class="who">○：</span><span class="sent">Und, hat dir das Spaß gemacht?<span class="zh">那你做得开心吗？</span></span><br><span class="who">●：</span><span class="sent">Ja, das war gut und hat mir noch mal gezeigt, dass Medizin das Richtige für mich ist. Und nach drei Jahren Ausbildung habe ich endlich einen Studienplatz für Medizin bekommen. In Ulm. Also, jetzt studiere ich doch noch.<span class="zh">很开心，这也让我再次确认医学适合我。三年培训后，我终于拿到了医学录取名额，在乌尔姆。所以我现在还是上大学了。</span></span><br><span class="who">○：</span><span class="sent">Ach, das ist ja super.<span class="zh">啊，那太好了。</span></span><br><span class="who">●：</span><span class="sent">Und du?<span class="zh">你呢？</span></span><br><span class="who">○：</span><span class="sent">Also, ich habe erst einmal …<span class="zh">嗯，我先是……</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>das Klassentreffen, –</b> 同学聚会　· <b>das Abitur</b> 高中毕业考　· <b>die Werbeagentur, -en</b> 广告公司　· <b>die Grafik-Abteilung</b> 平面设计部　· <b>durch Südamerika reisen</b> 游历南美　· <b>auf Messen jobben</b> 在展会上打工　· <b>der Altenpfleger, –</b> 老年护理员　· <b>das Au-pair</b> 互惠生　· <b>der Studienplatz, -plätze</b> 大学录取名额　· <b>die Krankenschwester, -n</b> 护士　· <b>der Hotelkaufmann</b> 酒店管理专员</p></div>
+    </article>
+
+<article class="card">
+      <span class="badge orig">原版音频 1.13–1.15 · 课本 S. 21 · 练习 4c / 6</span>
+      <h3 class="ctitle">Gut gesagt 与发音：惊讶的说法 · 字母 e 的两种读法</h3>
+      <p class="csub">练习 4c 的小框 „Gut gesagt: Sie sind überrascht“（表示惊讶）：Ach, nee! / Echt? / Ehrlich? / Ach, komm!——听原版录音 1.13 感受语气。练习 6 是发音：字母 e 读成 See 里的长音，还是 danke 里的弱音？</p>
+      <p style="margin-top:10px"><b>1.13 · Gut gesagt: Sie sind überrascht.</b></p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-13_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style="margin-top:14px"><b>1.14 · Aussprache: e（练习 6a 的 12 个词）</b></p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-14_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6a · Wo klingt e wie in See, wo wie in danke? 每个词的 e 是哪种读法？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. 1. Schule</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a：e wie in danke: 1, 2, 5, 7, 8, 10, 11, 12。</span> 解析：Schule 末尾的 e 是弱读的 Schwa 音，和 danke 末尾一样。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">2. 2. heute</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：heute 的 eu 是双元音，末尾 e 弱读。</div>
+        </div><div class="qitem" data-answer="A">
+          <div class="qstem">3. 3. Medizin</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in See。</b><span class='basis'>原文依据：官方 Lösungen 6a：e wie in See: 3, 4, 6, 9。</span> 解析：Medizin 里重读的 e 发长音。</div>
+        </div><div class="qitem" data-answer="A">
+          <div class="qstem">4. 4. Weg</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in See。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：Weg 的 e 是重读长音。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">5. 5. Hausaufgabe</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：末尾 e 弱读。</div>
+        </div><div class="qitem" data-answer="A">
+          <div class="qstem">6. 6. sehr</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in See。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：sehr 的 e 是重读长音。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">7. 7. Geschichte</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：前缀 ge- 里的 e 不重读，发弱音（课本 S. 21 提示框：Man betont e nicht – in den Präfixen be-, ge-）。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">8. 8. Note</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：Note 末尾 e 弱读。</div>
+        </div><div class="qitem" data-answer="A">
+          <div class="qstem">9. 9. Idee</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in See。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：Idee 重音在末尾的 e 上，发长音。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">10. 10. Beruf</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：前缀 be- 不重读（课本提示框同上）。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">11. 11. Gespräch</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：前缀 ge- 不重读。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">12. 12. wollte</div>
+          <div class="opts"><button data-val="A">A e wie in See</button><button data-val="B">B e wie in danke</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：e wie in danke。</b><span class='basis'>原文依据：官方 Lösungen 6a（同上）。</span> 解析：末尾 e 弱读。</div>
+        </div>
+      </div>
+      <p style="margin-top:14px"><b>1.15 · 练习 6b 朗读核对（照课本原句）</b></p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-15_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p>1. Nach der Schule durfte ich meine Freunde besuchen.<br>2. Ich habe am Nachmittag viele Kurse gemacht.<br>3. Ich musste auch am Wochenende lernen.</p>
+    </article>
+
+<article class="card">
+      <span class="badge orig">原版音频 1.16 · 课本 S. 22 · 练习 7</span>
+      <h3 class="ctitle">Radiosendung „Schule aus – und nun?“ 广播节目《毕业了——然后呢？》</h3>
+      <p class="csub">Maike（Ausbildung als Gärtnerin）、Sara（FSJ）、Vida（Studium）三个人讲毕业后的决定。先做 7a 照片配词，再听节目完成 7b/7c。</p>
+      <figure><img src="assets/kb-s22-fotos-abc.jpg" alt="课本 S. 22 练习 7a 三张照片 A B C" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· A 轮椅女孩与同伴 / B 园艺姑娘 / C 图书馆女生，特征与原图一致。课本 7a 原题：A ___, 19, macht ein FSJ (Freiwilliges Soziales Jahr) · B ___, macht eine Ausbildung zur Gärtnerin · C ___, 21, studiert Jura（空格填人名，答案在下方题目里）。词池照课本原样：einen Beruf / ein Handwerk lernen | sozial aktiv sein | an der Universität studieren | Menschen mit Behinderung betreuen | eine Ausbildung / eine Lehre machen | in der Bibliothek lernen | im Rollstuhl sitzen | Geld verdienen | jemandem helfen | Vorlesungen besuchen。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-16_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 7b · Hören Sie die Radiosendung. Was machen Maike, Vida und Sara? 听节目：三个人分别在做什么？（图 A · 坐在轮椅旁照顾女孩 / 图 B · 在花园里当园艺师 / 图 C · 在图书馆学习）</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Maike ist auf Foto ______</div>
+          <div class="opts"><button data-val="A">A Foto A</button><button data-val="B">B Foto B</button><button data-val="C">C Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Foto B。</b><span class='basis'>原文依据：„ich mache jetzt seit einem Jahr eine Ausbildung als Gärtnerin.“</span> 解析：Maike 做园艺师培训，图 B 正是花园里的园艺姑娘。官方答案：Maike: Foto B。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Sara ist auf Foto ______</div>
+          <div class="opts"><button data-val="A">A Foto A</button><button data-val="B">B Foto B</button><button data-val="C">C Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Foto A。</b><span class='basis'>原文依据：„Ich betreue Tatjana, sie ist 12 und sitzt im Rollstuhl.“</span> 解析：Sara 在 FSJ 里照顾坐轮椅的 Tatjana，对应图 A。官方答案：Sara: Foto A。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Vida ist auf Foto ______</div>
+          <div class="opts"><button data-val="A">A Foto A</button><button data-val="B">B Foto B</button><button data-val="C">C Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Foto C。</b><span class='basis'>原文依据：„Jetzt bist du schon seit zwei Jahren an der Uni.“ / „Internationales Recht, also Jura.“</span> 解析：Vida 在大学读法律，对应图书馆的图 C。官方答案：Vida: Foto C。</div>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 7c · Hören Sie noch einmal und kreuzen Sie an: richtig oder falsch? 再听一遍，判断对错（判断句照课本原样）</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Maike: Seit einem Jahr bin ich mit der Schule fertig.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class='basis'>原文依据：„ich mache jetzt seit einem Jahr eine Ausbildung als Gärtnerin.“</span> 解析：她做培训已一年，即毕业已一年。官方答案 7c：1r。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">2. Maike: Nach der Schule wollte ich weiter bei meinen Eltern wohnen.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class='basis'>原文依据：„Erstens wollte ich gern gleich nach der Schule Geld verdienen und allein wohnen.“</span> 解析：她想的是 allein wohnen（自己住），不是继续住父母家。官方答案：2f。</div>
+        </div><div class="qitem" data-answer="A">
+          <div class="qstem">3. Sara: Ich wollte eine Pause vom Lernen haben.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class='basis'>原文依据：„Ich wollte einfach nicht gleich nach der Schule wieder lernen.“</span> 解析：她不想马上又学习，就是想要一段学习间歇。官方答案：3r。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">4. Sara: Ich helfe einer Familie mit einem Kind.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class='basis'>原文依据：„Ihre Eltern arbeiten beide und haben noch einen fünf Jahre alten Sohn.“</span> 解析：Tatjana 家里还有一个五岁的弟弟，是两个孩子，不是一个。官方答案：4f。</div>
+        </div><div class="qitem" data-answer="B">
+          <div class="qstem">5. Vida: Vor zwei Jahren habe ich mit meinem Job angefangen.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class='basis'>原文依据：„Jetzt bist du schon seit zwei Jahren an der Uni.“</span> 解析：两年前开始的是 Studium（学业），不是 Job；她明说没时间打工。官方答案：5f。</div>
+        </div><div class="qitem" data-answer="A">
+          <div class="qstem">6. Vida: Meine Eltern zahlen meine Miete.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class='basis'>原文依据：„Meine Eltern unterstützen mich und finanzieren die Wohnung.“</span> 解析：父母资助她的住房，就是替她付房租。官方答案：6r。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">○：</span><span class="sent">Hallo zu unserer Sendung zum Thema „Schule aus – und nun?“.<span class="zh">欢迎收听我们的节目，主题是「毕业了——然后呢？」。</span></span><br><span class="who">○：</span><span class="sent">Letzte Woche haben wir Ihnen Schülerinnen und Schüler präsentiert, die erst einmal ein Jahr Pause gemacht haben.<span class="zh">上周我们介绍了先休整一年的学生们。</span></span><br><span class="who">○：</span><span class="sent">Diese Woche erzählen Maike, Vida und Sara von ihrer Entscheidung.<span class="zh">这周 Maike、Vida 和 Sara 来讲她们的决定。</span></span><br><span class="who">○：</span><span class="sent">Alle drei haben gleich mit einer Arbeit oder einem Studium begonnen.<span class="zh">三个人都直接开始了工作或学业。</span></span><br><span class="who">○：</span><span class="sent">Maike, du hast eine Ausbildung angefangen, oder?<span class="zh">Maike，你开始做职业培训了，对吗？</span></span><br><span class="who">● Maike：</span><span class="sent">Genau, ich mache jetzt seit einem Jahr eine Ausbildung als Gärtnerin. Die dauert insgesamt drei Jahre.<span class="zh">对，我做园艺师培训已经一年了。总共三年。</span></span><br><span class="who">○：</span><span class="sent">Warum hast du dich dafür entschieden?<span class="zh">你为什么这样决定？</span></span><br><span class="who">● Maike：</span><span class="sent">Das hat mehrere Gründe: Erstens wollte ich gern gleich nach der Schule Geld verdienen und allein wohnen. Und zweitens liebe ich die Natur und Blumen und bin gern draußen.<span class="zh">有几个原因：第一，我想毕业后就赚钱、自己住。第二，我热爱大自然和花草，喜欢待在户外。</span></span><br><span class="who">● Maike：</span><span class="sent">Ich muss auch lernen und am Ende eine Prüfung machen, aber das ist schon okay.<span class="zh">我也要学习，最后还要考试，不过没关系。</span></span><br><span class="who">○：</span><span class="sent">Was gefällt dir besonders gut?<span class="zh">你特别喜欢哪一点？</span></span><br><span class="who">● Maike：</span><span class="sent">Die Ausbildung ist sehr praktisch, das ist perfekt für mich.<span class="zh">这个培训非常实践导向，太适合我了。</span></span><br><span class="who">○：</span><span class="sent">Und du, Sara? Im FSJ, also dem Freiwilligen Sozialen Jahr, bekommst du auch schon etwas Geld, oder?<span class="zh">Sara 呢？在志愿社会服务年里你也能拿到一点钱，对吗？</span></span><br><span class="who">● Sara：</span><span class="sent">Ja, aber nur ein bisschen und das war nicht der Grund für meine Entscheidung.<span class="zh">是的，但只有一点点，而且那不是我做这个决定的原因。</span></span><br><span class="who">● Sara：</span><span class="sent">Ich wollte einfach nicht gleich nach der Schule wieder lernen.<span class="zh">我只是不想毕业后马上又学习。</span></span><br><span class="who">● Sara：</span><span class="sent">Später mache ich dann wahrscheinlich eine Ausbildung oder vielleicht studiere ich. Ich weiß es noch nicht. Ich habe ja jetzt noch ein Jahr Zeit für die Entscheidung.<span class="zh">以后我大概会做培训，或者去上大学。我还不知道。现在我还有一年时间做决定。</span></span><br><span class="who">○：</span><span class="sent">Erzähl uns doch mal kurz, was du so machst.<span class="zh">简单讲讲你都做些什么吧。</span></span><br><span class="who">● Sara：</span><span class="sent">Also, ich mache ein Soziales Jahr. Ich betreue Tatjana, sie ist 12 und sitzt im Rollstuhl.<span class="zh">我做一个社会服务年。我照顾 Tatjana，她 12 岁，坐轮椅。</span></span><br><span class="who">● Sara：</span><span class="sent">Sie ist witzig und wir verstehen uns gut. Ich bringe sie zur Schule und helfe ihr in der Freizeit.<span class="zh">她很有趣，我们相处得很好。我送她去学校，空闲时帮她。</span></span><br><span class="who">● Sara：</span><span class="sent">Ihre Eltern arbeiten beide und haben noch einen fünf Jahre alten Sohn.<span class="zh">她父母都工作，还有一个五岁的儿子。</span></span><br><span class="who">● Sara：</span><span class="sent">Für mich ist die soziale Arbeit eine tolle Erfahrung.<span class="zh">对我来说，社会工作是一次很棒的经历。</span></span><br><span class="who">○：</span><span class="sent">Danke, Sara. Darüber sprechen wir gleich noch länger. Aber jetzt erst mal zu Vida.<span class="zh">谢谢 Sara。这个我们待会儿再细聊。现在先到 Vida。</span></span><br><span class="who">○：</span><span class="sent">Vida, du hast direkt nach der Schule dein Studium begonnen. Jetzt bist du schon seit zwei Jahren an der Uni. Wolltest du keine Pause nach der Schule?<span class="zh">Vida，你毕业后直接开始上大学了。已经两年了。你不想毕业后先休息一下吗？</span></span><br><span class="who">● Vida：</span><span class="sent">Nein, ich habe gleich mit dem Studium angefangen. Also, ein paar Monate hatte ich schon Pause, da war ich mit Freunden in Kroatien.<span class="zh">不想，我直接就开始上大学了。嗯，其实也有几个月休息，我和朋友去了克罗地亚。</span></span><br><span class="who">● Vida：</span><span class="sent">Aber dann bin ich von München nach Leipzig gezogen, da war für mich alles neu.<span class="zh">但之后我从慕尼黑搬到莱比锡，一切对我来说都是新的。</span></span><br><span class="who">● Vida：</span><span class="sent">Nächstes Jahr mache ich ein Auslandssemester in den Niederlanden. Also, langweilig ist mir nicht.<span class="zh">明年我去荷兰做一个交换学期。所以我一点也不无聊。</span></span><br><span class="who">○：</span><span class="sent">Das glaube ich. Und was studierst du?<span class="zh">我相信。你学什么？</span></span><br><span class="who">● Vida：</span><span class="sent">Internationales Recht, also Jura. Das klingt für andere vielleicht anstrengend und ich muss wirklich viel lernen, aber für mich ist es perfekt.<span class="zh">国际法，就是法学。对别人来说可能听着很累，我也确实要学很多，但对我来说很完美。</span></span><br><span class="who">● Vida：</span><span class="sent">Meine Eltern unterstützen mich und finanzieren die Wohnung, denn für einen Job habe ich eigentlich keine Zeit.<span class="zh">我父母支持我、给我付房租，因为我其实没时间打工。</span></span><br><span class="who">○：</span><span class="sent">Ihr seid alle drei glücklich mit eurer Wahl. Habt ihr denn Tipps für die Schülerinnen und Schüler, die …?<span class="zh">你们三个对自己的选择都很满意。你们对学生们有什么建议……？</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>die Ausbildung als Gärtnerin</b> 园艺师培训　· <b>sich für etwas entscheiden</b> 决定做某事　· <b>die Prüfung, -en</b> 考试　· <b>das FSJ (Freiwilliges Soziales Jahr)</b> 志愿社会服务年　· <b>betreuen</b> 照顾、照料　· <b>im Rollstuhl sitzen</b> 坐轮椅　· <b>die Erfahrung, -en</b> 经历、经验　· <b>das Auslandssemester, –</b> 海外交换学期　· <b>Jura studieren</b> 学法学　· <b>finanzieren</b> 出资、资助</p></div>
+    </article>
+
+<article class="card">
+      <span class="badge orig">原版音频 1.17 · 课本 S. 23 · 练习 8b/8c</span>
+      <h3 class="ctitle">Gespräch: Vida, Alex und Fabian 一段三人对话</h3>
+      <p class="csub">大学生 Vida 和两个快毕业的中学生 Alex、Fabian 聊：要不要毕业后先休息一年？课本原题 8b 是记 Stichpunkte（关键词笔记），这里照原样呈现六个问题，答案逐题折叠；8c 是勾选听到的 Redemittel，做成多选自查。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap02_Audio_1-17_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="task"><b>练习 8b · Hören Sie das Gespräch von Vida, Alex und Fabian und antworten Sie in Stichpunkten.</b>（照课本原样记关键词：）<br>1. Wie gefällt Vida das Studium in Leipzig? ______<br>2. Wann machen Alex und Fabian den Schulabschluss? ______<br>3. Warum möchte Alex nicht gleich mit dem Studium anfangen? ______<br>4. Was schlägt Vida Alex für die Zeit nach der Schule vor? ______<br>5. Warum findet Fabian eine Pause nicht gut? ______<br>6. Was möchte Vida mit Alex und Fabian in Leipzig machen? ______</div>
+      <button class="detail-toggle" type="button">👀 练习 8b 参考答案（官方 Lösungen · 逐题点开）</button>
+      <div class="detail"><button class="detail-toggle" type="button">问题 1 的参考答案</button>
+      <div class="detail"><p><b>1. Wie gefällt Vida das Studium in Leipzig?</b><br>eigentlich alles gut, Studentenleben toll, viele neue Freunde, Kurse spannend</p></div><button class="detail-toggle" type="button">问题 2 的参考答案</button>
+      <div class="detail"><p><b>2. Wann machen Alex und Fabian den Schulabschluss?</b><br>in zwei Monaten</p></div><button class="detail-toggle" type="button">问题 3 的参考答案</button>
+      <div class="detail"><p><b>3. Warum möchte Alex nicht gleich mit dem Studium anfangen?</b><br>man braucht eine Pause</p></div><button class="detail-toggle" type="button">问题 4 的参考答案</button>
+      <div class="detail"><p><b>4. Was schlägt Vida Alex für die Zeit nach der Schule vor?</b><br>Jobben und Reisen, gute Alternative zum Studium</p></div><button class="detail-toggle" type="button">问题 5 的参考答案</button>
+      <div class="detail"><p><b>5. Warum findet Fabian eine Pause nicht gut?</b><br>Zeit verlieren, alle arbeiten schon</p></div><button class="detail-toggle" type="button">问题 6 的参考答案</button>
+      <div class="detail"><p><b>6. Was möchte Vida mit Alex und Fabian in Leipzig machen?</b><br>das Studentenleben zeigen</p></div></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8c · Hören Sie noch einmal. Welche Redemittel hören Sie? Kreuzen Sie an. 再听一遍：哪些句式真的在录音里出现了？（多选，勾选后点检查）</div>
+        <div class="qmulti" data-correct="m1,m2,m3,z1,z3,z4,a2,a3">
+          <ul class="mlist">
+            <li><label><input type="checkbox" value="m1"> Ich finde … (nicht) gut/schlecht/toll.</label></li>
+            <li><label><input type="checkbox" value="m2"> Das ist meine Meinung.</label></li>
+            <li><label><input type="checkbox" value="m3"> …, denke/finde ich.</label></li>
+            <li><label><input type="checkbox" value="z1"> Das stimmt.</label></li>
+            <li><label><input type="checkbox" value="z2"> Das ist richtig.</label></li>
+            <li><label><input type="checkbox" value="z3"> Genau.</label></li>
+            <li><label><input type="checkbox" value="z4"> Das ist eine super Idee.</label></li>
+            <li><label><input type="checkbox" value="a1"> Das stimmt nicht.</label></li>
+            <li><label><input type="checkbox" value="a2"> So einfach ist das nicht.</label></li>
+            <li><label><input type="checkbox" value="a3"> Das sehe ich anders.</label></li>
+            <li><label><input type="checkbox" value="a4"> Ich denke, das geht nicht.</label></li>
+          </ul>
+          <button class="check-btn" type="button">检查</button>
+          <div class="score"></div>
+          <div class="analysis"><b>正确答案（官方 Lösungen 8c）：</b>seine Meinung sagen: „Ich finde … (nicht) gut/schlecht/toll.“ / „Das ist meine Meinung.“ / „…, denke/finde ich.“；zustimmen: „Das stimmt.“ / „Genau.“ / „Das ist eine super Idee.“（录音结尾 Vida 的邀请处）；ablehnen: „So einfach ist das nicht.“ / „Das sehe ich anders.“。<span class="basis">原文依据：Fabian: „So einfach ist das nicht. Man verliert Zeit …“；Alex: „Das stört mich nicht. Studieren und arbeiten – das kommt früh genug. Das ist meine Meinung.“</span> 解析：„Das ist richtig.“ 与 „Das stimmt nicht.“ / „Ich denke, das geht nicht.“ 是课本框里列出的同类句式，但这段录音里没有出现，别凭眼熟勾选。注：„Das ist eine super Idee.“ 在录音中出现（Alex 回应 Vida 的 Leipzig 邀请），已计入正确答案。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">Vida：</span><span class="sent">Ich habe eine Idee. Ihr könnt mich ja in Leipzig besuchen und ich zeige euch mein Studentenleben dort.<span class="zh">我有个主意。你们可以来莱比锡看我，我带你们看看我在那里的大学生活。</span></span><br><span class="who">Alex：</span><span class="sent">Das ist eine super Idee. Fabian, hast du auch Zeit?<span class="zh">这主意太棒了。Fabian，你有时间吗？</span></span><br><span class="who">Fabian：</span><span class="sent">So einfach ist das nicht. Man verliert Zeit und alle Freunde haben später schon eine Arbeit und nur du, Alex, bist noch nicht fertig. Dann bist du traurig und unzufrieden.<span class="zh">没那么简单。会浪费时间，后来朋友们都有工作了，只有你 Alex 还没完成。那你就会难过、不满意。</span></span><br><span class="who">Alex：</span><span class="sent">Das stört mich nicht. Studieren und arbeiten – das kommt früh genug. Das ist meine Meinung. Du kannst das ja anders machen.<span class="zh">这不困扰我。上学和工作——来得够早了。这是我的看法。你可以按你的方式来。</span></span><br></p><p>说明：本段其余内容（Vida 介绍 Leipzig 大学生活、Alex 想先休息、Vida 建议打工旅行）与练习 8b 六问一一对应，关键词答案见上方折叠区，均出自官方 Lösungen。</p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>der Schulabschluss</b> 中学毕业　· <b>eine Pause machen</b> 休息一阵　· <b>Zeit verlieren</b> 浪费时间　· <b>unzufrieden</b> 不满意的　· <b>Das ist meine Meinung.</b> 这是我的看法。　· <b>So einfach ist das nicht.</b> 没那么简单。　· <b>Das sehe ich anders.</b> 我不这么看。</p></div>
+    </article>
+    </div>
+  </section>
+
+  <div class="end-card">
+    <h3>第 2 章 Lesen &amp; Hören 到此完成 🎉</h3>
+    <p>学完自检：两组阅读能不看翻译读下来吗？十段听力能不看原文听懂大意吗？S. 27 的情态动词过去时，能自己说出几个？<br>下一章（Kapitel 3 „Immer online?“）</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="l1">Netzwerk neu A2 · 第 2 章 Lesen &amp; Hören 精讲</div>
+  <div class="l2">教材原文与官方答案 © Ernst Klett Sprachen GmbH；本页为课堂教学辅助材料，听力为出版社原版音频，阅读与总结页朗读为合成音频（已逐处标注）。<br>Margitta专研 · Netzwerk neu A2 互动精讲</div>
+</footer>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script></body></html>
