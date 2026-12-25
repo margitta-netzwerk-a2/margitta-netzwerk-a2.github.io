@@ -1,0 +1,26 @@
+name: Unzip A2 Kapitel 8
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip both parts
+        run: |
+          unzip -o a2k8-part1.zip
+          unzip -o a2k8-part2.zip
+          rm -f a2k8-part1.zip a2k8-part2.zip
+          ls -R netzwerk-a2-kapitel8 | head -n 100
+      - name: Commit extracted chapter
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Unzip A2 Kapitel 8"
+          git push
