@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netzwerk neu A2 · 第 9 章 Lesen &amp; Hören 精讲 | Margitta专研</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a2">A2</span></span>
+    <span class="tag">第 9 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main>
+  <!-- ===== 章首 ===== -->
+  <section class="unit-head">
+    <div class="no">KAPITEL 9 · LESEN &amp; HÖREN</div>
+    <h1>Sportlich, sportlich</h1>
+    <div class="zh">动感十足 —— 运动项目 · 球迷文化 · 表达感受 · 约时间</div>
+    <p>紧贴《Netzwerk neu A2》课本第 9 章（书 S. 100–115）：阅读原文逐字录自课本，逐句点译；听力使用<b>出版社原版音频</b>（2.19–2.29），原文默认折叠、做完题再看。阅读朗读为合成音频（已逐篇与 Transkript 核对：本章四组阅读文本均无原版录音）：整篇朗读分常速、慢速两档，每句可点 🔊 逐句点读。每道题的答案都对照官方 Lösungen，并给出原文依据。S. 108 的 Netzwerk-WG 是视频部分，本页不收；Plattform 3（S. 110–113）的棋盘游戏、说话与中介练习不属于 Lesen / Hören，也不收。</p>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>组阅读原文</span></div>
+      <div class="stat"><b>11</b><span>段原版听力</span></div>
+      <div class="stat"><b>73</b><span>道互动小题</span></div>
+      <div class="stat"><b>107</b><span>句逐句点读</span></div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">本章精讲设计</h2>
+  <p class="sec-sub">从读懂、听懂，到自己开口读出来</p>
+  <section class="five">
+    <div class="f"><div class="thumb"><img src="assets/five-1.jpg" alt=""></div><div class="fbody"><h3><span class="num">01</span>原文精读</h3><p>阅读原文与课本逐字一致，保留页码、练习号；点任意一句，中文翻译立刻展开，读不懂的地方不跳过。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-2.jpg" alt=""></div><div class="fbody"><h3><span class="num">02</span>逐句对照</h3><p>每篇阅读、每段听力原文都做成「一句德语 + 一句中文」，先自己读、自己听，再点开核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-3.jpg" alt=""></div><div class="fbody"><h3><span class="num">03</span>整篇朗读 · 逐句点读</h3><p>阅读配合成朗读：整篇常速 / 慢速当听力材料练，每句可点 🔊 只听这一句。听力是原版录音，可用 0.75× 慢速播放。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-4.jpg" alt=""></div><div class="fbody"><h3><span class="num">04</span>原版听力</h3><p>第 9 章 11 段听力全部使用出版社原版 MP3（音频 2.19–2.29），不是合成音冒充原版。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-5.jpg" alt=""></div><div class="fbody"><h3><span class="num">05</span>互动做题 · 答案解析</h3><p>点选即判对错；每题展开「正确答案 + 原文依据 + 中文解析」，干扰项为什么错也讲清楚。</p></div></div>
+  </section>
+
+  <nav class="modnav" id="modnav">
+    <button class="on" data-go="lesen">📖 阅读精讲 Lesen</button>
+    <button data-go="kurzundklar">🧾 句式与语法 kurz und klar</button>
+    <button data-go="hoeren">🎧 听力精讲 Hören</button>
+  </nav>
+  <!-- ===== LESEN ===== -->
+  <section class="module" id="lesen">
+    <div class="mod-head">
+      <h2>Lesen · 阅读精讲</h2>
+      <p class="meta">共 <b>4 组</b>阅读原文（课本 S. 100–107）。用法：先自己读一遍 → 点句子看中文 → 听整篇朗读（常速 / 慢速）或逐句点读跟读 → 做互动题 → 展开下方看解析。课本 S. 109 的全章句式与语法总结在阅读之后单独成节。</p>
+    </div>
+    <div class="cards">
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 100–101 · 练习 1a</span>
+      <h3 class="ctitle">运动物品大特写</h3>
+      <p class="csub">十张物品特写图（A–J）：先看图认物品，再做配对题。听力 2.19 里三位运动员还会谈到这些运动。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s100-a.jpg" alt="课本照片 A"><figcaption>A · die Fußballschuhe</figcaption></figure>
+        <figure><img src="assets/kb-s100-b.jpg" alt="课本照片 B"><figcaption>B · das Paddel</figcaption></figure>
+        <figure><img src="assets/kb-s100-c.jpg" alt="课本照片 C"><figcaption>C · das Mountainbike</figcaption></figure>
+        <figure><img src="assets/kb-s100-d.jpg" alt="课本照片 D"><figcaption>D · der Schläger</figcaption></figure>
+        <figure><img src="assets/kb-s100-e.jpg" alt="课本照片 E"><figcaption>E · der Volleyball</figcaption></figure>
+        <figure><img src="assets/kb-s101-f.jpg" alt="课本照片 F"><figcaption>F · das Surfbrett</figcaption></figure>
+        <figure><img src="assets/kb-s101-g.jpg" alt="课本照片 G"><figcaption>G · die Taucherbrille</figcaption></figure>
+        <figure><img src="assets/kb-s101-h.jpg" alt="课本照片 H"><figcaption>H · die Matte</figcaption></figure>
+        <figure><img src="assets/kb-s101-i.jpg" alt="课本照片 I"><figcaption>I · der Helm</figcaption></figure>
+        <figure><img src="assets/kb-s101-j.jpg" alt="课本照片 J"><figcaption>J · der Skistock</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 100–101 练习 1a 的十张物品特写。</p>
+      <button class="detail-toggle">练习 1a 词库 · Gegenstände &amp; Sportarten（官方词库）</button>
+      <div class="detail">
+<p><b>Gegenstände:</b> der Helm · das Mountainbike · das Paddel · der Schläger · der Skistock · das Surfbrett · die Taucherbrille · der Volleyball · die Matte · die Fußballschuhe</p>
+        <p><b>Sportarten:</b> Fußball spielen · Kajak fahren · langlaufen · Mountainbike fahren · reiten · surfen · tauchen · Tennis spielen · Volleyball spielen · Yoga machen</p>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 1a · Welcher Gegenstand ist das? 是什么物品？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Foto A: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A die Fußballschuhe</button><button data-val="B">B der Volleyball</button><button data-val="C">C der Helm</button><button data-val="D">D das Surfbrett</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Fußballschuhe。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto A = die Fußballschuhe。</span> 解析：这件物品用于 Fußball spielen。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Foto B: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A der Skistock</button><button data-val="B">B die Matte</button><button data-val="C">C das Paddel</button><button data-val="D">D der Schläger</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：das Paddel。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto B = das Paddel。</span> 解析：这件物品用于 Kajak fahren。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">3. Foto C: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A der Volleyball</button><button data-val="B">B das Paddel</button><button data-val="C">C das Surfbrett</button><button data-val="D">D das Mountainbike</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：das Mountainbike。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto C = das Mountainbike。</span> 解析：这件物品用于 Mountainbike fahren。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">4. Foto D: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A der Skistock</button><button data-val="B">B die Taucherbrille</button><button data-val="C">C das Paddel</button><button data-val="D">D der Schläger</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Schläger。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto D = der Schläger。</span> 解析：这件物品用于 Tennis spielen。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">5. Foto E: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A die Matte</button><button data-val="B">B die Fußballschuhe</button><button data-val="C">C der Volleyball</button><button data-val="D">D das Mountainbike</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Volleyball。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto E = der Volleyball。</span> 解析：这件物品用于 Volleyball spielen。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">6. Foto F: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A das Mountainbike</button><button data-val="B">B der Schläger</button><button data-val="C">C das Surfbrett</button><button data-val="D">D das Paddel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：das Surfbrett。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto F = das Surfbrett。</span> 解析：这件物品用于 surfen。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">7. Foto G: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A der Volleyball</button><button data-val="B">B die Matte</button><button data-val="C">C die Taucherbrille</button><button data-val="D">D der Helm</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Taucherbrille。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto G = die Taucherbrille。</span> 解析：这件物品用于 tauchen。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">8. Foto H: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A die Fußballschuhe</button><button data-val="B">B die Matte</button><button data-val="C">C das Surfbrett</button><button data-val="D">D die Taucherbrille</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：die Matte。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto H = die Matte。</span> 解析：这件物品用于 Yoga machen。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">9. Foto I: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A der Schläger</button><button data-val="B">B der Helm</button><button data-val="C">C die Taucherbrille</button><button data-val="D">D der Skistock</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Helm。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto I = der Helm。</span> 解析：这件物品用于 reiten。先看图认物，再记配套的运动说法。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">10. Foto J: Welcher Gegenstand ist das? 图中是什么物品？</div>
+          <div class="opts"><button data-val="A">A das Paddel</button><button data-val="B">B das Mountainbike</button><button data-val="C">C der Skistock</button><button data-val="D">D der Helm</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：der Skistock。</b><span class="basis">原文依据：课本 S. 100 练习 1a 词库与官方答案 —— Foto J = der Skistock。</span> 解析：这件物品用于 langlaufen。先看图认物，再记配套的运动说法。</div>
+        </div>
+      </div>
+    </article>    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 103 · 练习 5a–5c</span>
+      <h3 class="ctitle">球迷主页上的四条评论</h3>
+      <p class="csub">一位球星的球迷主页上有四条评论：谁在表扬，谁在批评？重点看 <b>deshalb</b>（所以）和 <b>trotzdem</b>（尽管如此）。</p>
+      <p class="otext"><span class="who">Mike07：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das letzte Spiel war echt super.<span class="zh">最后一场比赛真是太棒了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du bist noch nicht ganz fit, trotzdem hast du besser gespielt als die anderen.<span class="zh">你还没完全恢复，却比其他人踢得都好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du warst dabei, deshalb haben wir gewonnen!<span class="zh">你上场了，所以我们赢了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke, du bist super!<span class="zh">谢谢，你太棒了！</span></span>
+      </p>
+      <p class="otext"><span class="who">Bällchen：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Also, ich war im Stadion und mir hat es gar nicht gefallen.<span class="zh">嗯，我当时在体育场，我一点也不喜欢。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So langweilig!<span class="zh">太无聊了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Außer dir haben alle schlecht gespielt, trotzdem habt ihr gewonnen.<span class="zh">除了你，其他人都踢得很差，可你们还是赢了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nur dein Tor war schön.<span class="zh">只有你进的那个球很漂亮。</span></span>
+      </p>
+      <p class="otext"><span class="who">Tor3000：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde dich super, weil du dich gar nicht wie ein Star benimmst.<span class="zh">我觉得你特别棒，因为你一点也不像个球星那样摆架子。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du hast schon so viel gewonnen, trotzdem bist du immer freundlich und nett zu deinen Fans.<span class="zh">你已经赢了那么多，却对球迷们总是友善亲切。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mach weiter so!<span class="zh">继续加油吧！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Du spielst großartig, deshalb bist du mein Vorbild.<span class="zh">你踢得太出色了，所以你是我的榜样。</span></span>
+      </p>
+      <p class="otext"><span class="who">LeoB.：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bleib uns lange treu!<span class="zh">请长久地留在我们身边！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ohne dich haben wir keine Chance.<span class="zh">没有你，我们一点机会都没有。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Deine Mannschaft und deine Fans brauchen dich.<span class="zh">你的球队和你的球迷都需要你。</span></span>
+      </p>
+
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5a · positiv oder kritisch? 表扬还是批评？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Kommentar von Mike07: positiv oder kritisch? 这条评论是表扬还是批评？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B kritisch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：positiv。</b><span class="basis">原文依据：„Du bist noch nicht ganz fit, trotzdem hast du besser gespielt … deshalb haben wir gewonnen! Danke, du bist super!“</span> 解析：全是称赞：踢得比别人好、帮球队赢球。（官方答案 5a：四条评论中只有 Bällchen 是 kritisch。）</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Kommentar von Bällchen: positiv oder kritisch? 这条评论是表扬还是批评？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B kritisch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：kritisch。</b><span class="basis">原文依据：„mir hat es gar nicht gefallen. So langweilig! Außer dir haben alle schlecht gespielt …“</span> 解析：四条里唯一的批评：比赛无聊、别人都踢得差。（官方答案 5a：四条评论中只有 Bällchen 是 kritisch。）</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Kommentar von Tor3000: positiv oder kritisch? 这条评论是表扬还是批评？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B kritisch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：positiv。</b><span class="basis">原文依据：„Ich finde dich super, weil du dich gar nicht wie ein Star benimmst. … Mach weiter so!“</span> 解析：称赞他不摆球星架子，并鼓励他继续。（官方答案 5a：四条评论中只有 Bällchen 是 kritisch。）</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Kommentar von LeoB.: positiv oder kritisch? 这条评论是表扬还是批评？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B kritisch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：positiv。</b><span class="basis">原文依据：„Du spielst großartig, deshalb bist du mein Vorbild.“</span> 解析：称赞他是自己的榜样。（官方答案 5a：四条评论中只有 Bällchen 是 kritisch。）</div>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5b · Was passt zusammen? 选出正确的后半句（课本原题选项 A–E）</div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">1. Er war krank, … 选出正确的后半句</div>
+          <div class="opts"><button data-val="A">A trotzdem ist er zu allen nett</button><button data-val="B">B trotzdem war das Spiel langweilig</button><button data-val="C">C deshalb hat sein Team gewonnen</button><button data-val="D">D deshalb hat er viele Fans</button><button data-val="E">E trotzdem hat er gut gespielt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E trotzdem hat er gut gespielt。</b><span class="basis">原文依据：官方答案 5b —— 1. Er war krank, <b>trotzdem hat er gut gespielt</b>。</span> 解析：deshalb = 所以（结果），trotzdem = 尽管如此（转折）；先判断前后是因果还是转折，再对号入座。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">2. Er ist sehr sympathisch, … 选出正确的后半句</div>
+          <div class="opts"><button data-val="A">A trotzdem ist er zu allen nett</button><button data-val="B">B trotzdem war das Spiel langweilig</button><button data-val="C">C deshalb hat sein Team gewonnen</button><button data-val="D">D deshalb hat er viele Fans</button><button data-val="E">E trotzdem hat er gut gespielt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D deshalb hat er viele Fans。</b><span class="basis">原文依据：官方答案 5b —— 2. Er ist sehr sympathisch, <b>deshalb hat er viele Fans</b>。</span> 解析：deshalb = 所以（结果），trotzdem = 尽管如此（转折）；先判断前后是因果还是转折，再对号入座。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Er ist sehr berühmt, … 选出正确的后半句</div>
+          <div class="opts"><button data-val="A">A trotzdem ist er zu allen nett</button><button data-val="B">B trotzdem war das Spiel langweilig</button><button data-val="C">C deshalb hat sein Team gewonnen</button><button data-val="D">D deshalb hat er viele Fans</button><button data-val="E">E trotzdem hat er gut gespielt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A trotzdem ist er zu allen nett。</b><span class="basis">原文依据：官方答案 5b —— 3. Er ist sehr berühmt, <b>trotzdem ist er zu allen nett</b>。</span> 解析：deshalb = 所以（结果），trotzdem = 尽管如此（转折）；先判断前后是因果还是转折，再对号入座。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Er hat ein Tor geschossen, … 选出正确的后半句</div>
+          <div class="opts"><button data-val="A">A trotzdem ist er zu allen nett</button><button data-val="B">B trotzdem war das Spiel langweilig</button><button data-val="C">C deshalb hat sein Team gewonnen</button><button data-val="D">D deshalb hat er viele Fans</button><button data-val="E">E trotzdem hat er gut gespielt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B trotzdem war das Spiel langweilig。</b><span class="basis">原文依据：官方答案 5b —— 4. Er hat ein Tor geschossen, <b>trotzdem war das Spiel langweilig</b>。</span> 解析：deshalb = 所以（结果），trotzdem = 尽管如此（转折）；先判断前后是因果还是转折，再对号入座。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">5. Er hat super gespielt, … 选出正确的后半句</div>
+          <div class="opts"><button data-val="A">A trotzdem ist er zu allen nett</button><button data-val="B">B trotzdem war das Spiel langweilig</button><button data-val="C">C deshalb hat sein Team gewonnen</button><button data-val="D">D deshalb hat er viele Fans</button><button data-val="E">E trotzdem hat er gut gespielt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C deshalb hat sein Team gewonnen。</b><span class="basis">原文依据：官方答案 5b —— 5. Er hat super gespielt, <b>deshalb hat sein Team gewonnen</b>。</span> 解析：deshalb = 所以（结果），trotzdem = 尽管如此（转折）；先判断前后是因果还是转折，再对号入座。</div>
+        </div>
+      </div>
+      <div class="task"><b>课本任务（5c）：</b>Sehen Sie die Bilder an. Bilden Sie Sätze mit <i>deshalb</i> oder <i>trotzdem</i>. 看图，用 deshalb 或 trotzdem 造句。</div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s103-bild-a.jpg" alt="课本图 A"><figcaption>A · joggen im Regen</figcaption></figure>
+        <figure><img src="assets/kb-s103-bild-b.jpg" alt="课本图 B"><figcaption>B · eine Medaille bekommen</figcaption></figure>
+        <figure><img src="assets/kb-s103-bild-c.jpg" alt="课本图 C"><figcaption>C · Tennis mit gebrochenem Arm</figcaption></figure>
+        <figure><img src="assets/kb-s103-bild-d.jpg" alt="课本图 D"><figcaption>D · Fans sind enttäuscht</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 103 练习 5c 的四张小图。</p>
+      <button class="detail-toggle">👀 看答案与解析（官方 Lösungsvorschlag 5c）</button>
+      <div class="detail">
+<p><b>A</b> Es regnet stark, <b>trotzdem</b> geht sie joggen.（雨下得很大，她还是去跑步。）</p>
+        <p><b>B</b> Sie hat gewonnen, <b>deshalb</b> bekommt sie eine Medaille.（她赢了，所以得到一枚奖牌。）</p>
+        <p><b>C</b> Er hat seinen Arm gebrochen, <b>trotzdem</b> spielt er Tennis.（他胳膊断了，还是打网球。）</p>
+        <p><b>D</b> Ihre Mannschaft hat verloren, <b>deshalb</b> sind sie enttäuscht.（他们的球队输了，所以他们很失望。）</p>
+        <p>下雨还跑步、胳膊断了还打网球，都是“与预期相反” → trotzdem；赢了得奖牌、输了很失望，都是“结果” → deshalb。</p>
+      </div>
+    </article>    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 105 · 练习 10a–11a</span>
+      <h3 class="ctitle">去高空绳索园之前</h3>
+      <p class="csub">Selina 第一次去高空绳索园（Hochseilgarten），问题特别多。读她的消息、Amelie 的回复和绳索园主页的信息，重点看“给某人某物”的双宾语句型。</p>
+      <p class="otext"><span class="who">Selina schreibt an Amelie：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hab' noch so viele Fragen …<span class="zh">我还有好多问题……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wann fahren wir morgen los?<span class="zh">我们明天什么时候出发？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was soll ich anziehen?<span class="zh">我应该穿什么？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kannst du mir einen Helm geben?<span class="zh">你能给我一个头盔吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und erklärst du mir dann die Regeln?<span class="zh">到了那儿你给我讲规则吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zeigst du mir Tricks?<span class="zh">你教我技巧吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können wir dort etwas zu Essen kaufen?<span class="zh">我们能在那儿买点吃的吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Schickst du mir noch Infos?<span class="zh">你再给我发些信息好吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin ganz aufgeregt …<span class="zh">我特别激动……</span></span>
+      </p>
+      <p class="otext"><span class="who">Amelie antwortet：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hole dich morgen um 8:30 Uhr ab.<span class="zh">我明天 8:30 来接你。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die anderen Infos findest du hier:<span class="zh">其他信息你在这里能找到：</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ihr seid neu im Hochseilgarten? So geht's:<span class="zh">明天见！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir erklären den Gästen alle Regeln.<span class="zh">我把我以前的运动鞋送给你，我不再需要它们了。</span></span>
+      </p>
+      <p class="otext"><span class="who">Die Infos auf der Homepage：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kein Klettern ohne Helm!<span class="zh">你是高空绳索园的新手吗？这里是玩法：</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir leihen euch Helme.<span class="zh">我们向（各位）客人讲解所有规则。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Klettergurte haben wir natürlich auch.<span class="zh">没有头盔不许攀爬！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir empfehlen allen Kletterern lange Hosen – aber bequem müssen sie sein.<span class="zh">我们把头盔借给你们。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wollt ihr noch mehr wissen?<span class="zh">我们当然也有攀爬安全带。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir schicken euch gerne weitere Informationen!<span class="zh">我们建议所有攀爬者穿长裤——但必须舒适。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bis morgen!<span class="zh">你们还想知道更多吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen03_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich schenke dir meine alten Sportschuhe, die brauche ich nicht mehr.<span class="zh">我们很乐意给你们发送更多信息！</span></span>
+      </p>
+
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 10a · Welche Frage bekommt keine Antwort? 哪个问题没被回答？</div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">Welche Frage von Selina bekommt keine Antwort? Selina 的哪个问题没有得到回答？</div>
+          <div class="opts"><button data-val="A">A Wann fahren wir morgen los?</button><button data-val="B">B Was soll ich anziehen?</button><button data-val="C">C Kannst du mir einen Helm geben?</button><button data-val="D">D Und erklärst du mir dann die Regeln?</button><button data-val="E">E Können wir dort etwas zu Essen kaufen?</button><button data-val="F">F Schickst du mir noch Infos?</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E „Können wir dort etwas zu Essen kaufen?“。</b><span class="basis">原文依据：官方答案 10a —— 第 5 个问题没有答案。</span> 解析：Amelie 的回复和主页信息里谈了出发时间（„Ich hole dich morgen um 8:30 Uhr ab“）、穿着（„lange Hosen“）、头盔（„Wir leihen euch Helme“）和规则（„Wir erklären den Gästen alle Regeln“），唯独没提买吃的东西。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 10b · Dativ vor Akkusativ（官方答案与规则）</button>
+      <div class="detail">
+<p>Wir erklären <b>den Gästen</b> alle Regeln.（我们向客人讲解所有规则。）</p>
+        <p>Wir leihen <b>euch</b> Helme.（我们把头盔借给你们。）</p>
+        <p>官方答案 10b：den Gästen, euch Helme —— 动词带两个宾语时，先说“给谁”（Dativ），再说“给什么”（Akkusativ）。</p>
+      </div>
+      <button class="detail-toggle">练习 10c · Diese Verben hast du gebraucht（你用到的动词）</button>
+      <div class="detail">
+<p><b>geben · erklären · zeigen · schicken · schenken · leihen · empfehlen</b></p>
+        <p>这些动词都可以带 Dativ + Akkusativ 两个宾语（给某人某物）。</p>
+      </div>
+      <button class="detail-toggle">练习 10d · Sätze bauen（用课本词块拼句 · 示例）</button>
+      <div class="detail">
+<p>1. Ich schicke <b>dir</b> eine Nachricht.（我给你发一条消息。）</p>
+        <p>2. Wir empfehlen <b>den Gästen</b> lange Hosen.（我们建议客人穿长裤。）</p>
+        <p>3. Kannst du <b>mir</b> die Regeln erklären?（你能给我讲讲规则吗？）</p>
+        <p>说明：10d 是课本的自由拼句练习，上面的句子是按给定词块机械拼出的示例，不是官方唯一答案。</p>
+      </div>
+      <button class="detail-toggle">练习 11a · Pronomen（代词的顺序 · 官方答案）</button>
+      <div class="detail">
+<p>– Schickst du mir die Fotos? – Ja, ich schicke <b>sie dir</b> gleich.（——你把照片发给我吗？——好的，我马上发给你。）</p>
+        <p>– Gibst du mir auch die Flasche zurück? – Klar, ich gebe <b>sie dir</b> übermorgen.（——你也把瓶子还给我吗？——当然，我后天还给你。）</p>
+        <p>规则：两个宾语都是代词时，Akkusativ 在前、Dativ 在后：<b>sie dir</b>。对比名词时是 Dativ 在前：den Gästen die Regeln。</p>
+      </div>
+    </article>    <article class="card" id="lesen04">
+      <span class="badge">课本 S. 106–107 · 练习 12</span>
+      <h3 class="ctitle">Ein Ort für Sport · 四个运动之地</h3>
+      <p class="csub">四篇短文介绍四个特别的运动地点。逐篇读完，再回答最后的八个问题（每地两问）。</p>
+      <p class="otext"><span class="who">Text A · Es müssen nicht immer die Alpen sein（不一定非得是阿尔卑斯山）：</span></p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s106-ort-a.jpg" alt="Sächsische Schweiz"><figcaption>A · Sächsische Schweiz</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 106–107 练习 12 的配图。</p>
+      <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wandern und klettern kann man auch im Osten von Deutschland, in der Sächsischen Schweiz.<span class="zh">不一定非得是阿尔卑斯山。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es gibt viele Wanderwege an der Elbe, durch Wälder und über Berge.<span class="zh">在德累斯顿附近的易北河砂岩山地，人们可以徒步、攀爬并欣赏美妙的景色。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man kann auch auf der tschechischen Seite wandern und in gemütlichen Gasthäusern Pause machen.<span class="zh">从德累斯顿出发只有 40 公里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die meisten Besucher kommen im Sommer.<span class="zh">这里全年都可以做运动。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mit der richtigen Kleidung kann man aber das ganze Jahr lang wandern, denn die Landschaft ist in jeder Jahreszeit schön – auch im Herbst bei Nebel.<span class="zh">秋天雾气中的岩石看起来格外有趣。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man braucht kein Auto, mit öffentlichen Verkehrsmitteln kommt man gut in alle Orte.<span class="zh">到达这里不需要汽车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das kulturelle Angebot in der Umgebung ist groß, nach Dresden sind es nur 40 Kilometer.<span class="zh">人们可以乘公共交通工具前来。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen04A_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen04A_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+
+      <p class="otext"><span class="who">Text B · Nur Fliegen ist schöner（只有飞翔更美）：</span></p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s106-ort-b.jpg" alt="Flying Fox"><figcaption>B · Flying Fox, Hoch-Ybrig</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 106–107 练习 12 的配图。</p>
+      <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein Flying Fox ist immer ein Spaß und für Fans immer zu kurz.<span class="zh">只有飞翔更美。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Schweizer Hoch-Ybrig fährt man mit der Seilbahn zur Bergstation „Sternen“, den Weg hinunter ins Tal kann man – fast – fliegen: mit dem „Sternensauser“.<span class="zh">在施维茨州的 Hoch-Ybrig，人们可以体验欧洲最长的“飞行狐”滑索——“星星滑索”。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man fährt sehr schnell, denn für die 2,3 km lange Strecke braucht man nur etwas mehr als zwei Minuten.<span class="zh">它全长 2.3 公里，从“星星”山顶站出发，飞越整个山谷。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Blick von oben auf die Alpen-Landschaft ist faszinierend.<span class="zh">飞行只持续两分多钟。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoch-Ybrig liegt zentral.<span class="zh">尽管如此，这是一次超棒的体验！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Anreise von Zürich dauert nur eine halbe Stunde, von Luzern weniger als eine Stunde.<span class="zh">从苏黎世出发只需半小时，从卢塞恩出发不到一小时。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoch-Ybrig kann man auch gut mit dem Bus erreichen.<span class="zh">夏天人们在这里徒步，冬天滑雪。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Sommer ist das Gebiet ideal für Wanderungen und Bergtouren, im Winter zum Ski fahren.<span class="zh">滑雪场有适合家庭和初学者的雪道。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen04B_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen04B_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+
+      <p class="otext"><span class="who">Text C · Wenn der Sommer wieder heiß ist（当夏天又炎热起来时）：</span></p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s107-ort-c.jpg" alt="Eisriesenwelt"><figcaption>C · Eisriesenwelt Werfen</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 106–107 练习 12 的配图。</p>
+      <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wandern an einem sonnigen Sommertag? Viel zu heiß!<span class="zh">当夏天又炎热起来时……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber nicht hier in der Eishöhle Werfen.<span class="zh">……在 Werfen 的巨人冰洞里却非常冷。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie brauchen feste Schuhe und warme Kleidung, auch Mütze und Handschuhe sollten Sie nicht vergessen.<span class="zh">游客需要结实的鞋子、保暖的衣服、帽子和手套。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Höhle ist trocken, aber kalt.<span class="zh">洞里几乎总是零度以下。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Temperatur liegt fast immer unter null Grad.<span class="zh">没有导游不许进洞。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wandern mit einem Führer durch die Höhle.<span class="zh">这座冰洞从 5 月 1 日开放到 10 月底。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Eisriesenwelt kann man vom 1. Mai bis Ende Oktober besuchen, im Winter ist sie geschlossen.<span class="zh">从萨尔茨堡出发只有 40 公里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Werfen liegt im Bundesland Salzburg, die Stadt Salzburg ist nur 40 km entfernt.<span class="zh">乘缆车上山很快。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Werfen kann man gut mit dem Bus erreichen.<span class="zh">但人们也可以徒步上去。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vom Parkplatz vor der Eisriesenwelt fahren Sie bequem mit der Seilbahn zur Höhle, aber Sie können auch zu Fuß gehen.<span class="zh">徒步需要大约一个半小时。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für die Wanderung brauchen Sie etwa eineinhalb Stunden.<span class="zh">这很值得，因为人们可以欣赏美丽的冰层形态。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen04C_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen04C_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+
+      <p class="otext"><span class="who">Text D · Eine Radtour durch die deutsche Geschichte（一次穿越德国历史的骑行之旅）：</span></p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s107-ort-d.jpg" alt="Grünes Band"><figcaption>D · Das Grüne Band</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 106–107 练习 12 的配图。</p>
+      <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Grüne Band ist keine Stadt und kein Dorf, es ist ein Streifen Land quer durch Deutschland.<span class="zh">一次穿越德国历史的骑行之旅。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dieser Streifen ist 1.393 km lang und geht von der Ostsee bis nach Bayern.<span class="zh">“绿带”从波罗的海一直延伸到巴伐利亚。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bis 1989 war hier die Grenze zwischen den beiden deutschen Staaten DDR und BRD.<span class="zh">直到 1989 年，这里曾是民主德国与联邦德国之间的边境。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Grenze war geschlossen, niemand durfte im Grenzgebiet sein.<span class="zh">当时边境是封闭的，并受到严密守卫。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles hat man sehr streng bewacht.<span class="zh">如今人们可以在这里骑行和徒步。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für die Menschen in Deutschland war das sehr schlimm.<span class="zh">他们可以在小村庄里过夜。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber manche seltenen Pflanzen und Tiere haben hier Platz zum Leben gefunden.<span class="zh">这条路线长 1393 公里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man kann mit dem Fahrrad ein Stück fahren, einen oder mehrere Tage lang wandern und in den oft kleinen Orten am Grünen Band übernachten.<span class="zh">但没有人必须一次骑完全程。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_Lesen04_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Überall findet man viele Hinweise auf die Geschichte Deutschlands.<span class="zh">在这片自然中生活着许多稀有的植物和动物。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap09_Lesen04D_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap09_Lesen04D_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 12a · Fragen zu den vier Orten 关于四个地点的问题</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Ort A: Wo ist das? 这个地方在哪儿？</div>
+          <div class="opts"><button data-val="A">A im Osten von Deutschland, in der Sächsischen Schweiz</button><button data-val="B">B in der Schweiz, im Kanton Schwyz</button><button data-val="C">C in Österreich, im Bundesland Salzburg</button><button data-val="D">D an der Nordsee, in Schleswig-Holstein</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：im Osten von Deutschland, in der Sächsischen Schweiz。</b><span class="basis">原文依据：„in der Nähe von Dresden“、„Elbsandsteingebirge“ —— 萨克森小瑞士在德国东部、德累斯顿附近。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Ort A: Was kann man da machen? 在那里可以做什么？</div>
+          <div class="opts"><button data-val="A">A wandern und klettern, das ganze Jahr</button><button data-val="B">B mit einem Flying Fox über ein Tal fliegen</button><button data-val="C">C in einer Eishöhle wandern</button><button data-val="D">D am Strand Kitesurfen lernen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：wandern und klettern, das ganze Jahr。</b><span class="basis">原文依据：„Hier kann man das ganze Jahr Sport machen.“ —— 全年可徒步、攀爬。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Ort B: Wo ist das? 这个地方在哪儿？</div>
+          <div class="opts"><button data-val="A">A in der Schweiz, im Kanton Schwyz</button><button data-val="B">B in der Sächsischen Schweiz bei Dresden</button><button data-val="C">C im Bundesland Salzburg</button><button data-val="D">D von der Ostsee bis nach Bayern</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in der Schweiz, im Kanton Schwyz。</b><span class="basis">原文依据：„In Hoch-Ybrig im Kanton Schwyz gibt es den längsten Flying Fox von Europa …“</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Ort B: Was ist dort besonders? 那里有什么特别之处？</div>
+          <div class="opts"><button data-val="A">A ein Flying Fox: 2,3 Kilometer lang, etwas mehr als zwei Minuten Flug</button><button data-val="B">B eine Eishöhle mit Eisformen</button><button data-val="C">C eine alte Grenze zwischen der DDR und der BRD</button><button data-val="D">D ein Leuchtturm an der Nordsee</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：ein Flying Fox: 2,3 Kilometer lang, etwas mehr als zwei Minuten Flug。</b><span class="basis">原文依据：„Er ist 2,3 Kilometer lang … Der Flug dauert nur etwas mehr als zwei Minuten.“</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Ort C: Wo ist das? 这个地方在哪儿？</div>
+          <div class="opts"><button data-val="A">A in Österreich, im Bundesland Salzburg, bei Werfen</button><button data-val="B">B in der Schweiz, im Kanton Schwyz</button><button data-val="C">C in Sachsen, bei Dresden</button><button data-val="D">D an der Ostsee</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in Österreich, im Bundesland Salzburg, bei Werfen。</b><span class="basis">原文依据：„Von Salzburg aus sind es nur 40 Kilometer.“ —— Werfen 在奥地利萨尔茨堡州。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Ort C: Was kann man da machen? 在那里可以做什么？</div>
+          <div class="opts"><button data-val="A">A in einer Eishöhle wandern und Eisformen sehen</button><button data-val="B">B mit dem Fahrrad an einer alten Grenze fahren</button><button data-val="C">C auf Bäumen klettern</button><button data-val="D">D im Meer schwimmen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：in einer Eishöhle wandern und Eisformen sehen。</b><span class="basis">原文依据：„In der Eisriesenwelt in Werfen ist es sehr kalt … man kann die schönen Eisformen sehen.“ 进洞必须跟导游（„Ohne Führer darf man nicht in die Höhle“）。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">7. Ort D: Wo ist das? 这条路线在哪儿？</div>
+          <div class="opts"><button data-val="A">A von der Ostsee bis nach Bayern, an der alten Grenze</button><button data-val="B">B nur in Sachsen, bei Dresden</button><button data-val="C">C nur im Kanton Schwyz</button><button data-val="D">D nur bei Salzburg</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：von der Ostsee bis nach Bayern, an der alten Grenze。</b><span class="basis">原文依据：„Das Grüne Band geht von der Ostsee bis nach Bayern. Bis 1989 war hier die Grenze zwischen der DDR und der BRD.“</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">8. Ort D: Was kann man da machen? 在那里可以做什么？</div>
+          <div class="opts"><button data-val="A">A eine Radtour machen, wandern und in kleinen Dörfern übernachten</button><button data-val="B">B mit einer Seilbahn auf einen Berg fahren</button><button data-val="C">C in einer Höhle wandern</button><button data-val="D">D Skifahren für Familien und Anfänger</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：eine Radtour machen, wandern und in kleinen Dörfern übernachten。</b><span class="basis">原文依据：„Heute kann man hier Fahrrad fahren und wandern. Man kann in kleinen Dörfern übernachten. Die Strecke ist 1.393 Kilometer lang.“</span></div>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+  <!-- ===== KURZ UND KLAR ===== -->
+  <section class="module" id="kurzundklar">
+    <div class="mod-head">
+      <h2>kurz und klar · 句式与语法</h2>
+      <p class="meta">课本 <b>S. 109</b> 的全章总结：表达感受（热情 / 希望 / 失望）、约时间（提议 / 同意 / 拒绝）的 Redemittel，加上两项语法 —— deshalb / trotzdem 与双宾语动词。每句可点 🔊 听发音（合成语音）。</p>
+    </div>
+    <div class="cards">
+    <article class="card" id="kuk">
+      <span class="badge">课本 S. 109 · kurz und klar</span>
+      <h3 class="ctitle">重点句式与语法总结</h3>
+      <p class="csub">点句首 🔊 逐句听读；点句子本身看中文。</p>
+      <p class="otext"><span class="who">Gefühle ausdrücken · Begeisterung 表达热情：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So toll!<span class="zh">太棒了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das war großartig.<span class="zh">那太精彩了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wahnsinn!<span class="zh">太疯狂了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einfach mega!<span class="zh">简直太棒了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unglaublich – einfach genial!<span class="zh">难以置信——简直天才！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich glaub' es nicht, das ist super!<span class="zh">我真不敢相信，太棒了！</span></span>
+      </p>
+      <p class="otext"><span class="who">Gefühle ausdrücken · Hoffnung 表达希望：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe ein gutes Gefühl!<span class="zh">我有种好预感！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das nächste Mal klappt es bestimmt.<span class="zh">下次一定能行。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich hoffe, dass wir heute gewinnen.<span class="zh">我希望我们今天能赢。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hoffentlich schaffen sie es!<span class="zh">但愿他们能做到！</span></span>
+      </p>
+      <p class="otext"><span class="who">Gefühle ausdrücken · Enttäuschung 表达失望：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das kann doch nicht wahr sein!<span class="zh">这不可能吧！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Echt blöd!<span class="zh">真糟糕！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist wirklich eine Katastrophe.<span class="zh">这真是一场灾难。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So ein Mist!<span class="zh">真倒霉！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist echt schade.<span class="zh">真是太遗憾了。</span></span>
+      </p>
+      <p class="otext"><span class="who">sich verabreden · Vorschläge machen 提建议：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Darf ich etwas vorschlagen?<span class="zh">我可以提个建议吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir können …<span class="zh">我们可以……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe da einen Vorschlag: Wir …<span class="zh">我有个建议/主意：我们……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was denkst du, sollen wir …?<span class="zh">你觉得，我们应该……吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir könnten …<span class="zh">我们可以……（提议）</span></span>
+      </p>
+      <p class="otext"><span class="who">sich verabreden · zustimmen 同意：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Okay, das machen wir.<span class="zh">好的，就这么办。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einverstanden.<span class="zh">同意。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Super, das ist eine sehr gute Idee.<span class="zh">太好了，这是个（非常）好的主意。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, das passt mir gut.<span class="zh">好的，这对我很合适。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, da kann ich.<span class="zh">好的，我那天有空。</span></span>
+      </p>
+      <p class="otext"><span class="who">sich verabreden · ablehnen 拒绝：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tut mir leid, ich habe keine Lust.<span class="zh">对不起，我没兴趣/没时间。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wollen wir nicht lieber …?<span class="zh">我们不如……怎么样？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Leider geht es am … nicht.<span class="zh">很遗憾，……那天不行。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am … kann ich leider nicht.<span class="zh">……那天我很遗憾不行。</span></span>
+      </p>
+      <p class="otext"><span class="who">Grammatik · deshalb = Folge / Konsequenz（所以 · 结果）：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alle spielen schlecht, deshalb haben sie verloren.<span class="zh">大家都踢得很差，所以他们输了。</span></span>
+      </p>
+      <p class="otext"><span class="who">Grammatik · trotzdem = Widerspruch / Kontrast（尽管如此 · 转折）：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alle spielen schlecht, trotzdem haben sie gewonnen.<span class="zh">大家都踢得很差，可他们还是赢了。</span></span>
+      </p>
+      <p class="otext"><span class="who">Grammatik · Verben mit Dativ und Akkusativ（双宾语动词）：</span></p>
+      <p>Dativ steht vor Akkusativ（宾语是名词时：与格在前）：</p>
+      <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir erklären den Gästen die Regeln.<span class="zh">我们向客人讲解规则。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir leihen euch Helme.<span class="zh">我们把头盔借给你们。</span></span>
+      </p>
+      <p>Akkusativ-Pronomen steht vor Dativ（宾语是代词时：宾格代词在前）：</p>
+      <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir erklären sie den Gästen.<span class="zh">我们向他们讲解（规则）。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir leihen sie euch.<span class="zh">我们把它们借给你们。</span></span>
+      </p>
+      <p>! Der Akkusativ muss nicht immer eine Sache sein（宾格不一定是物，也可以是人）：</p>
+      <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap09_KuK_S36.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich stelle dir meine Freunde vor.<span class="zh">我向你介绍我的朋友们。</span></span>
+      </p>
+      <p><b>weitere Verben:</b> bringen · empfehlen · geben · schenken · schicken · vorlesen · vorschlagen · vorstellen · wünschen · zeigen</p>
+    </article>
+    </div>
+  </section>
+  <!-- ===== HÖREN ===== -->
+  <section class="module" id="hoeren">
+    <div class="mod-head">
+      <h2>Hören · 听力精讲</h2>
+      <p class="meta">第 9 章共 <b>11 段听力（音频 2.19–2.29）</b>，全部使用<b>出版社原版 MP3</b>，不是合成音。做法：先听原版录音做题 → 再展开听力原文逐句核对。觉得快可用卡片里的 <b>0.75× 慢速</b>（仍是原版录音，只是放慢）。S. 108 的 Netzwerk-WG 是视频练习，本页不收。</p>
+    </div>
+    <div class="cards">
+    <article class="card" id="hoeren19">
+      <span class="badge orig">🎧 原版音频 2.19 · 课本 S. 100 · 练习 1b</span>
+      <h3 class="ctitle">电台采访：三位年轻运动员</h3>
+      <p class="csub">Alina（足球）、Milan（在慕尼黑 Eisbach 冲浪）、Saskia（网球）为什么喜欢自己的运动？听完做多选题。</p>
+      <div class="task"><b>课本任务：</b>Wer macht welchen Sport? Warum? Hören Sie das Interview und kreuzen Sie an.（谁做什么运动？为什么？听采访并勾选。）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-19_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz qmulti" data-correct="1">
+        <div class="qhead">✏️ 练习 1b · 1. … ist gern in der Natur / an der frischen Luft. 谁是这样？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Alina</label></li><li><label><input type="checkbox" value="1">Milan</label></li><li><label><input type="checkbox" value="2">Saskia</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Milan。</b><span class="basis">原文依据：„Für mich ist Sport Entspannung. Nach der Arbeit brauche ich die frische Luft … Ich bin einfach immer gern draußen, in der Natur.“</span></div>
+      </div>
+      <div class="quiz qmulti" data-correct="0,2">
+        <div class="qhead">✏️ 练习 1b · 2. … liebt den Erfolg / möchte gewinnen. 谁是这样？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Alina</label></li><li><label><input type="checkbox" value="1">Milan</label></li><li><label><input type="checkbox" value="2">Saskia</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Alina + Saskia。</b><span class="basis">原文依据：Alina：„Aber Erfolg ist mir auch wichtig. Ich möchte mit meinem Team Erfolg haben und gewinnen.“；Saskia：„Ich möchte mit meiner Mannschaft auch gewinnen, denn ich bin sehr ehrgeizig. … Erfolg ist mir wirklich wichtig.“</span></div>
+      </div>
+      <div class="quiz qmulti" data-correct="0,2">
+        <div class="qhead">✏️ 练习 1b · 3. … ist gern Teil von einem Team. 谁是这样？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Alina</label></li><li><label><input type="checkbox" value="1">Milan</label></li><li><label><input type="checkbox" value="2">Saskia</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Alina + Saskia。</b><span class="basis">原文依据：Alina：„Wir haben als Team gespielt und das liebe ich.“；Saskia：„für mich ist es auch wichtig, in einem Team zu sein. Ich spiele in einer Mannschaft …“</span></div>
+      </div>
+      <div class="quiz qmulti" data-correct="1">
+        <div class="qhead">✏️ 练习 1b · 4. … kann so nach der Arbeit gut entspannen. 谁是这样？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Alina</label></li><li><label><input type="checkbox" value="1">Milan</label></li><li><label><input type="checkbox" value="2">Saskia</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Milan。</b><span class="basis">原文依据：„Für mich ist Sport Entspannung. Nach der Arbeit brauche ich die frische Luft … auf dem Eisbach kann ich wunderbar entspannen.“</span></div>
+      </div>
+      <div class="quiz qmulti" data-correct="0">
+        <div class="qhead">✏️ 练习 1b · 5. … findet Sport gut für die Gesundheit. 谁是这样？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Alina</label></li><li><label><input type="checkbox" value="1">Milan</label></li><li><label><input type="checkbox" value="2">Saskia</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Alina。</b><span class="basis">原文依据：„Ich trainiere fünfmal pro Woche. Sport hält mich fit und gesund. Das ist mir wichtig.“（注：Saskia 在访谈最后也说了一句 „Sport ist natürlich auch gut für die Gesundheit“，但官方答案 1b 第 5 题只归 Alina，本题按官方答案。）</span></div>
+      </div>
+      <div class="quiz qmulti" data-correct="1">
+        <div class="qhead">✏️ 练习 1b · 6. … lernt seine/ihre Grenzen besser kennen. 谁是这样？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Alina</label></li><li><label><input type="checkbox" value="1">Milan</label></li><li><label><input type="checkbox" value="2">Saskia</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Milan。</b><span class="basis">原文依据：„Surfen auf dem Eisbach ist Extremsport. Da lernt man seine Grenzen sehr gut kennen.“</span></div>
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（2.19）· 逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p>
+          <span class="who">Moderator：</span>
+          <span class="sent">Ich begrüße Sie zu unserer Sendung „Sport in unserer Stadt“. Drei junge Sportler sind bei mir zu Gast. Ich spreche zuerst mit Alina.<span class="zh">欢迎收听我们的节目《我们城市的运动》。三位年轻运动员做客。我先和 Alina 聊。</span></span><br>
+          <span class="who">Moderator：</span>
+          <span class="sent">Alina, Sie sind 22 Jahre alt und spielen schon seit zehn Jahren Fußball. Sie haben schon als Kind Fußball gespielt. Warum?<span class="zh">Alina，你 22 岁，已经踢了十年足球。你从小就踢足球。为什么？</span></span><br>
+          <span class="who">Alina：</span>
+          <span class="sent">Ja, als Kind war ich in einem Fußballverein. Wir haben als Team gespielt und das liebe ich. Wir haben zusammen trainiert und natürlich auch zusammen gefeiert. Wir haben oft Turniere gewonnen und das war ein tolles Gefühl. Zusammen gewinnen und zusammen feiern, das ist das Schönste für mich.<span class="zh">是的，我小时候在一个足球俱乐部。我们是一个团队在踢，这正是我所喜欢的。我们一起训练，当然也一起庆祝。我们经常赢得锦标赛，那种感觉太棒了。一起赢、一起庆祝，对我来说是最美好的。</span></span><br>
+          <span class="who">Moderator：</span>
+          <span class="sent">Und wie oft trainieren Sie?<span class="zh">你多久训练一次？</span></span><br>
+          <span class="who">Alina：</span>
+          <span class="sent">Ich trainiere fünfmal pro Woche. Sport hält mich fit und gesund. Das ist mir wichtig. Aber Erfolg ist mir auch wichtig. Ich möchte mit meinem Team Erfolg haben und gewinnen.<span class="zh">我每周训练五次。运动让我保持健康。这对我很重要。但成功对我也很重要。我想和我的团队取得成功、赢得比赛。</span></span><br>
+          <span class="who">Moderator：</span>
+          <span class="sent">Milan, Sie sind 25 und Surfer. Sie surfen auf dem Eisbach in München. Ist das nicht gefährlich?<span class="zh">Milan，你 25 岁，是冲浪者。你在慕尼黑的 Eisbach 冲浪。那不危险吗？</span></span><br>
+          <span class="who">Milan：</span>
+          <span class="sent">Surfen auf dem Eisbach ist Extremsport. Da lernt man seine Grenzen sehr gut kennen. Für mich ist Sport Entspannung. Nach der Arbeit brauche ich die frische Luft. Hier in der Stadt gibt es keine Berge und keine Natur. Aber auf dem Eisbach kann ich wunderbar entspannen. Da denke ich an nichts. Ich höre nur das Wasser und bin glücklich.<span class="zh">在 Eisbach 冲浪是极限运动。在那里人能很好地认识自己的极限。对我来说，运动是放松。工作之后我需要新鲜空气。在这座城市里没有山、没有大自然。但在 Eisbach 我能美妙地放松。在那里我什么都不想。只听着水声，我就很幸福。</span></span><br>
+          <span class="who">Moderator：</span>
+          <span class="sent">Und im Winter? Ist es da nicht zu kalt?<span class="zh">那冬天呢？不会太冷吗？</span></span><br>
+          <span class="who">Milan：</span>
+          <span class="sent">Im Winter fahre ich in die Berge. Da gehe ich langlaufen. Ich bin einfach immer gern draußen, in der Natur. Bei jedem Wetter.<span class="zh">冬天我去山里。在那里我滑越野雪。我就是喜欢一直待在户外、在大自然中。无论什么天气。</span></span><br>
+          <span class="who">Moderator：</span>
+          <span class="sent">Saskia, Sie sind 20 und spielen Tennis. Warum gerade Tennis?<span class="zh">Saskia，你 20 岁，打网球。为什么偏偏是网球？</span></span><br>
+          <span class="who">Saskia：</span>
+          <span class="sent">Tennis gefällt mir. Aber für mich ist es auch wichtig, in einem Team zu sein. Ich spiele in einer Mannschaft und wir haben viel Spaß zusammen. Ich möchte mit meiner Mannschaft auch gewinnen, denn ich bin sehr ehrgeizig. Na ja, Erfolg ist mir wirklich wichtig. Und Sport ist natürlich auch gut für die Gesundheit.<span class="zh">我喜欢网球。但对我来说，在一个团队里也很重要。我在一支队伍里打球，我们在一起很开心。我也想和我的队伍一起赢，因为我很好强。嗯，成功对我真的很重要。当然，运动对健康也有好处。</span></span><br>
+          <span class="who">Moderator：</span>
+          <span class="sent">Vielen Dank für das Gespräch.<span class="zh">非常感谢这次访谈。</span></span>
+        </p>
+      </div>
+    </article>    <article class="card" id="hoeren20">
+      <span class="badge orig">🎧 原版音频 2.20 / 2.21 / 2.22 · 课本 S. 102 · 练习 3c/3d</span>
+      <h3 class="ctitle">球迷的三种情绪</h3>
+      <p class="csub">三段短录音：进球欢呼（2.20）、赛后失望（2.21）、赛前希望（2.22）。先给照片配场景，再判断哪些表达真的在录音里出现了。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-20_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-21_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-22_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s102-fans-a.jpg" alt="Foto A"><figcaption>Foto A</figcaption></figure>
+        <figure><img src="assets/kb-s102-fans-b.jpg" alt="Foto B"><figcaption>Foto B</figcaption></figure>
+        <figure><img src="assets/kb-s102-fans-c.jpg" alt="Foto C"><figcaption>Foto C</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 102 练习 3b/3c 的三张照片。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 3c · Foto → Szene 照片配场景</div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">1. Foto A: Welche Szene passt? 这张照片对应哪个场景？</div>
+          <div class="opts"><button data-val="A">A Szene 1 · Torjubel</button><button data-val="B">B Szene 2 · Enttäuschung nach dem Spiel</button><button data-val="C">C Szene 3 · Hoffnung vor dem Spiel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 3（音轨 2.22）。</b><span class="basis">原文依据：官方答案 3c —— A3, B1, C2。</span> 解析：照片 A 是赛前满怀希望、心情愉快的球迷，对应 Szene 3（Hoffnung vor dem Spiel）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Foto B: Welche Szene passt? 这张照片对应哪个场景？</div>
+          <div class="opts"><button data-val="A">A Szene 1 · Torjubel</button><button data-val="B">B Szene 2 · Enttäuschung nach dem Spiel</button><button data-val="C">C Szene 3 · Hoffnung vor dem Spiel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 1（音轨 2.20）。</b><span class="basis">原文依据：官方答案 3c —— A3, B1, C2。</span> 解析：照片 B 是进球后欢呼的人群，对应 Szene 1（Torjubel）。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Foto C: Welche Szene passt? 这张照片对应哪个场景？</div>
+          <div class="opts"><button data-val="A">A Szene 1 · Torjubel</button><button data-val="B">B Szene 2 · Enttäuschung nach dem Spiel</button><button data-val="C">C Szene 3 · Hoffnung vor dem Spiel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Szene 2（音轨 2.21）。</b><span class="basis">原文依据：官方答案 3c —— A3, B1, C2。</span> 解析：照片 C 是赛后失望离场的球迷，对应 Szene 2（Enttäuschung nach dem Spiel）。</div>
+        </div>
+      </div>
+      <div class="quiz qmulti" data-correct="0,1,2">
+        <div class="qhead">✏️ 练习 3d · Begeisterung 热情（音轨 2.20）: Welche Ausdrücke hört man wirklich? 哪些表达在录音里真的听到了？（多选）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Das war großartig.</label></li><li><label><input type="checkbox" value="1">Wahnsinn!</label></li><li><label><input type="checkbox" value="2">Ich glaub' es nicht, das ist super!</label></li><li><label><input type="checkbox" value="3">So toll!</label></li><li><label><input type="checkbox" value="4">Einfach mega!</label></li><li><label><input type="checkbox" value="5">Unglaublich – einfach genial!</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Das war großartig. / Wahnsinn! / Ich glaub' es nicht, das ist super!。</b><span class="basis">原文依据：录音 2.20 里听到的是 „Das war großartig.“ / „Wahnsinn!“ / „Ich glaub' es nicht, das ist super!“（还有 „Unglaublich!“ 的欢呼声）。其余三句只印在 S. 109 的 kurz und klar 词表里，录音里没有。</span></div>
+      </div>
+      <div class="quiz qmulti" data-correct="0,1,2">
+        <div class="qhead">✏️ 练习 3d · Hoffnung 希望（音轨 2.22）: Welche Ausdrücke hört man wirklich? 哪些表达在录音里真的听到了？（多选）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Das nächste Mal klappt es bestimmt.</label></li><li><label><input type="checkbox" value="1">Ich hoffe, dass wir heute gewinnen.</label></li><li><label><input type="checkbox" value="2">Hoffentlich schaffen sie es!</label></li><li><label><input type="checkbox" value="3">Ich habe ein gutes Gefühl!</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Das nächste Mal klappt es bestimmt. / Ich hoffe, dass wir heute gewinnen. / Hoffentlich schaffen sie es!。</b><span class="basis">原文依据：录音 2.22 里三句都听到了；„Ich habe ein gutes Gefühl!“ 只在 S. 109 的词表里，录音里没有。</span></div>
+      </div>
+      <div class="quiz qmulti" data-correct="0,1,2,3">
+        <div class="qhead">✏️ 练习 3d · Enttäuschung 失望（音轨 2.21）: Welche Ausdrücke hört man wirklich? 哪些表达在录音里真的听到了？（多选）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">Das kann doch nicht wahr sein!</label></li><li><label><input type="checkbox" value="1">Echt blöd!</label></li><li><label><input type="checkbox" value="2">Das ist wirklich eine Katastrophe.</label></li><li><label><input type="checkbox" value="3">Das ist echt schade.</label></li><li><label><input type="checkbox" value="4">So ein Mist!</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Das kann doch nicht wahr sein! / Echt blöd! / Das ist wirklich eine Katastrophe. / Das ist echt schade.。</b><span class="basis">原文依据：录音 2.21 里听到四句；„So ein Mist!“ 只在 S. 109 的词表里，录音里没有。</span></div>
+      </div>
+      <button class="detail-toggle">练习 3a / 3b · Wortnetz „Fan“ 与照片描述（官方参考）</button>
+      <div class="detail">
+<p><b>3a Wortnetz „Fan“（官方建议答案）:</b> ins Stadion gehen · die Mannschaft anfeuern · sich freuen / traurig sein · Fahnen und Schals tragen · zusammen feiern</p>
+        <p><b>3b Fotos beschreiben（官方答案）:</b> A Die Fans sind auf dem Weg zu einem Spiel. Sie tragen Fankleidung und sind gut gelaunt. B Die Fans jubeln im Stadion. C Zwei Fans verlassen das Stadion. Sie sind unglücklich.</p>
+      </div>
+    </article>    <article class="card" id="hoeren23">
+      <span class="badge orig">🎧 原版音频 2.23 · 课本 S. 102 · Gut gesagt</span>
+      <h3 class="ctitle">Gut gesagt · 说得好：重音在哪里</h3>
+      <p class="csub">听录音，注意重音：表达感受时，被重读的词最有力量。跟读这四句（加粗处重读）。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-23_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext">
+        <span class="sent">Das ist <b>super</b> toll!<span class="zh">这太棒了！</span></span>
+        <span class="sent">Das war <b>wahnsinnig</b> gut!<span class="zh">那好极了！</span></span>
+        <span class="sent">Das finde ich <b>so</b> blöd!<span class="zh">我觉得这太糟糕了！</span></span>
+        <span class="sent">Das Spiel war <b>mega</b> schlecht!<span class="zh">那场比赛糟透了！</span></span>
+      </p>
+    </article>    <article class="card" id="hoeren24">
+      <span class="badge orig">🎧 原版音频 2.24 / 2.25 · 课本 S. 103 · 练习 7a/7b</span>
+      <h3 class="ctitle">发音：r 还是 l？</h3>
+      <p class="csub">7a：听十个词，判断里面是 r 还是 l。7b：听六位名人的名字（音轨 2.25），先自己补上缺失的 r / l，再点开核对。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-24_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-25_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 7a · r oder l?</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. „reiten“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit r。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. „Tore“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit r。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. „drei“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit r。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. „großartig“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit r。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. „Freizeit“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit r。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">6. „langlaufen“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit l。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">7. „Fußball“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit l。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">8. „Helm“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit l。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">9. „schlecht“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit l。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">10. „langweilig“ – hört man ein r oder ein l? 听到了 r 还是 l？</div>
+          <div class="opts"><button data-val="A">A mit r</button><button data-val="B">B mit l</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit l。</b><span class="basis">原文依据：音轨 2.24 的词表与官方答案 7a —— 前五个词带 r，后五个词带 l。</span></div>
+        </div>
+      </div>
+      <div class="task"><b>课本任务（7b）：</b>Ergänzen Sie die Namen. Hören Sie und ergänzen Sie <i>r</i> oder <i>l</i>. 补全名字：听录音，填入 r 或 l。</div>
+      <p class="otext">1. A__exand__a Ma__ia __a__a<br>2. E__ic F__enzel<br>3. Ka__oline He__fu__th<br>4. Mo__itz Blei__t__eu<br>5. Pat__ick __ange<br>6. Daniel B__ühl</p>
+      <button class="detail-toggle">👀 看答案与解析（官方 Lösungen 7b）</button>
+      <div class="detail">
+<p>1. <b>Alexandra Maria Lara</b>, Schauspielerin（女演员）</p>
+        <p>2. <b>Eric Frenzel</b>, Skifahrer（滑雪运动员）</p>
+        <p>3. <b>Karoline Herfurth</b>, Schauspielerin（女演员）</p>
+        <p>4. <b>Moritz Bleibtreu</b>, Schauspieler（男演员）</p>
+        <p>5. <b>Patrick Lange</b>, Triathlet（铁人三项运动员）</p>
+        <p>6. <b>Daniel Brühl</b>, Schauspieler（男演员）</p>
+      </div>
+    </article>    <article class="card" id="hoeren26">
+      <span class="badge orig">🎧 原版音频 2.26 · 课本 S. 104 · 练习 8a</span>
+      <h3 class="ctitle">电话聊天：Amelie 和 Selina</h3>
+      <p class="csub">Amelie 给表妹 Selina 打电话：两人想一起做运动。听完判断每句话说的是谁。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s104-amelie.jpg" alt="Amelie"><figcaption>Amelie</figcaption></figure>
+        <figure><img src="assets/kb-s104-selina.jpg" alt="Selina"><figcaption>Selina</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 104 的 Amelie 与 Selina。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-26_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <button class="detail-toggle">听力原文 Transkript（2.26）· 逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p>
+          <span class="who">Amelie：</span>
+          <span class="sent">Hallo Selina! Hier ist Amelie. Wie geht's?<span class="zh">嗨 Selina！我是 Amelie。你怎么样？</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Hallo Amelie. Mir geht es gut. Und dir? Was gibt's?<span class="zh">嗨 Amelie。我很好。你呢？有什么事？</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Du, Selina, ich muss dir was erzählen. Ich war am Wochenende bei meinem Bruder. Er wohnt in Frankfurt. Wir sind mit dem Fahrrad um den See gefahren. Und er ist mit seinen Freunden in die Kletterhalle gegangen. Er macht so viel Sport und sieht super aus! Ich möchte auch gern so sportlich sein.<span class="zh">Selina，我得跟你说件事。上周末我去了我哥哥那儿。他住在法兰克福。我们骑自行车绕湖骑行。他还和朋友们去了攀岩馆。他运动那么多，看起来状态超好！我也想变得那么爱运动。</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Ja, ich auch. Ich wollte schon vor einem Jahr mit Sport anfangen, aber ich musste immer so viel lernen und arbeiten.<span class="zh">是啊，我也是。我一年前就想开始运动了，但我总是要学习和工作，太忙了。</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Ich habe eine Idee: Lass uns doch zusammen Sport machen!<span class="zh">我有个主意：我们一起运动吧！</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Ja, das ist eine gute Idee. Dann habe ich mehr Lust. Und was machen wir?<span class="zh">好啊，这是个好主意。那样我更有兴趣。我们做什么呢？</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Was hältst du von Klettern? Oder Laufen? Vielleicht machen wir einen Tanzkurs?<span class="zh">你觉得攀岩怎么样？或者跑步？也许我们报个舞蹈课？</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Hm, Klettern ist interessant. Ich wollte schon immer mal einen Hochseilgarten besuchen. Man klettert auf Bäumen, das macht bestimmt Spaß. Aber ich weiß nicht, ob ich genug Kondition habe.<span class="zh">嗯，攀岩很有意思。我一直想去一次高空绳索园。在树上攀爬，肯定很有趣。但我不知道我的体能够不够。</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Ach, das ist kein Problem. Wir können ja zuerst zusammen laufen gehen. Ich gehe jeden Morgen laufen. Willst du morgen mitkommen? Wir können langsam laufen.<span class="zh">啊，那没问题。我们可以先一起去跑步。我每天早上都跑步。你明天想一起来吗？我们可以慢慢跑。</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Gut, ich komme mit. Aber ich brauche noch Sportschuhe.<span class="zh">好，我跟你一起去。但我还需要运动鞋。</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Kein Problem. Ich habe zwei Paar Sportschuhe. Ich bringe dir ein Paar mit. Und nach dem Laufen können wir im Park noch ein bisschen Gymnastik machen.<span class="zh">没问题。我有两双运动鞋。我给你带一双来。跑完步我们还可以在公园里做一会儿体操。</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Super. Dann sehen wir uns morgen.<span class="zh">太好了。那我们明天见。</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Ja, ich freue mich. Bis morgen, Selina.<span class="zh">好的，我很期待。明天见，Selina。</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Tschüs, Amelie.<span class="zh">再见，Amelie。</span></span>
+        </p>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8a · Wer? Amelie oder Selina? 说的是谁？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. … macht viel Sport. 说的是谁？</div>
+          <div class="opts"><button data-val="A">A Amelie</button><button data-val="B">B Selina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Amelie。</b><span class="basis">原文依据：Amelie 说她每天早上跑步（„Ich gehe jeden Morgen laufen“），并提议一起运动。官方答案 8a 第 1 题归 Amelie。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. … musste letzte Woche viel arbeiten. 说的是谁？</div>
+          <div class="opts"><button data-val="A">A Amelie</button><button data-val="B">B Selina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Selina。</b><span class="basis">原文依据：Selina：„Ich wollte schon vor einem Jahr mit Sport anfangen, aber ich musste immer so viel lernen und arbeiten.“</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. … will seit einem Jahr Sport machen. 说的是谁？</div>
+          <div class="opts"><button data-val="A">A Amelie</button><button data-val="B">B Selina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Selina。</b><span class="basis">原文依据：Selina：„Ich wollte schon vor einem Jahr mit Sport anfangen …“ —— 一年前就想开始运动。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. … will mit ihrer Cousine zusammen Sport machen. 说的是谁？</div>
+          <div class="opts"><button data-val="A">A Amelie</button><button data-val="B">B Selina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Amelie。</b><span class="basis">原文依据：Amelie 提议：„Lass uns doch zusammen Sport machen!“ —— 和表妹一起运动是 Amelie 的提议。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. … weiß nicht, ob sie genug Kondition hat. 说的是谁？</div>
+          <div class="opts"><button data-val="A">A Amelie</button><button data-val="B">B Selina</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Selina。</b><span class="basis">原文依据：Selina：„Aber ich weiß nicht, ob ich genug Kondition habe.“</span></div>
+        </div>
+      </div>
+    </article>    <article class="card" id="hoeren27">
+      <span class="badge orig">🎧 原版音频 2.27 · 课本 S. 104 · 练习 8b</span>
+      <h3 class="ctitle">提建议：电影院、公园还是绳索园？</h3>
+      <p class="csub">还是 Amelie 和 Selina：周末做什么？听她们商量，先看三张照片。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s104-foto-a.jpg" alt="Foto A Kino"><figcaption>Foto A · Kino</figcaption></figure>
+        <figure><img src="assets/kb-s104-foto-b.jpg" alt="Foto B Hochseilgarten"><figcaption>Foto B · Hochseilgarten</figcaption></figure>
+        <figure><img src="assets/kb-s104-foto-c.jpg" alt="Foto C Park"><figcaption>Foto C · Park</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 104 练习 8b 的三张照片。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-27_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <button class="detail-toggle">听力原文 Transkript（2.27）· 逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p>
+          <span class="who">Selina：</span>
+          <span class="sent">Du, Amelie, ich möchte am Wochenende etwas mit dir machen.<span class="zh">Amelie，我周末想和你一起做点什么。</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Ja, gern. Was schlägst du vor?<span class="zh">好啊。你有什么建议？</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Ich möchte gern ins Kino gehen. Es gibt einen tollen Film.<span class="zh">我想去看电影。有一部很棒的电影。</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">Ins Kino? Das Wetter ist so schön. Lass uns lieber in den Park gehen und dort ein Picknick machen.<span class="zh">去电影院？天气这么好。我们不如去公园野餐吧。</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Hm, Picknick ist langweilig. Ich habe eine andere Idee. Lass uns in den Hochseilgarten gehen. Dort klettern wir auf Bäumen. Das macht Spaß und wir sind draußen.<span class="zh">嗯，野餐很无聊。我有另一个主意。我们去高空绳索园吧。在那里我们在树上攀爬。很有趣，而且我们在户外。</span></span><br>
+          <span class="who">Amelie：</span>
+          <span class="sent">In den Hochseilgarten? Ja, das ist eine gute Idee. Das machen wir. Und am Abend gehen wir noch ins Kino, okay?<span class="zh">去高空绳索园？好，这是个好主意。就这么办。晚上我们再去看电影，好吗？</span></span><br>
+          <span class="who">Selina：</span>
+          <span class="sent">Ja, super. Ich freue mich.<span class="zh">好，太棒了。我很期待。</span></span>
+        </p>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8b · 第 1 题</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Wohin will Amelie mit Selina gehen? Amelie 想带 Selina 去哪儿？</div>
+          <div class="opts"><button data-val="A">A ins Kino (Foto A)</button><button data-val="B">B in den Hochseilgarten (Foto B)</button><button data-val="C">C in den Park (Foto C)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B · in den Hochseilgarten。</b><span class="basis">原文依据：官方答案 8b 第 1 题 = B。</span> 解析：Selina 提议去绳索园，Amelie 同意：„In den Hochseilgarten? Ja, das ist eine gute Idee. Das machen wir.“</div>
+        </div>
+      </div>
+      <div class="quiz qmulti" data-correct="0,1">
+        <div class="qhead">✏️ 练习 8b · 2. Was schlägt Selina vor? Selina 提议了什么？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">ins Kino gehen (Foto A)</label></li><li><label><input type="checkbox" value="1">in den Hochseilgarten gehen (Foto B)</label></li><li><label><input type="checkbox" value="2">ein Picknick im Park machen (Foto C)</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Foto A + Foto B。</b><span class="basis">原文依据（录音原文）：Selina 先提议看电影 „Ich möchte gern ins Kino gehen. Es gibt einen tollen Film.“，又提议 „Lass uns in den Hochseilgarten gehen.“。</span> 解析：去公园野餐是 Amelie 的提议（„Lass uns lieber in den Park gehen und dort ein Picknick machen“）。<b>与官方答案的出入：</b>所给 Lösungen 对 8b 第 2 题印的是 C + A，与录音原文不符（C 是 Amelie 说的）；本页按录音原文判 A + B，特此注明。</div>
+      </div>
+      <div class="quiz qmulti" data-correct="0,1">
+        <div class="qhead">✏️ 练习 8b · 3. Wofür entscheiden sich die beiden am Ende? 两人最后决定做什么？（多选，勾完点「检查」）</div>
+        <ul class="mlist"><li><label><input type="checkbox" value="0">am Abend ins Kino gehen (Foto A)</label></li><li><label><input type="checkbox" value="1">in den Hochseilgarten gehen (Foto B)</label></li><li><label><input type="checkbox" value="2">ein Picknick im Park machen (Foto C)</label></li></ul>
+        <button class="check-btn">检查答案</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：Foto B + Foto A。</b><span class="basis">原文依据：Amelie：„In den Hochseilgarten? Ja, das ist eine gute Idee. Das machen wir. Und am Abend gehen wir noch ins Kino, okay?“</span> 解析：白天去绳索园，晚上看电影。官方答案 8b 第 3 题 = B + A，一致。</div>
+      </div>
+    </article>    <article class="card" id="hoeren28">
+      <span class="badge orig">🎧 原版音频 2.28 · 课本 S. 106–107 · 练习 13a</span>
+      <h3 class="ctitle">报道：北海小镇 Sankt Peter-Ording</h3>
+      <p class="csub">听报道，了解这个北海度假小镇：多少居民？夏天学什么运动？人们怎么来？</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s106-leuchtturm.jpg" alt="Leuchtturm"><figcaption>Der Leuchtturm</figcaption></figure>
+        <figure><img src="assets/kb-s107-kitesurfen.jpg" alt="Kitesurfen"><figcaption>Kitesurfen am Strand</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 106–107 的灯塔与风筝冲浪。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-28_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <button class="detail-toggle">听力原文 Transkript（2.28）· 逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p>
+          <span class="who">Reportage：</span>
+          <span class="sent">Sankt Peter-Ording an der Nordsee. Wer diesen Namen hört, der denkt an Wasser, Wind und lange Strände. Und vielleicht an den Leuchtturm. Er ist das Symbol von Sankt Peter-Ording. Der Ort ist beliebt bei Urlaubern und Sportlern. Aber viele denken auch an Gesundheit: Die Luft ist hier sehr gut. Viele Leute erholen sich hier von Krankheiten und hoffen, dass sie bald wieder ganz gesund sind. Aber zuerst ein paar Fakten zum Ort selbst.<span class="zh">北海边的圣彼得-奥尔丁。听到这个名字，人们会想到水、风和长长的海滩。也许还会想到灯塔。它是圣彼得-奥尔丁的象征。这个地方深受度假者和运动爱好者喜爱。但很多人也会想到健康：这里的空气非常好。许多人在这里疗养，希望早日完全康复。但先来看几个关于这个小镇的事实。</span></span><br>
+          <span class="who">Reportage：</span>
+          <span class="sent">Sankt Peter-Ording hat ziemlich genau 4.000 Einwohner. Im Ort gibt es eine Grundschule und die Nordseeschule, eine Gesamtschule mit circa 700 Schülerinnen und Schülern. Außerdem gibt es im Ort 17.000 Betten für Touristen, jedes Jahr kommen circa 400.000 Personen für einen kurzen oder längeren Urlaub hierher.<span class="zh">圣彼得-奥尔丁大约有 4000 位居民。镇上有一所小学和北海学校——一所约有 700 名学生的综合学校。此外，镇上有 17000 张供游客使用的床位，每年约有 40 万人来这里短住或长住度假。</span></span><br>
+          <span class="who">Reportage：</span>
+          <span class="sent">So weit also die Daten zum Ort. Aber was machen die Touristen hier? Beginnen wir mit den Sportlern.<span class="zh">关于小镇的数据就到这里。但游客们在这里做什么呢？先从运动爱好者说起。</span></span><br>
+          <span class="who">Reportage：</span>
+          <span class="sent">Die Nordsee und der Wind, das gehört zusammen. Kitesurfer lieben die Strände. Im Sommer bieten mehrere Surfschulen Kurse für Kitesurfer an. Für Anfänger ist es am besten, wenn es nur ein bisschen windig ist. Gute Surfer lieben starken Wind. Dann fahren sie schnell und fliegen sogar über dem Wasser. Manche Surfer sind auch im Herbst und Winter auf dem Meer. Sie lieben es, wenn nur wenige Leute da sind.<span class="zh">北海和风是分不开的。风筝冲浪者热爱这里的海滩。夏天，多家冲浪学校开设风筝冲浪课程。对初学者来说，微风时最好。高手喜欢强风。那时他们滑得很快，甚至飞跃水面。有些冲浪者秋冬也在海上。他们喜欢人少的时候。</span></span><br>
+          <span class="who">Reportage：</span>
+          <span class="sent">Nicht nur Kitesurfer fühlen sich hier wohl. Es gibt Badestrände, man kann im Meer schwimmen oder am Strand und durch die Dünen wandern, laufen oder Fahrrad fahren.<span class="zh">不只是风筝冲浪者在这里感到惬意。这里有浴场海滩，人们可以在海里游泳，或者在海滩上、沙丘间徒步、跑步或骑行。</span></span><br>
+          <span class="who">Reportage：</span>
+          <span class="sent">Viele Menschen fahren mit dem Auto in den Ort – zu viele. Dann müssen sie auch noch lange einen Parkplatz suchen. Viel entspannter ist es mit dem Zug. Jede Stunde fahren Züge zwischen Sankt Peter-Ording und Husum. Im Zug kann man auch bequem das Fahrrad mitnehmen. Es fahren jedes Jahr mehr Menschen mit dem Zug, aber noch mehr nehmen das Auto.<span class="zh">许多人开车来到镇上——太多了。然后他们还得长时间找停车位。坐火车要轻松得多。圣彼得-奥尔丁和胡苏姆之间每小时都有火车。火车上还可以方便地携带自行车。每年坐火车的人越来越多，但开车的人还是更多。</span></span><br>
+          <span class="who">Reportage：</span>
+          <span class="sent">Wie gesagt, Sankt Peter-Ording ist nicht nur für Urlauber und sportlich aktive Personen attraktiv. Viele kommen auch hierher, weil sie wieder gesund werden wollen.<span class="zh">如前所述，圣彼得-奥尔丁不仅吸引度假者和运动爱好者。许多人来这里也是为了恢复健康。</span></span>
+        </p>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 13a · Was ist richtig?（课本原题选项 a/b/c）</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Sankt Peter-Ording hat … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A 700 Einwohner</button><button data-val="B">B 4.000 Einwohner</button><button data-val="C">C 17.000 Einwohner</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：4.000 Einwohner。</b><span class="basis">原文依据：„Sankt Peter-Ording hat ziemlich genau 4.000 Einwohner.“（700 是学校的学生数，17.000 是游客床位数。）</span> 解析：官方答案 13a 与录音一致。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Im Sommer kann man in Sankt Peter-Ording sehr gut … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A Schwimmen lernen</button><button data-val="B">B eine Radtour machen</button><button data-val="C">C Kitesurfen lernen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Kitesurfen lernen。</b><span class="basis">原文依据：„Im Sommer bieten mehrere Surfschulen Kurse für Kitesurfer an.“ —— 夏天有多家冲浪学校开风筝冲浪课程。</span> 解析：官方答案 13a 与录音一致。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Nach Sankt Peter-Ording kommen die meisten Leute … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A mit dem Zug</button><button data-val="B">B mit dem Fahrrad</button><button data-val="C">C mit dem Auto</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：mit dem Auto。</b><span class="basis">原文依据：„Viele Menschen fahren mit dem Auto in den Ort – zu viele … Es fahren jedes Jahr mehr Menschen mit dem Zug, aber noch mehr nehmen das Auto.“</span> 解析：官方答案 13a 与录音一致。</div>
+        </div>
+      </div>
+    </article>    <article class="card" id="hoeren29">
+      <span class="badge orig">🎧 原版音频 2.29 · Plattform 3 · 课本 S. 114–115 · 练习 8a/8b</span>
+      <h3 class="ctitle">翻越阿尔卑斯：Oberstdorf → Meran</h3>
+      <p class="csub">Ines 和 Florian 用一周时间从 Oberstdorf 徒步到 Meran。先把七条消息配给图片，再听他们的讲述做选择题。</p>
+      <p class="otext"><b>In 6–7 Tagen über die Alpen</b> · Start: Oberstdorf (Deutschland) · Ziel: Meran (Italien) · Distanz: ca. 120 Kilometer · höchster Punkt: Similaunhütte (3.019 Meter) · insgesamt ca. 6.000 Höhenmeter</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s114-bild-a.jpg" alt="Bild A"><figcaption>Bild A · Die Route</figcaption></figure>
+        <figure><img src="assets/kb-s114-bild-b.jpg" alt="Bild B"><figcaption>Bild B</figcaption></figure>
+        <figure><img src="assets/kb-s114-bild-c.jpg" alt="Bild C"><figcaption>Bild C</figcaption></figure>
+        <figure><img src="assets/kb-s114-bild-d.jpg" alt="Bild D"><figcaption>Bild D</figcaption></figure>
+        <figure><img src="assets/kb-s115-bild-e.jpg" alt="Bild E"><figcaption>Bild E</figcaption></figure>
+        <figure><img src="assets/kb-s115-bild-f.jpg" alt="Bild F"><figcaption>Bild F</figcaption></figure>
+        <figure><img src="assets/kb-s115-bild-g.jpg" alt="Bild G"><figcaption>Bild G</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 114–115 练习 8a 的七张图片。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8a · Nachricht → Bild 消息配图</div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">Nachricht 1: „Gleich wandern wir los. Der Weg ist steil und weit. Das wird noch ein langer Tag.“ 这条消息配哪张图？</div>
+          <div class="opts"><button data-val="A">A Bild A</button><button data-val="B">B Bild B</button><button data-val="C">C Bild C</button><button data-val="D">D Bild D</button><button data-val="E">E Bild E</button><button data-val="F">F Bild F</button><button data-val="G">G Bild G</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild D。</b><span class="basis">原文依据：„我们马上出发。路又陡又远。这将是漫长的一天。“ —— 图 D：背着背包、拿着登山杖的徒步者正要出发。</span></div>
+        </div>
+        <div class="qitem" data-answer="G">
+          <div class="qstem">Nachricht 2: „Das muss alles in den Rucksack passen. Mein armer Rücken!“ 这条消息配哪张图？</div>
+          <div class="opts"><button data-val="A">A Bild A</button><button data-val="B">B Bild B</button><button data-val="C">C Bild C</button><button data-val="D">D Bild D</button><button data-val="E">E Bild E</button><button data-val="F">F Bild F</button><button data-val="G">G Bild G</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild G。</b><span class="basis">原文依据：„这些都得装进背包。我可怜的背啊！“ —— 图 G：摊开的装备和大背包。</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Nachricht 3: „Der Urlaub ist geplant, wir haben uns entschieden: Start Oberstdorf, Ziel Meran.“ 这条消息配哪张图？</div>
+          <div class="opts"><button data-val="A">A Bild A</button><button data-val="B">B Bild B</button><button data-val="C">C Bild C</button><button data-val="D">D Bild D</button><button data-val="E">E Bild E</button><button data-val="F">F Bild F</button><button data-val="G">G Bild G</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild A。</b><span class="basis">原文依据：„假期计划好了，我们已经决定：起点 Oberstdorf，终点 Meran。“ —— 图 A：路线地图（信息框：6–7 天穿越阿尔卑斯，约 120 公里，最高点 Similaunhütte 3019 米，累计约 6000 米爬升）。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Nachricht 4: „Nach 6 Stunden Wanderung tut das Wasser sooo gut!“ 这条消息配哪张图？</div>
+          <div class="opts"><button data-val="A">A Bild A</button><button data-val="B">B Bild B</button><button data-val="C">C Bild C</button><button data-val="D">D Bild D</button><button data-val="E">E Bild E</button><button data-val="F">F Bild F</button><button data-val="G">G Bild G</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild B。</b><span class="basis">原文依据：„徒步 6 小时后，这水太舒服了！“ —— 图 B：双脚泡在山间溪水里。录音里 Florian 也说：„dass wir nach jeder Tagestour die Füße in kaltes Wasser gesteckt haben, das hat ein bisschen geholfen.“</span></div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">Nachricht 5: „Nebel im Tal und wir darüber. Herrlich!“ 这条消息配哪张图？</div>
+          <div class="opts"><button data-val="A">A Bild A</button><button data-val="B">B Bild B</button><button data-val="C">C Bild C</button><button data-val="D">D Bild D</button><button data-val="E">E Bild E</button><button data-val="F">F Bild F</button><button data-val="G">G Bild G</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild E。</b><span class="basis">原文依据：„山谷里是雾，我们在雾之上。太美了！“ —— 图 E：云海之上的山峰。Ines：„am dritten Tag war auf den Bergen oben die Sonne und unten im Tal waren noch Wolken und Nebel.“</span></div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">Nachricht 6: „Die Hütte ist nicht mehr weit! Ich freue mich schon auf das Abendessen.“ 这条消息配哪张图？</div>
+          <div class="opts"><button data-val="A">A Bild A</button><button data-val="B">B Bild B</button><button data-val="C">C Bild C</button><button data-val="D">D Bild D</button><button data-val="E">E Bild E</button><button data-val="F">F Bild F</button><button data-val="G">G Bild G</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild C。</b><span class="basis">原文依据：„小屋不远了！我已经开始期待晚餐了。“ —— 图 C：山间小屋（Hütte）。两人正是从一间小屋走到另一间小屋（„Man wandert ja von Hütte zu Hütte“）。</span></div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">Nachricht 7: „Almrosen! Die riechen so wunderbar!“ 这条消息配哪张图？</div>
+          <div class="opts"><button data-val="A">A Bild A</button><button data-val="B">B Bild B</button><button data-val="C">C Bild C</button><button data-val="D">D Bild D</button><button data-val="E">E Bild E</button><button data-val="F">F Bild F</button><button data-val="G">G Bild G</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：Bild F。</b><span class="basis">原文依据：„高山玫瑰！它们闻起来太香了！“ —— 图 F：粉色的 Almrosen 和远处的雪山。</span></div>
+        </div>
+      </div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap09_Audio_2-29_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <button class="detail-toggle">听力原文 Transkript（2.29）· 逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p>
+          <span class="who">Freundin：</span>
+          <span class="sent">Hey, ich hab' euch ja lange nicht gesehen. Wart ihr im Urlaub?<span class="zh">嘿，好久没见你们了。你们去度假了？</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Ja, wir sind erst gestern zurückgekommen.<span class="zh">是的，我们昨天才回来。</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">Und? Habt ihr euch gut erholt?<span class="zh">怎么样？休息得好吗？</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Na ja, wir waren diesmal sehr aktiv. Wir sind eine ganze Woche lang gewandert, von Oberstdorf bis nach Meran, über die Alpen.<span class="zh">嗯，我们这次特别活跃。我们徒步了整整一周，从 Oberstdorf 到 Meran，翻越阿尔卑斯山。</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">Wahnsinn! Das ist doch so weit.<span class="zh">太疯狂了！那也太远了。</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Na ja, 120 km und über 6.000 Höhenmeter, über Berge und Täler.<span class="zh">嗯，120 公里，6000 多米的爬升，翻山越谷。</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">Uh, das ist bestimmt schrecklich anstrengend.<span class="zh">哇，那肯定累坏了。</span></span><br>
+          <span class="who">Florian：</span>
+          <span class="sent">Na ja, wir waren am Abend schon müde. Aber die Tagestouren waren unterschiedlich lang. Am vierten Tag waren wir fast neun Stunden unterwegs. Das war der längste Abschnitt. Und an zwei Tagen sind wir nur vier bis fünf Stunden gewandert.<span class="zh">嗯，晚上确实累了。但每天的行程长短不一样。第四天我们走了将近九个小时。那是最长的一段。有两天我们只走了四五个小时。</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">Nur 4 bis 5 Stunden? Das ist nichts für mich. Aber euch ist es gut gegangen?<span class="zh">才四五个小时？这可不适合我。不过你们还好吧？</span></span><br>
+          <span class="who">Florian：</span>
+          <span class="sent">Ja, schon. Ines hatte keine Probleme. Aber ich hatte die letzten drei Tage Schmerzen in den Füßen. Ich habe wirklich gute Wanderschuhe, die habe ich schon lang. Aber eine Woche lang jeden Tag viele Stunden gehen, das war einfach zu viel. Aber dass wir nach jeder Tagestour die Füße in kaltes Wasser gesteckt haben, das hat ein bisschen geholfen.<span class="zh">还好。Ines 没什么问题。但我最后三天脚疼。我的徒步鞋真的很好，穿了很久了。但一周里每天走好几个小时，实在太多了。不过每天走完把脚泡在冷水里，多少有点帮助。</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Na ja, ich war am Abend super müde. Aber ich konnte trotzdem nicht so gut schlafen.<span class="zh">嗯，我晚上累极了。但还是睡得不太好。</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">Wo habt ihr denn übernachtet?<span class="zh">你们住在哪儿呢？</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Man wandert ja von Hütte zu Hütte. Und Hütten sind nun mal einfach und keine Hotels. Viele Leute schlafen zusammen in einem Raum und ein paar Mal hatten wir nur kaltes Wasser zum Waschen oder Duschen. Aber das Essen war eigentlich immer gut. Vor allem das Frühstück.<span class="zh">我们是从一间山间小屋走到另一间。小屋嘛，条件简单，不是酒店。很多人睡在一个房间里，有几次我们只有冷水洗漱或淋浴。但吃的其实一直不错。尤其是早餐。</span></span><br>
+          <span class="who">Florian：</span>
+          <span class="sent">Wenn man richtig Hunger hat, dann schmeckt fast jedes Essen. Nach dem Frühstück haben wir Essen für unterwegs mitgenommen. Das musste man am Abend vorher bestellen und bezahlen. Und natürlich haben wir sehr viel zu trinken eingepackt. Da wird der Rucksack schnell sehr schwer.<span class="zh">人真饿的时候，什么都好吃。早餐后我们带了路上吃的食物。那必须在前一天晚上预订并付钱。当然我们还装了很多喝的。这样背包很快就变得很重。</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">Stimmt, daran hab' ich gar nicht gedacht. Hattest du auch einen schweren Rucksack, Ines?<span class="zh">对哦，我都没想到。Ines，你的背包也重吗？</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Klar! Ich habe circa 10 Kilo getragen, Florian etwas mehr. Aber das Tragen war ehrlich gesagt nicht so schlimm. Es war nur unangenehm, wenn es geregnet hat und der Rucksack nass und dadurch schwerer war.<span class="zh">当然！我背了大约 10 公斤，Florian 还要多一点。但说实话，背起来没那么糟。只有下雨时背包湿了、变得更重，那才不舒服。</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">War das Wetter schlecht?<span class="zh">天气不好吗？</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Ja, an den ersten zwei Tagen hat es geregnet. Und dann, am dritten Tag, war auf den Bergen oben die Sonne und unten im Tal waren noch Wolken und Nebel. Das hat so schön ausgesehen! Moment, ich zeig dir ein Foto. Hier, guck!<span class="zh">是的，前两天下雨了。然后第三天，山上是阳光，山谷里还有云雾。看起来太美了！等一下，我给你看张照片。看！</span></span><br>
+          <span class="who">Freundin：</span>
+          <span class="sent">Oh, das sieht ja wahnsinnig toll aus. Was hat euch am besten gefallen?<span class="zh">哦，看起来太棒了。你们最喜欢什么？</span></span><br>
+          <span class="who">Ines：</span>
+          <span class="sent">Ich war so glücklich, als wir am höchsten Punkt waren, auf 3.000 Metern. Die Aussicht ist dort fantastisch! Die hohen Berge auf allen Seiten, einfach toll! Und ich habe gewusst, dass wir am Abend dann im Tal unten ein Zimmer in einem Gasthaus haben, ein Zimmer für uns beide allein mit Dusche und WC. Das war ein perfekter Tag!<span class="zh">当我们到达最高点、海拔 3000 米时，我太幸福了。那里的景色太壮丽了！四周都是高山，简直太棒了！而且我知道那天晚上我们在山谷里有一间旅馆的房间，只属于我们两人，带淋浴和卫生间。那是完美的一天！</span></span><br>
+          <span class="who">Florian：</span>
+          <span class="sent">Ja, es war wirklich sehr schön, die Berge rundherum waren so cool. Noch schöner war nur der Moment, als ich Meran gesehen habe. Da habe ich gewusst, dass wir die Tour gut geschafft haben und ich muss nicht mehr weiterwandern.<span class="zh">是的，真的很美，周围的山太酷了。更美的只有我看到 Meran 的那一刻。那时我知道，我们顺利完成了这次徒步，我不用再走了。</span></span>
+        </p>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8b · a oder b? 选出正确的一项</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Die Tagestouren waren … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A a · jeden Tag gleich lang.</button><button data-val="B">B b · unterschiedlich lang. Am vierten Tag sind sie fast neun Stunden gewandert.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b。</b><span class="basis">原文依据：„Aber die Tagestouren waren unterschiedlich lang. Am vierten Tag waren wir fast neun Stunden unterwegs. Das war der längste Abschnitt.“</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Florians Füße haben geschmerzt, weil … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A a · seine Wanderschuhe nicht gut waren.</button><button data-val="B">B b · er eine Woche lang jeden Tag viele Stunden gegangen ist.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b。</b><span class="basis">原文依据：„Ich habe wirklich gute Wanderschuhe … Aber eine Woche lang jeden Tag viele Stunden gehen, das war einfach zu viel.“ —— 鞋很好，是走得太久。</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Das Essen für unterwegs haben sie … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A a · von zu Hause mitgenommen.</button><button data-val="B">B b · auf den Hütten bestellt und bezahlt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b。</b><span class="basis">原文依据：„Nach dem Frühstück haben wir Essen für unterwegs mitgenommen. Das musste man am Abend vorher bestellen und bezahlen.“</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Ines sagt: Das Tragen vom Rucksack … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A a · war sehr schlimm.</button><button data-val="B">B b · war nur unangenehm, wenn der Rucksack vom Regen nass war.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b。</b><span class="basis">原文依据：„Aber das Tragen war ehrlich gesagt nicht so schlimm. Es war nur unangenehm, wenn es geregnet hat und der Rucksack nass und dadurch schwerer war.“</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. Florians schönster Moment war, … 选出正确的一项</div>
+          <div class="opts"><button data-val="A">A a · als er auf 3.000 Metern die Aussicht gesehen hat.</button><button data-val="B">B b · als er Meran gesehen hat und wusste: Die Tour ist geschafft.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b。</b><span class="basis">原文依据：Florian：„Noch schöner war nur der Moment, als ich Meran gesehen habe. Da habe ich gewusst, dass wir die Tour gut geschafft haben und ich muss nicht mehr weiterwandern.“（站在 3000 米看风景是 Ines 的最美时刻。）</span></div>
+        </div>
+      </div>
+      <p class="csub">📌 说明：Plattform 3 的官方答案印在配套 Kopiervorlage 上，不在本次提供的 Lösungen 文件中；上面 8a/8b 的答案依据录音原文（Transkript 2.29）逐句核对得出，解析里都附了原话。</p>
+    </article>
+    </div>
+  </section>
+
+  <div class="end-card">
+    <h3>第 9 章 Lesen &amp; Hören 到此完成 🎉</h3>
+    <p>学完自检：四组阅读能不看翻译读下来吗？十一段听力能不看原文听懂大意吗？deshalb 和 trotzdem、双宾语动词，能自己造句了吗？<br>下一章（Kapitel 10 „Zusammen leben“）</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="l1">Netzwerk neu A2 · 第 9 章 Lesen &amp; Hören 精讲</div>
+  <div class="l2">教材原文与官方答案 © Ernst Klett Sprachen GmbH；本页为课堂教学辅助材料，听力为出版社原版音频，阅读朗读为合成音频（已逐处标注）。<br>Margitta专研 · 你好德语</div>
+</footer>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
