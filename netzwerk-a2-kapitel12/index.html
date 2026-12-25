@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kapitel 12 · Gute Unterhaltung! | Netzwerk neu A2 互动精讲</title>
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<div class="topband"></div>
+<header class="site">
+  <div class="wrap">
+    <div class="logo">Netzwerk neu <span>A2</span></div>
+    <div class="brand"><span class="pill"><img src="assets/margitta-avatar.jpg" alt="Margitta">Margitta专研</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+<section class="hero">
+  <div class="kick">NETZWERK NEU A2 · KAPITEL 12 · LESEN &amp; HÖREN</div>
+  <h1>Kapitel 12 · Gute Unterhaltung!</h1>
+  <p class="sub">第 12 章 · 好娱乐！——电视、音乐节、新闻短讯、名画与诗歌</p>
+  <div class="stats">
+    <div class="stat"><b>6</b><span>篇 Lesen 阅读</span></div>
+    <div class="stat"><b>13</b><span>段原版听力</span></div>
+    <div class="stat"><b>38</b><span>道互动练习</span></div>
+    <div class="stat"><b>101</b><span>句逐句朗读</span></div>
+  </div>
+</section>
+
+<div class="five">
+  <div class="fcard"><img src="assets/five-1.jpg" alt="Lesen"><div class="flabel">Lesen · 阅读</div><div class="fdesc">原文逐句精读，点读 + 点译</div></div>
+  <div class="fcard"><img src="assets/five-2.jpg" alt="Hören"><div class="flabel">Hören · 听力</div><div class="fdesc">原版录音，可调慢速</div></div>
+  <div class="fcard"><img src="assets/five-3.jpg" alt="Interaktiv"><div class="flabel">Interaktiv · 互动</div><div class="fdesc">点选即时判对错，附原文依据</div></div>
+  <div class="fcard"><img src="assets/five-4.jpg" alt="Wortschatz"><div class="flabel">Wortschatz · 词汇</div><div class="fdesc">原文词块，德中对照</div></div>
+  <div class="fcard"><img src="assets/five-5.jpg" alt="kurz und klar"><div class="flabel">kurz und klar · 句式</div><div class="fdesc">重点句式与语法，一键朗读</div></div>
+</div>
+
+<nav class="toc">
+  <a href="#lesen">📖 Lesen 阅读（6 篇）</a>
+  <a href="#grammatik">🧩 kurz und klar 句式语法</a>
+  <a href="#hoeren">🎧 Hören 听力（13 段原版）</a>
+</nav>
+
+<div class="card">
+  <h2>本章导读 · 先看这里</h2>
+  <p class="guide">本章主题是 <b>Gute Unterhaltung!（好娱乐）</b>：先读五则关于电视剧、博物馆、游戏主播、城堡与名著的短文，再聊三个音乐节怎么选；然后读三则趣味新闻短讯，练 Relativsätze（关系从句）；最后欣赏名画描述与两首小诗。<b>本章也是全书最后一章。</b></p>
+  <ul class="guide-list">
+    <li><b>先查原版，再合成</b>：本章 Lesen 的五篇短文、聊天记录、新闻短讯与名画描述，课本都没有对应的整篇原版录音，所以用合成朗读（整篇常速 / 慢速 + 逐句点读）；<b>平台部分的两首诗有原版录音 2.58 / 2.59</b>，整篇朗读直接用原版，逐句点读仍为合成并已注明。</li>
+    <li><b>听力全部是原版录音</b>（2.47–2.59，共 13 段），可用页面上的速度按钮切换 1× / 0.75×。</li>
+    <li><b>答案全部折叠</b>：互动题点选后即时判断并给出原文依据；笔记式、填空式练习照课本原题呈现，答案与解析点开才看得到。</li>
+    <li><b>范围说明</b>：按本课范围只做 Lesen + Hören——S.136 练习 2、S.139 练习 6、S.141 练习 9b / 11c、S.146–149 平台复习游戏与口语活动未收；<b>S.144 的 Netzwerk-WG（练习 12–13）整段不收</b>。</li>
+    <li><b>图片说明</b>：课本图片为高清重绘（依课本原图），原比例展示；其中《巴比伦柏林》海报、丢勒《野兔》与基希纳《达沃斯车站》三幅为课本扫描原图（重绘工具未能通过，保留原图并注明）。</li>
+  </ul>
+</div>
+
+
+<section id="lesen">
+<div class="card">
+  <span class="tag">LESEN · S.136–137</span>
+  <h3>Lesen 01 · Fünf Texte: Serie, Museum, Spiele, Schloss und ein Roman <span class="cnt">课本 S.136–137 练习 1</span></h3>
+  <p class="guide">五则短文，五个话题：电视剧《巴比伦柏林》、汉堡美术馆、游戏主播 Gronkh、新天鹅堡与路德维希二世、小说《永远讲不完的故事》。先看五张照片，再逐句读短文，最后做配对题和知识问答。</p>
+  <figure>
+    <img class="kb" src="assets/kb-s136-neuschwanstein.jpg" alt="Schloss Neuschwanstein">
+    <figcaption>Foto A · Schloss Neuschwanstein（新天鹅堡）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s136-buchcover.jpg" alt="Buchcover Die unendliche Geschichte">
+    <figcaption>Foto B · Buchcover „Die unendliche Geschichte“（书封）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s137-babylon.jpg" alt="Filmplakat Babylon Berlin">
+    <figcaption>Foto C · Plakat „Babylon Berlin“（电视剧海报）<span class="fig-note">📷 课本原图（扫描）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s137-gronkh.jpg" alt="Gronkh">
+    <figcaption>Foto D · Erik Range, bekannt als Gronkh（游戏主播）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s137-kunsthalle.jpg" alt="Hamburger Kunsthalle">
+    <figcaption>Foto E · Hamburger Kunsthalle（汉堡美术馆）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap12_L01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap12_L01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。课本无本篇整篇原版录音，故用合成朗读。</p>
+  <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <p class="otext"><span class="who">Text 1 · Babylon Berlin：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Serie zeigt Berlin im Jahr 1929 – eine wilde Zeit, denn alles ändert sich: Politik, Gesellschaft, Kultur.<span class="zh">这部剧展现的是 1929 年的柏林——一个狂野的时代，因为一切都在改变：政治、社会、文化。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gewalt und Kriminalität nehmen zu.<span class="zh">暴力和犯罪不断增加。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist die Kulisse für die teuerste deutsche Serie mit tollen Schauspielern, schönen Bildern und der passenden Musik.<span class="zh">这就是这部最贵的德国电视剧的舞台背景，它有出色的演员、精美的画面和恰到好处的音乐。</span></span></p>
+      <p class="otext"><span class="who">Text 2 · Hamburger Kunsthalle：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Hamburger Kunsthalle ist das größte Kunstmuseum in Norddeutschland und zeigt Bilder aus über acht Jahrhunderten.<span class="zh">汉堡美术馆是北德最大的艺术博物馆，展出跨越八个多世纪的画作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bei einem Besuch kann man mehr als 700 Werke sehen, unter anderem das vielleicht berühmteste Bild von Caspar David Friedrich (1774–1840): „Der Wanderer über dem Nebelmeer“.<span class="zh">参观时可以看到 700 多件作品，其中包括卡斯帕·大卫·弗里德里希（1774–1840）也许最著名的一幅画：《雾海上的漫游者》。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jedes Jahr kommen knapp 400.000 Besucherinnen und Besucher.<span class="zh">每年有近 40 万名参观者前来参观。</span></span></p>
+      <p class="otext"><span class="who">Text 3 · Erfolgreich mit Spielen – Gronkh：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Erik Range, bekannt als Gronkh, ist berühmt für seine Let’s play-Videos, insbesondere zum Spiel „Minecraft“.<span class="zh">Erik Range，以 Gronkh 之名闻名，他以游戏实况（Let’s play）视频出名，尤其是《Minecraft》的视频。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Damit war er sogar fast zwei Jahre lang der meistabonnierte Youtube-Kanal Deutschlands.<span class="zh">凭此他甚至曾有近两年是德国订阅量最高的 YouTube 频道。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gronkh hat mehrere Webvideopreise gewonnen.<span class="zh">Gronkh 赢得过多个网络视频奖项。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Heute arbeitet er auch als Synchronsprecher.<span class="zh">如今他还担任配音演员。</span></span></p>
+      <p class="otext"><span class="who">Text 4 · Ein Schloss wie sein König：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Über den bayrischen König Ludwig II. gibt es viele Geschichten.<span class="zh">关于巴伐利亚国王路德维希二世，有很多故事。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man sagt, dass er nur in seinen Träumen und nicht in der Realität gelebt hat.<span class="zh">人们说，他只活在自己的梦里，而不是现实之中。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dazu passt auch das Schloss Neuschwanstein – für viele das bekannteste Gebäude in Deutschland.<span class="zh">与之相配的还有新天鹅堡——对许多人来说，它是德国最著名的建筑。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>König Ludwig II. hat in seinem Schloss – gebaut ab 1869 in der Nähe von Füssen in Bayern – nur 172 Tage gelebt.<span class="zh">路德维希二世在他这座自 1869 年起建于巴伐利亚菲森附近的城堡里，只住了 172 天。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Heute besuchen jährlich über 1,5 Millionen Touristen das Märchenschloss.<span class="zh">如今每年有超过 150 万游客参观这座童话城堡。</span></span></p>
+      <p class="otext"><span class="who">Text 5 · Die unendliche Geschichte：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Roman „Die unendliche Geschichte“ von Michael Ende (1929–1995) war am längsten Nummer 1 in der Bestseller-Liste und ist heute in 40 Sprachen übersetzt.<span class="zh">米夏埃尔·恩德（1929–1995）的小说《永远讲不完的故事》曾在畅销书排行榜上居首的时间最长，如今已被译成 40 种语言。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es gibt eine berühmte Verfilmung von Wolfgang Petersen.<span class="zh">有一部由沃尔夫冈·彼得森执导的著名电影改编版。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L01_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auch andere Bücher von Michael Ende gehören zu den beliebtesten deutschen Kinderbüchern.<span class="zh">米夏埃尔·恩德的其他书也属于最受欢迎的德国儿童图书之列。</span></span></p>
+  <div class="block-title">✏️ Interaktiv · 互动练习（课本 S.136–137 练习 1a / 1b）</div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Zuordnung 练习 1a：Welches Foto passt zu welchem Text？（照片配对）<br>Foto A：Schloss Neuschwanstein（见上方照片墙）</div>
+          <div class="opts"><button data-val="a">Text 4 · Ein Schloss wie sein König</button><button data-val="b">Text 1 · Babylon Berlin</button><button data-val="c">Text 3 · Gronkh</button><button data-val="d">Text 5 · Die unendliche Geschichte</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：A4。Foto A 是新天鹅堡的照片，正是 Text 4 讲的城堡。原文依据：„Dazu passt auch das Schloss Neuschwanstein“</div>
+        </div><div class="qitem" data-answer="b">
+          <div class="qstem">Foto B：Buchcover „Die unendliche Geschichte“（书封）</div>
+          <div class="opts"><button data-val="a">Text 2 · Hamburger Kunsthalle</button><button data-val="b">Text 5 · Die unendliche Geschichte</button><button data-val="c">Text 4 · Ein Schloss wie sein König</button><button data-val="d">Text 1 · Babylon Berlin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：B5。原文依据：„Der Roman ‚Die unendliche Geschichte‘ von Michael Ende …“</div>
+        </div><div class="qitem" data-answer="c">
+          <div class="qstem">Foto C：Filmplakat „Babylon Berlin“（电视剧海报）</div>
+          <div class="opts"><button data-val="a">Text 1 · Babylon Berlin</button><button data-val="b">Text 3 · Gronkh</button><button data-val="c">Text 2 · Hamburger Kunsthalle</button><button data-val="d">Text 4 · Ein Schloss wie sein König</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：C1。原文依据：„Die Serie zeigt Berlin im Jahr 1929 …“</div>
+        </div><div class="qitem" data-answer="d">
+          <div class="qstem">Foto D：Porträt von Erik Range / Gronkh（人物肖像）</div>
+          <div class="opts"><button data-val="a">Text 5 · Die unendliche Geschichte</button><button data-val="b">Text 2 · Hamburger Kunsthalle</button><button data-val="c">Text 3 · Erfolgreich mit Spielen – Gronkh</button><button data-val="d">Text 1 · Babylon Berlin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：D3。原文依据：„Erik Range, bekannt als Gronkh, ist berühmt für seine Let’s play-Videos …“</div>
+        </div><div class="qitem" data-answer="e">
+          <div class="qstem">Foto E：Hamburger Kunsthalle（美术馆大楼）</div>
+          <div class="opts"><button data-val="a">Text 4 · Ein Schloss wie sein König</button><button data-val="b">Text 2 · Hamburger Kunsthalle</button><button data-val="c">Text 1 · Babylon Berlin</button><button data-val="d">Text 3 · Gronkh</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：E2。原文依据：„Die Hamburger Kunsthalle ist das größte Kunstmuseum in Norddeutschland …“</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wissensfragen 练习 1b：In welchem Jahr spielt die Serie „Babylon Berlin“？（这部剧的故事发生在哪一年？）</div>
+          <div class="opts"><button data-val="a">1929</button><button data-val="b">1919</button><button data-val="c">1939</button><button data-val="d">1989</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Die Serie zeigt Berlin im Jahr 1929“</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wie viele Werke kann man in der Hamburger Kunsthalle sehen？（在美术馆能看到多少件作品？）</div>
+          <div class="opts"><button data-val="a">mehr als 700</button><button data-val="b">mehr als 70</button><button data-val="c">mehr als 7.000</button><button data-val="d">mehr als 400.000</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Bei einem Besuch kann man mehr als 700 Werke sehen“（400.000 是每年的参观人数，注意别混）</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wie heißt Gronkh mit richtigem Namen？（Gronkh 的真名叫什么？）</div>
+          <div class="opts"><button data-val="a">Erik Range</button><button data-val="b">Michael Ende</button><button data-val="c">Ludwig der Zweite</button><button data-val="d">Wolfgang Petersen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Erik Range, bekannt als Gronkh, ist berühmt für seine Let’s play-Videos“</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wie viele Tage hat König Ludwig II. in Schloss Neuschwanstein gelebt？（路德维希二世在新天鹅堡住了多少天？）</div>
+          <div class="opts"><button data-val="a">172 Tage</button><button data-val="b">127 Tage</button><button data-val="c">1869 Tage</button><button data-val="d">365 Tage</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„König Ludwig II. hat in seinem Schloss … nur 172 Tage gelebt.“（1869 是开工年份）</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wer ist der Autor von „Die unendliche Geschichte“？（《永远讲不完的故事》的作者是谁？）</div>
+          <div class="opts"><button data-val="a">Michael Ende</button><button data-val="b">Caspar David Friedrich</button><button data-val="c">Erik Range</button><button data-val="d">Wolfgang Petersen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Der Roman ‚Die unendliche Geschichte‘ von Michael Ende (1929–1995) …“（Wolfgang Petersen 是电影版导演）</div>
+        </div>
+  <div class="block-title">🔤 Wortschatz · 词汇与词块（出自原文）</div>
+      <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Kulisse, -n</td><td>名词 · die</td><td>（舞台）背景；布景</td><td>„Das ist die Kulisse für die teuerste deutsche Serie.“</td></tr><tr><td class="de">die Gewalt</td><td>名词 · die（无复数）</td><td>暴力</td><td>„Gewalt und Kriminalität nehmen zu.“</td></tr><tr><td class="de">zunehmen</td><td>动词 · nimmt zu, nahm zu, hat zugenommen</td><td>增加；上升</td><td>„Gewalt und Kriminalität nehmen zu.“</td></tr><tr><td class="de">das Werk, -e</td><td>名词 · das</td><td>作品</td><td>„… kann man mehr als 700 Werke sehen“</td></tr><tr><td class="de">der Bestseller, -</td><td>名词 · der</td><td>畅销书</td><td>„… war am längsten Nummer 1 in der Bestseller-Liste“</td></tr><tr><td class="de">die Verfilmung, -en</td><td>名词 · die</td><td>电影改编；影视版</td><td>„Es gibt eine berühmte Verfilmung von Wolfgang Petersen.“</td></tr><tr><td class="de">jährlich</td><td>副词</td><td>每年；一年一度</td><td>„Heute besuchen jährlich über 1,5 Millionen Touristen das Märchenschloss.“</td></tr>
+        </table>
+</div>
+</section>
+
+
+<div class="card">
+  <span class="tag">LESEN · S.138</span>
+  <h3>Lesen 02 · Chat-Nachrichten: Marek und Lina planen den Festivalbesuch <span class="cnt">课本 S.138 练习 4b</span></h3>
+  <p class="guide">Marek 和 Lina 在聊天里商量去音乐节的事：五条消息，五件要操心的事——行李、出发前安排、行程、吃食、住宿。读完把每条消息归到正确的主题。</p>
+  <figure>
+    <img class="kb" src="assets/kb-s138-sofa.jpg" alt="Marek und Lina auf dem Sofa">
+    <figcaption>Marek und Lina planen zusammen（两人一起做计划）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap12_L02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap12_L02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。课本无本篇整篇原版录音，故用合成朗读；Marek 的句子用男声，Lina 的句子用女声。</p>
+  <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <p class="otext"><span class="who">Marek · Nachricht A：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hast du schon alles gepackt?<span class="zh">你都收拾好了吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mein Rucksack ist fertig.<span class="zh">我的背包已经收拾好了。</span></span></p>
+      <p class="otext"><span class="who">Marek · Nachricht B：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hast du jemanden für die Katzen gefunden?<span class="zh">你找到人照看猫了吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mir fällt niemand ein …<span class="zh">我想不到有谁……</span></span></p>
+      <p class="otext"><span class="who">Marek · Nachricht C：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Haben wir für den Zug eigentlich eine Reservierung?<span class="zh">我们坐火车到底订座了没有？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auf den Fahrkarten steht nichts.<span class="zh">车票上什么都没写。</span></span></p>
+      <p class="otext"><span class="who">Lina · Nachricht D：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nehmen wir noch etwas zum Essen mit?<span class="zh">我们要不要再带点吃的？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unterwegs ist es teuer und nicht so lecker …<span class="zh">路上买又贵又不好吃……</span></span></p>
+      <p class="otext"><span class="who">Lina · Nachricht E：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für die Übernachtung müssen wir nichts mitbringen, oder?<span class="zh">过夜的东西我们什么都不用带，对吧？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sollen wir deinen Freunden etwas schenken?<span class="zh">我们要不要送你朋友点什么？</span></span></p>
+  <div class="block-title">✏️ Interaktiv · 互动练习（课本 S.138 练习 4b）</div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Zuordnung 练习 4b：Nachricht A（Marek: Rucksack gepackt）gehört zu welchem Thema？（A 属于哪个主题？）</div>
+          <div class="opts"><button data-val="a">Gepäck</button><button data-val="b">vor der Abfahrt</button><button data-val="c">Fahrt</button><button data-val="d">Verpflegung</button><button data-val="e">Unterkunft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：A = Gepäck。原文依据：„Mein Rucksack ist fertig.“ —— 行李已打好包。</div>
+        </div><div class="qitem" data-answer="b">
+          <div class="qstem">Nachricht B（Marek: jemanden für die Katzen）gehört zu welchem Thema？</div>
+          <div class="opts"><button data-val="a">Gepäck</button><button data-val="b">vor der Abfahrt</button><button data-val="c">Fahrt</button><button data-val="d">Verpflegung</button><button data-val="e">Unterkunft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：B = vor der Abfahrt。出发前要安排好猫的照看，属于「出发前事项」。原文依据：„Hast du jemanden für die Katzen gefunden?“</div>
+        </div><div class="qitem" data-answer="c">
+          <div class="qstem">Nachricht C（Marek: Reservierung für den Zug）gehört zu welchem Thema？</div>
+          <div class="opts"><button data-val="a">Gepäck</button><button data-val="b">vor der Abfahrt</button><button data-val="c">Fahrt</button><button data-val="d">Verpflegung</button><button data-val="e">Unterkunft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：C = Fahrt。火车订座属于「行程」本身。原文依据：„Haben wir für den Zug eigentlich eine Reservierung?“</div>
+        </div><div class="qitem" data-answer="d">
+          <div class="qstem">Nachricht D（Lina: etwas zum Essen mitnehmen）gehört zu welchem Thema？</div>
+          <div class="opts"><button data-val="a">Gepäck</button><button data-val="b">vor der Abfahrt</button><button data-val="c">Fahrt</button><button data-val="d">Verpflegung</button><button data-val="e">Unterkunft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：D = Verpflegung。带吃的属于「餐饮供给」。原文依据：„Nehmen wir noch etwas zum Essen mit?“</div>
+        </div><div class="qitem" data-answer="e">
+          <div class="qstem">Nachricht E（Lina: für die Übernachtung etwas mitbringen）gehört zu welchem Thema？</div>
+          <div class="opts"><button data-val="a">Gepäck</button><button data-val="b">vor der Abfahrt</button><button data-val="c">Fahrt</button><button data-val="d">Verpflegung</button><button data-val="e">Unterkunft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：E = Unterkunft。过夜安排属于「住宿」。原文依据：„Für die Übernachtung müssen wir nichts mitbringen, oder?“</div>
+        </div>
+  <div class="block-title">📝 Übung 4a · Die fünf Themen（课本原题，点开看官方词网）</div>
+  <div class="otext" lang="de">
+    <p>Zu welchen Themen müssen Marek und Lina etwas organisieren? Ordnen Sie die Themen den Nachrichten zu.</p>
+    <p><b>Unterkunft | vor der Abfahrt | Fahrt | Verpflegung | Gepäck</b></p>
+  </div>
+  <button class="detail-toggle">👉 点开看官方词网（Lösungen · Lösungsvorschlag zu Ü4a）</button>
+      <div class="detail"><div class="analysis show">
+    <p><b>Unterkunft:</b> bei Freunden übernachten</p>
+    <p><b>vor der Abfahrt:</b> Katzen weggeben, Geschenk besorgen, Fahrkarten kaufen, alles packen</p>
+    <p><b>Fahrt:</b> mit dem Zug, Fahrkarten, Reservierung, Kosten</p>
+    <p><b>Verpflegung:</b> selbst etwas mitnehmen oder unterwegs kaufen</p>
+    <p><b>Gepäck:</b> was mitnehmen? Kleidung, Schlafsack, Schuhe, Handtücher</p>
+    <p>中文提示：住宿（住朋友家）｜出发前（送猫、买礼物、买票、打包）｜行程（坐火车、车票、订座、费用）｜餐饮（自己带还是路上买）｜行李（带什么：衣服、睡袋、鞋、毛巾）。</p>
+  </div></div>
+  <div class="block-title">🧩 Übung 4c / 4d · Indefinitpronomen（课本原题，点开看答案）</div>
+  <div class="otext" lang="de">
+    <p><b>4c</b> Lesen Sie die Nachrichten in 4b noch einmal und ergänzen Sie die Regel.</p>
+    <p>Man verwendet <i>niemand / jemand</i> für <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> und <i>nichts / etwas</i> für <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>.</p>
+    <p>Im <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> kann man die Endung weglassen: <i>Hast du jemand(en) für die Katzen gefunden?</i></p>
+    <p><b>4d</b> Ergänzen Sie: <i>alles · etwas · jemand · man · niemand · nichts</i></p>
+    <p>„Hast du schon <b>1</b> … für die Katzen gefunden?“ – „Nein, mir fällt <b>2</b> … ein. Aber vielleicht kann ich die Nachbarn fragen. Die haben auch eine Katze. Hast du schon <b>3</b> … zum Essen gekauft? Unterwegs ist es teuer, aber <b>4</b> … kann ja auch auf dem Festival etwas kaufen.“ – „Ich habe noch <b>5</b> … gekauft, ich war noch nicht im Supermarkt. Ich habe überhaupt <b>6</b> … eingepackt, ich muss noch meinen Rucksack packen.“</p>
+  </div>
+  <button class="detail-toggle">👉 点开看答案与解析（Lösungen zu Ü4c / 4d）</button>
+      <div class="detail"><div class="analysis show">
+    <p><b>4c 官方答案：</b>Man verwendet <i>niemand / jemand</i> für <b>Personen</b> und <i>nichts / etwas</i> für <b>Sachen</b>. Im <b>Singular</b> kann man die Endung weglassen.</p>
+    <p>解析：jemand / niemand 指「人」，etwas / nichts 指「物」；单数时词尾 -(e)n 可以省略（jemand = jemanden）。详见下方 kurz und klar 板块。</p>
+    <p><b>4d 官方答案（Lösungen 原样）：</b>1 jemand · 2 niemand · 3 etwas · 4 man · 5 alles · 6 nichts。</p>
+    <p>⚠️ 提醒：第 5 空官方答案为 <b>alles</b>（„Ich habe noch alles gekauft“），与直觉的 nichts 不同——这是官方 Lösungen 的原样答案，本页照录；实际使用中表达「什么都还没买」通常说 „Ich habe noch nichts gekauft“。</p>
+  </div></div>
+</div>
+
+
+<div class="card">
+  <span class="tag">LESEN · S.140</span>
+  <h3>Lesen 03 · Kurz gemeldet: drei verrückte Nachrichten <span class="cnt">课本 S.140 练习 7</span></h3>
+  <p class="guide">三则趣味短讯：播音员睡过了新闻、跳蚤市场 8 欧元捡漏 8,000 欧元名画、主唱失声粉丝救场。注意第 2 题：课本答案是「三个都不对」（选项里没有 D，选 C 是错的——请看解析）。</p>
+  <figure>
+    <img class="kb" src="assets/kb-s140-radio.jpg" alt="Radiosprecher schläft im Studio">
+    <figcaption>Zu Text A · Der Radiosprecher schläft im Studio（播音员在录音室睡着了）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s140-flohmarkt.jpg" alt="Flohmarkt">
+    <figcaption>Zu Text B · Auf dem Flohmarkt（在跳蚤市场）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s140-konzert.jpg" alt="Konzert">
+    <figcaption>Zu Text C · Das Konzert（演唱会）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap12_L03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap12_L03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。课本无本篇整篇原版录音，故用合成朗读。</p>
+  <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <p class="otext"><span class="who">A · Radiosprecher verschläft Nachrichten：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die ganze Nacht hat der bekannte Radiosprecher Peter Veit am Bett von seiner zweijährigen, kranken Tochter verbracht.<span class="zh">整整一夜，著名电台主持人 Peter Veit 都守在他两岁生病的女儿床边。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sehr müde ist er am nächsten Morgen zur Arbeit gekommen und hat dann im Studio auf seinen Einsatz gewartet.<span class="zh">第二天早上他非常疲惫地来到单位，然后在录音室里等着自己上播。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und die Hörer haben wie immer auf die Nachrichten gewartet.<span class="zh">而听众们像往常一样等着听新闻。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber im Radio zwei Minuten lang Stille.<span class="zh">但电台里却有两分钟的寂静。（新闻短讯的电报式文体，省略了动词）</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Nachrichtensprecher ist eingeschlafen und hat die Nachrichten verpasst!<span class="zh">这位新闻播音员睡着了，错过了新闻播报！</span></span></p>
+      <p class="otext"><span class="who">B · Schnäppchen auf dem Flohmarkt：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Sammler Karl T. aus Rügen hat vor einigen Wochen auf einem Flohmarkt in Wien mehrere Bilder gekauft.<span class="zh">来自吕根岛的收藏家 Karl T. 几周前在维也纳的一个跳蚤市场买了好几幅画。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Besonders gut hat ihm ein kleines Bild von einem See gefallen.<span class="zh">他特别喜欢其中一幅画着湖的小画。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für nur 8 Euro hat er es bekommen.<span class="zh">他只花了 8 欧元就买到了它。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er hat das Bild einer befreundeten Kunstexpertin gezeigt.<span class="zh">他把画拿给一位做艺术鉴定的女性朋友看。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Expertin hat bestätigt, dass das Bild sehr alt und wertvoll ist.<span class="zh">这位专家证实，这幅画非常古老而且很值钱。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es hat einen Wert von über 8.000 Euro.<span class="zh">它的价值超过 8,000 欧元。</span></span></p>
+      <p class="otext"><span class="who">C · Sängerin ohne Stimme：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bei einem Konzert in Graz mussten die Fans von der Band „Gedankensprung“ flexibel sein.<span class="zh">在格拉茨的一场演唱会上，「Gedankensprung」乐队的粉丝们不得不随机应变。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Konzert hat ganz normal angefangen, aber plötzlich hatte die Sängerin keine Stimme mehr.<span class="zh">演唱会一开始很正常，但主唱突然发不出声了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zum Glück waren die Fans gut gelaunt und haben die Lieder sofort selbst laut gesungen.<span class="zh">幸好粉丝们兴致很高，立刻自己大声把歌唱了起来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Konzert hat dann nur 50 Minuten gedauert, aber die Stimmung war super.<span class="zh">演唱会最终只持续了 50 分钟，但气氛超级好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Band hat sich bei den Fans mit einem Getränk für jeden bedankt.<span class="zh">乐队请每位粉丝喝了一杯饮料表示感谢。</span></span></p>
+  <div class="block-title">✏️ Interaktiv · 互动练习（课本 S.140 练习 7c：Welche Aussage passt zu welchem Text? A, B, C oder D = keiner）</div>
+      <div class="qitem" data-answer="b">
+          <div class="qstem">Übung 7c：1. Ein Mann kauft für wenig Geld ein sehr teures Bild.（一个男人用很少的钱买到一幅很贵的画）Zu welchem Text passt die Aussage？</div>
+          <div class="opts"><button data-val="a">A · Radiosprecher verschläft Nachrichten</button><button data-val="b">B · Schnäppchen auf dem Flohmarkt</button><button data-val="c">C · Sängerin ohne Stimme</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：1B。原文依据：„Für nur 8 Euro hat er es bekommen.“ / „Es hat einen Wert von über 8.000 Euro.“</div>
+        </div><div class="qitem" data-answer="c">
+          <div class="qstem">2. Ein Mann hilft der Sängerin und singt laut.（一个男人帮主唱大声唱歌）Zu welchem Text passt die Aussage？</div>
+          <div class="opts"><button data-val="a">A · Radiosprecher verschläft Nachrichten</button><button data-val="b">B · Schnäppchen auf dem Flohmarkt</button><button data-val="c">C · Sängerin ohne Stimme</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：2D —— <b>keiner der drei Texte（三个文本都不对）</b>。原文依据：C 篇里是粉丝们（die Fans）一起唱，而不是「一个男人」帮唱：„die Fans … haben die Lieder sofort selbst laut gesungen“。这是课本特意设的陷阱项。</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">3. Ein Mann ist sehr müde und schläft im Studio ein.（一个男人很累，在录音室睡着了）Zu welchem Text passt die Aussage？</div>
+          <div class="opts"><button data-val="a">A · Radiosprecher verschläft Nachrichten</button><button data-val="b">B · Schnäppchen auf dem Flohmarkt</button><button data-val="c">C · Sängerin ohne Stimme</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：3A。原文依据：„Der Nachrichtensprecher ist eingeschlafen und hat die Nachrichten verpasst!“</div>
+        </div><div class="qitem" data-answer="c">
+          <div class="qstem">4. Die Fans singen bei einem Konzert.（粉丝们在演唱会上唱歌）Zu welchem Text passt die Aussage？</div>
+          <div class="opts"><button data-val="a">A · Radiosprecher verschläft Nachrichten</button><button data-val="b">B · Schnäppchen auf dem Flohmarkt</button><button data-val="c">C · Sängerin ohne Stimme</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：4C。原文依据：„Zum Glück waren die Fans gut gelaunt und haben die Lieder sofort selbst laut gesungen.“</div>
+        </div>
+  <div class="block-title">🧩 Übung 7d · Relativsätze im Nominativ（课本原题，点开看答案）</div>
+  <div class="otext" lang="de">
+    <p><b>Beispiel:</b> Die ganze Nacht hat der Radiosprecher Peter Veit am Bett von seiner zweijährigen, kranken Tochter verbracht. → <i>Der Radiosprecher, der am Bett von seiner zweijährigen, kranken Tochter war, …</i></p>
+    <p>1. Besonders gut hat Karl T. ein kleines Bild gefallen. Das Bild zeigt einen See.</p>
+    <p>2. Er hat das Bild einer befreundeten Kunstexpertin gezeigt. Die Expertin hat bestätigt, dass das Bild sehr alt und wertvoll ist.</p>
+    <p>3. Die Sängerin hatte keine Stimme mehr. Die Sängerin ist in der Band „Gedankensprung“.</p>
+    <p>4. Die Fans haben die Lieder selbst laut gesungen. Die Fans waren gut gelaunt.</p>
+    <p>5. Ein Mann hat das Bild auf einem Flohmarkt gekauft. Der Mann ist Sammler.</p>
+  </div>
+  <button class="detail-toggle">👉 点开看官方答案（Lösungen zu Ü7d）</button>
+      <div class="detail"><div class="analysis show">
+    <p>1. Besonders gut hat Karl T. ein kleines Bild gefallen, <b>das einen See zeigt</b>.</p>
+    <p>2. Er hat das Bild einer befreundeten Kunstexpertin gezeigt, <b>die bestätigt hat, dass das Bild sehr alt und wertvoll ist</b>.</p>
+    <p>3. Die Sängerin, <b>die in der Band „Gedankensprung“ ist</b>, hatte keine Stimme mehr.</p>
+    <p>4. Die Fans, <b>die gut gelaunt waren</b>, haben die Lieder selbst laut gesungen.</p>
+    <p>5. Ein Mann, <b>der Sammler ist</b>, hat das Bild auf einem Flohmarkt gekauft.</p>
+    <p>解析：关系代词的性、数随<b>先行词</b>，格随它在从句中的成分；主格时从句动词仍放句末。规则表见下方 kurz und klar。</p>
+  </div></div>
+  <div class="block-title">🔤 Wortschatz · 词汇与词块（出自原文）</div>
+      <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Einsatz, Einsätze</td><td>名词 · der</td><td>（轮到的）上场；出动</td><td>„… hat dann im Studio auf seinen Einsatz gewartet.“</td></tr><tr><td class="de">verpassen</td><td>动词 · hat verpasst</td><td>错过</td><td>„… ist eingeschlafen und hat die Nachrichten verpasst!“</td></tr><tr><td class="de">das Schnäppchen, -</td><td>名词 · das</td><td>捡漏；便宜货</td><td>标题：„Schnäppchen auf dem Flohmarkt“</td></tr><tr><td class="de">der Flohmarkt, -märkte</td><td>名词 · der</td><td>跳蚤市场；旧货市场</td><td>„… auf einem Flohmarkt in Wien mehrere Bilder gekauft.“</td></tr><tr><td class="de">der Sammler, -</td><td>名词 · der</td><td>收藏家</td><td>„Der Sammler Karl T. aus Rügen …“</td></tr><tr><td class="de">die Expertin, -nen</td><td>名词 · die</td><td>（女性）专家</td><td>„Die Expertin hat bestätigt, dass das Bild sehr alt und wertvoll ist.“</td></tr><tr><td class="de">gut gelaunt</td><td>短语</td><td>兴致高；心情好</td><td>„Zum Glück waren die Fans gut gelaunt …“</td></tr>
+        </table>
+</div>
+
+
+<div class="card">
+  <span class="tag">LESEN · S.141</span>
+  <h3>Lesen 04 · Relativsätze üben: Sätze verbinden <span class="cnt">课本 S.141 练习 8a–8c / 9a</span></h3>
+  <p class="guide">这一篇是语法专练：先读练习 8a 的五组句子对（每组第二句就是要嵌入的关系从句），再完成 8b 的填空与 8c 的造句——全部照课本原题呈现，答案点开才看得到。</p>
+  <div class="block-title">📖 Übung 8a · Lesen Sie die Satzpaare（读句子对，逐句点读）</div>
+  <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein Mann sammelt alte Teller. Er kauft die Teller auf Flohmärkten.<span class="zh">一个男人收藏旧盘子。他在跳蚤市场上买这些盘子。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein Schauspieler wartet auf seinen Einsatz. Er darf den Einsatz nicht verpassen.<span class="zh">一位演员在等自己上场。他不能错过上场的时机。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe teure Karten für ein Konzert gekauft. Ich möchte das Konzert unbedingt besuchen.<span class="zh">我买了很贵的演唱会门票。我非常想去看这场演唱会。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Band spielt auf der Seebühne. Ich kenne die Band schon sehr lange.<span class="zh">乐队在湖上舞台演出。我认识这支乐队很久了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In der Zeitung stehen oft Meldungen über bekannte Personen. Ich lese die Zeitung jeden Morgen.<span class="zh">报纸上经常有关于名人的短讯。我每天早上读这份报纸。</span></span></p>
+  <div class="otext" lang="de">
+    <p><b>Aufgabe 8a:</b> Lesen Sie die Sätze. Was ist das Akkusativobjekt im zweiten Satz? Markieren Sie.</p>
+  </div>
+  <button class="detail-toggle">👉 点开看 8a 官方答案（Lösungen：动词 + 宾格宾语）</button>
+      <div class="detail"><div class="analysis show">
+    <p>1. kauft – die Teller</p>
+    <p>2. verpassen darf – den Einsatz</p>
+    <p>3. besuchen möchte – das Konzert</p>
+    <p>4. kenne – die Band</p>
+    <p>5. lese – die Zeitung</p>
+    <p>解析：第二句中被圈出的宾格宾语，正是 8b 里要换成关系代词的部分。</p>
+  </div></div>
+  <div class="block-title">🧩 Übung 8b · Ergänzen Sie die Relativpronomen und die Verben（课本原题）</div>
+  <div class="otext" lang="de">
+    <p>1. Ein Mann sammelt alte Teller, <b>die</b> er auf Flohmärkten <b>kauft</b>. <i>(Beispiel)</i></p>
+    <p>2. Ein Schauspieler wartet auf seinen Einsatz, … er nicht … .</p>
+    <p>3. Ich habe teure Karten für ein Konzert gekauft, … ich unbedingt … .</p>
+    <p>4. Die Band spielt auf der Seebühne, … ich schon sehr lange … .</p>
+    <p>5. In der Zeitung stehen oft Meldungen über bekannte Personen, … ich jeden Morgen … .</p>
+  </div>
+  <button class="detail-toggle">👉 点开看 8b 官方答案（Lösungen）</button>
+      <div class="detail"><div class="analysis show">
+    <p>1. die, kauft（示例）</p>
+    <p>2. <b>den</b>, <b>verpassen darf</b> —— 先行词 der Einsatz（阳性），在从句中作宾语 → 宾格 den。</p>
+    <p>3. <b>das</b>, <b>besuchen möchte</b> —— das Konzert（中性）宾格仍是 das。</p>
+    <p>4. <b>die</b>, <b>kenne</b> —— die Band（阴性）宾格仍是 die。</p>
+    <p>5. <b>die</b>, <b>lese</b> —— die Zeitung（阴性）宾格仍是 die。</p>
+  </div></div>
+  <div class="block-title">🧩 Übung 8c · Bilden Sie Sätze（课本原题，点开看官方例句）</div>
+  <div class="otext" lang="de">
+    <p><b>Beispiel:</b> Mira kauft ein Bild. Das Bild ist sehr alt. → <i>Mira kauft ein Bild, das sehr alt ist.</i></p>
+    <p>1. Norberto und Miguel kaufen einen Flohmarktstand. Der Stand kostet 100 Euro.</p>
+    <p>2. Gustav sieht einen Film. Der Film ist sehr spannend.</p>
+    <p>3. Lara trifft einen Schauspieler. Der Schauspieler ist sehr berühmt.</p>
+    <p>4. Namika trifft eine Freundin. Die Freundin ist sehr nett.</p>
+    <p>5. Elyas M’Barek sieht ein Schloss. Das Schloss ist sehr alt.</p>
+  </div>
+  <button class="detail-toggle">👉 点开看 8c 官方例句（Lösungen）</button>
+      <div class="detail"><div class="analysis show">
+    <p>1. Norberto und Miguel kaufen einen Flohmarktstand, <b>der 100 Euro kostet</b>.</p>
+    <p>2. Gustav sieht einen Film, <b>der sehr spannend ist</b>.</p>
+    <p>3. Lara trifft einen Schauspieler, <b>der sehr berühmt ist</b>.</p>
+    <p>4. Namika trifft eine Freundin, <b>die sehr nett ist</b>.</p>
+    <p>5. Elyas M’Barek sieht ein Schloss, <b>das sehr alt ist</b>.</p>
+  </div></div>
+  <div class="block-title">🌟 Übung 9a · Prominenten-Quiz（课本原题，点开看答案池）</div>
+  <div class="otext" lang="de">
+    <p>Wer ist das? Ordnen Sie die Beschreibungen den Prominenten zu.</p>
+    <p>1. Er ist ein bekannter deutscher Sänger. Sein berühmtester Song heißt „Achterbahn“.</p>
+    <p>2. Sie ist eine bekannte deutsche Sportlerin und hat den Ironman auf Hawaii gewonnen.</p>
+    <p>3. Er war ein spanischer Maler. Sein bekanntestes Gemälde heißt „Guernica“.</p>
+    <p>4. Er ist ein spanischer Schauspieler und hat im Film „Skyfall“ mitgespielt.</p>
+    <p>5. Er ist ein österreichischer Schauspieler und hat schon zweimal einen Oscar gewonnen.</p>
+  </div>
+  <button class="detail-toggle">👉 点开看 9a 参考答案（Lösungen · Lösungsvorschlag）</button>
+      <div class="detail"><div class="analysis show">
+    <p>1. Clueso · 2. Anne Haug · 3. Picasso · 4. Javier Bardem · 5. Christoph Waltz</p>
+    <p>说明：这是课本的开放式竞猜题，Lösungen 给出的是 Lösungsvorschlag（参考答案），本页照录，不另设自编选项题。</p>
+  </div></div>
+</div>
+
+
+<div class="card">
+  <span class="tag">LESEN · S.142–143</span>
+  <h3>Lesen 05 · Ein Bild beschreiben: „Wildschweine“ von Franz Marc <span class="cnt">课本 S.143 练习 11a</span></h3>
+  <p class="guide">学着像课本这样描述一幅画：先说整体，再说位置（Mitte / rechts / Vordergrund），再说颜色。读完对照下方的画作核对。</p>
+  <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap12_L05_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap12_L05_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。课本无本篇整篇原版录音，故用合成朗读。</p>
+  <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <p class="otext"><span class="who">Abschnitt 1：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auf dem Bild mit dem Titel „Wildschweine“ von Franz Marc sieht man zwei Wildschweine.<span class="zh">在弗朗茨·马克题为《野猪》的这幅画上，可以看到两头野猪。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Tiere sind in der Mitte und liegen – vielleicht schlafen sie.<span class="zh">两只动物在画面中央躺着——也许它们在睡觉。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Köpfe sind rechts, einer ist oben rechts in der Ecke, die Füße sind unten in der Mitte.<span class="zh">头在右边，其中一头在右上角，脚在下方中央。</span></span></p>
+      <p class="otext"><span class="who">Abschnitt 2：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Unten auf dem Bild sind Blätter und Blumen.<span class="zh">画面下方有树叶和花朵。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Tiere haben interessante Farben.<span class="zh">两只动物的颜色很有意思。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein Schwein ist blau, das andere ist rot mit blauen Ohren.<span class="zh">一头猪是蓝色的，另一头是红色的，耳朵是蓝色的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das blaue Schwein liegt in der Mitte, das andere dahinter.<span class="zh">蓝色的猪躺在中央，另一头在它后面。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Vordergrund ist eine gelbe Blume.<span class="zh">前景里有一朵黄色的花。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L05_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Farben auf dem Bild sind dunkel und intensiv.<span class="zh">这幅画的色彩深沉而浓烈。</span></span></p>
+  <figure>
+    <img class="kb" src="assets/kb-s142-wildschweine.jpg" alt="Wildschweine von Franz Marc">
+    <figcaption>„Wildschweine“, Franz Marc, 1913（《野猪》）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s142-hase.jpg" alt="Feldhase von Albrecht Dürer">
+    <figcaption>„Feldhase“, Albrecht Dürer, 1502（《野兔》，听力 2.55 中提到）<span class="fig-note">📷 课本原图（扫描）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s142-kuh.jpg" alt="Tauchende Kuh, Streetart">
+    <figcaption>„Tauchende Kuh“, M. Loomit Köhler, 2011（《潜水的牛》，街头艺术）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <div class="block-title">✏️ Interaktiv · 互动练习（依据 11a 原文自编，选项全德语）</div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Was sieht man in der Mitte des Bildes？（画面中央能看到什么？）</div>
+          <div class="opts"><button data-val="a">zwei Wildschweine</button><button data-val="b">eine gelbe Blume</button><button data-val="c">einen Hasen</button><button data-val="d">ein blaues Auto</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Die Tiere sind in der Mitte und liegen – vielleicht schlafen sie.“</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Welche Farben haben die zwei Schweine？（两头猪各是什么颜色？）</div>
+          <div class="opts"><button data-val="a">ein Schwein ist blau, das andere ist rot mit blauen Ohren</button><button data-val="b">beide Schweine sind braun</button><button data-val="c">ein Schwein ist gelb, das andere ist grün</button><button data-val="d">beide Schweine sind schwarz und weiß</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Ein Schwein ist blau, das andere ist rot mit blauen Ohren.“</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wo ist die gelbe Blume？（黄花在哪里？）</div>
+          <div class="opts"><button data-val="a">im Vordergrund</button><button data-val="b">oben rechts in der Ecke</button><button data-val="c">im Hintergrund</button><button data-val="d">links neben den Schweinen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Im Vordergrund ist eine gelbe Blume.“</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wo sind die Köpfe der Tiere？（动物的头在哪里？）</div>
+          <div class="opts"><button data-val="a">rechts, einer ist oben rechts in der Ecke</button><button data-val="b">links, einer ist unten links</button><button data-val="c">in der Mitte, beide unten</button><button data-val="d">man sieht die Köpfe nicht</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Die Köpfe sind rechts, einer ist oben rechts in der Ecke, die Füße sind unten in der Mitte.“</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Wie sind die Farben auf dem Bild？（这幅画的色彩怎么样？）</div>
+          <div class="opts"><button data-val="a">dunkel und intensiv</button><button data-val="b">hell und pastell</button><button data-val="c">nur schwarz und weiß</button><button data-val="d">sehr blass</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 原文依据：„Die Farben auf dem Bild sind dunkel und intensiv.“</div>
+        </div>
+  <div class="block-title">🖼️ Übung 11b · Noch zwei Bilder zum Vergleichen（S.143，点开看画作信息）</div>
+  <figure>
+    <img class="kb" src="assets/kb-s143-kirchner.jpg" alt="Bahnhof Davos von Ernst Ludwig Kirchner">
+    <figcaption>„Bahnhof Davos“, Ernst Ludwig Kirchner, 1925<span class="fig-note">📷 课本原图（扫描）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s143-wacker.jpg" alt="Winterlandschaft von Wacker">
+    <figcaption>„Winterlandschaft“, Wacker, 1934（Blick aus dem Atelier）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <button class="detail-toggle">👉 点开看：Ein Bild beschreiben 清单（课本 S.143 原文）</button>
+      <div class="detail"><div class="analysis show">
+    <p><b>Ein Bild beschreiben:</b></p>
+    <p>1. Was sieht man? / Wer ist auf dem Bild?</p>
+    <p>2. Wo sind die Personen / Sachen genau?</p>
+    <p>3. Was machen die Personen?</p>
+    <p>4. Wie sind die Farben?</p>
+    <p>5. Wie gefällt mir das Bild?</p>
+    <p>中文：描述一幅画的五步——① 画上有什么 / 谁；② 人和物具体在哪儿；③ 人物在做什么；④ 色彩如何；⑤ 我喜不喜欢这幅画。</p>
+    <p><b>Farben:</b> hell- = 浅色（如 hellblau 浅蓝、hellgrün 浅绿）；dunkel- = 深色（如 dunkelblau 深蓝、dunkelrot 深红）。</p>
+  </div></div>
+</div>
+
+
+<div class="card">
+  <span class="tag">LESEN · PLATTFORM S.150</span>
+  <h3>Lesen 06 · Poesie und Prosa: zwei Gedichte über das Wohnen <span class="cnt">平台部分 S.150 练习 7</span></h3>
+  <p class="guide">两首小诗都写「住」：Gina Ruck-Pauquèt 的《Hausspruch》（门楣格言）和 James Krüss 的《世界各地的孩子住在哪里？》。这两篇课本<b>有原版录音</b>（2.58 / 2.59），整篇朗读直接听原版；逐句点读是合成音频，已注明。</p>
+  <div class="passage">
+    <div class="passage-label">🎧 整篇朗读 = 课本原版录音（先听原版，再逐句跟读）</div>
+    <div class="passage-label">原版录音 · Audio 2.58 · „Hausspruch“</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-58_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+    <div class="passage-label">原版录音 · Audio 2.59 · „Wie wohnen die Kinder der Erde?“</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-59_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  </div>
+  <p class="audio-note">🔊 整篇朗读为<b>课本原版录音</b>（音轨 2.58 / 2.59）；句首 🔊 的逐句点读为<b>合成音频</b>（AI 配音），仅用于单句跟读。</p>
+  <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <p class="otext"><span class="who">„Hausspruch“ von Gina Ruck-Pauquèt：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In meinem Haus, da wohne ich, da schlafe ich, da esse ich.<span class="zh">在我的房子里，我住在这里，我在这里睡觉，我在这里吃饭。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und wenn du willst, dann öffne ich die Tür und lasse dich ein.<span class="zh">如果你愿意，我就打开门，让你进来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In meinem Haus, da lache ich, da weine ich, da träume ich.<span class="zh">在我的房子里，我在这里笑，我在这里哭，我在这里做梦。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und wenn ich will, dann schließe ich die Tür und bin allein.<span class="zh">如果我想，我就关上门，独自一人。</span></span></p>
+      <p class="otext"><span class="who">„Wie wohnen die Kinder der Erde?“ von James Krüss：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Manches Kind wohnt auf dem Lande, manches wohnt im zehnten Stock, manches Kind wohnt nah beim Strande, manches wohnt im Neubaublock.<span class="zh">有的孩子住在乡下，有的住在第十层楼，有的孩子住在海滩边，有的住在新建的住宅楼里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Manches wohnt in einem Walde, manches wohnt am Wüstenrand, manches bei der Abfallhalde, manches vor der Bergeswand.<span class="zh">有的住在森林里，有的住在沙漠边缘，有的住在垃圾堆旁，有的住在山壁前。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Manches wohnt in einer Kammer, manches wohnt in einem Schloss, manches wohnt in Not und Jammer, manches froh und sorgenlos.<span class="zh">有的住在一间小屋里，有的住在城堡里，有的住在困苦与悲伤中，有的快乐又无忧无虑。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap12_L06_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber kommst Du mich nun fragen, wo die beste Wohnung ist, kann ich’s mit vier Worten sagen: Wo Du glücklich bist!<span class="zh">但如果你来问我，最好的住处在哪里，我可以用四个字来回答：你幸福的地方！（„Wo Du glücklich bist“ 字面是「你幸福所在之处」）</span></span></p>
+  <figure>
+    <img class="kb" src="assets/kb-s150-hausA.jpg" alt="Haus in den Bergen">
+    <figcaption>Foto A · Ein Haus in den Bergen（山里的房子）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s150-hausB.jpg" alt="Hochhäuser">
+    <figcaption>Foto B · Hochhäuser in der Stadt（城市高楼）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s150-hausC.jpg" alt="Haus im Wald">
+    <figcaption>Foto C · Ein Haus im Wald（森林里的房子）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s150-hausD.jpg" alt="Hand an der Tür">
+    <figcaption>Foto D · Die Hand an der Tür（手握门把）<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <div class="block-title">📝 Übung 7a · Zu welchem Gedicht passen die Fotos?（课本原题）</div>
+  <div class="otext" lang="de">
+    <p>Sehen Sie die Fotos an. Zu welchem Gedicht (1 oder 2) passen sie? Warum? Sammeln Sie Argumente und diskutieren Sie.</p>
+  </div>
+  <p class="guide">说明：7a 是开放式讨论题（为照片配诗并说明理由），课本<b>没有固定官方答案</b>，本页照课本原题呈现，不设标准答案。提示：„Hausspruch“ 反复出现 „die Tür“（开门 / 关门），Foto D 的门把手与之呼应；Krüss 的诗枚举各种住处（乡村、十楼、海滩、新楼、森林、城堡……），Foto A / B / C 都能在诗中找到对应行。</p>
+</div>
+</section>
+
+
+<section id="grammatik">
+<div class="card">
+  <span class="tag">KURZ UND KLAR · S.145</span>
+  <h3>kurz und klar · 重点句式与语法总结 <span class="cnt">课本 S.145</span></h3>
+  <p class="guide">本章的两大语法点：<b>Indefinitpronomen（不定代词 jemand / niemand / etwas / nichts / man / alles）</b>与 <b>Relativsätze（关系从句：主格、宾格与插入式）</b>。句型与例句全部出自课本 S.145，点 🔊 逐句朗读（合成音频）。</p>
+  <div class="block-title">🗣️ Redemittel · Eine Band / einen Musiker vorstellen（介绍乐队 / 音乐人）</div>
+  <p class="hintline">👆 每句点 🔊 朗读，点中文看翻译。</p>
+  <div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Band heißt …</div><div class="pzh">这支乐队叫……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Sänger / Die Sängerin heißt …</div><div class="pzh">这位男歌手 / 女歌手叫……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie machen Musik seit …</div><div class="pzh">他们从……起开始做音乐。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie spielen zusammen seit …</div><div class="pzh">他们从……起一起演奏。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Musikstil heißt …</div><div class="pzh">这种音乐风格叫……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Musik ist / klingt fröhlich / traurig / schnell / laut …</div><div class="pzh">这音乐听起来欢快 / 悲伤 / 很快 / 很响……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man kann zu der Musik (nicht) tanzen / gut träumen / sich entspannen …</div><div class="pzh">听着这音乐可以 / 不可以跳舞 / 很好地做梦 / 放松……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein berühmtes / bekanntes / populäres Lied heißt …</div><div class="pzh">一首著名 / 知名 / 流行的歌叫……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Lied ist berühmt geworden, weil …</div><div class="pzh">这首歌出名了，因为……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Lied war lange Nummer eins in den Charts.</div><div class="pzh">这首歌曾长期位居排行榜第一。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auf dem Bild sieht man …</div><div class="pzh">在这幅画上可以看到……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Vordergrund / Hintergrund ist / steht / liegt / sitzt …</div><div class="pzh">前景 / 背景里有 / 站着 / 躺着 / 坐着……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Links / Rechts / In der Mitte sieht man …</div><div class="pzh">左边 / 右边 / 中央可以看到……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde das Bild interessant / schön / (nicht) gut, weil …</div><div class="pzh">我觉得这幅画很有意思 / 很漂亮 /（不）好，因为……</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Farben sind hell / dunkel / intensiv …</div><div class="pzh">色彩是明亮的 / 深暗的 / 浓烈的……</div></div>
+  <div class="block-title">🗣️ Redemittel · Über ein Bild sprechen / Ein Bild beschreiben（谈论与描述一幅画）</div>
+  <p class="guide">句型见上方 Redemittel 后五句（„Auf dem Bild sieht man …“ 起）与 Lesen 05 的描述清单；课本口语框原文：</p>
+  <div class="otext" lang="de">
+    <p>„Das Bild gefällt mir (nicht), weil …“ · „Die Farben auf dem Bild sind hell / dunkel.“ · „Auf dem Bild sieht man (k)eine …“</p>
+  </div>
+  <div class="block-title">🧩 Grammatik 1 · Indefinitpronomen（不定代词）</div>
+  <div class="otext" lang="de">
+    <p>Man verwendet <b>jemand / niemand</b> für Personen und <b>etwas / nichts</b> für Sachen. Im Singular kann man die Endung weglassen: <i>Hast du jemand(en) gesehen?</i></p>
+  </div>
+  <div class="block-title">🧩 Grammatik 2 · Relativsätze im Nominativ und Akkusativ（关系从句）</div>
+  <div class="otext" lang="de">
+    <p>Das Relativpronomen richtet sich nach dem Bezugswort (Genus und Numerus) und nach seiner Funktion im Relativsatz (Kasus). Der Relativsatz kann auch in den Hauptsatz eingeschoben sein.</p>
+  </div>
+  <p class="guide">关系代词表（课本 S.145）：主格 der / die / das / die（复数）；宾格 den / die / das / die（复数）。下方例句前 6 句为不定代词例句，后 14 句为关系从句例句（均出自 S.145 与本章课文）：</p>
+  <div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe jemanden gesehen.</div><div class="pzh">我看见了某个人。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe niemanden gesehen.</div><div class="pzh">我谁也没看见。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe etwas gekauft.</div><div class="pzh">我买了点东西。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe nichts gekauft.</div><div class="pzh">我什么都没买。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich kenne hier niemanden.</div><div class="pzh">我在这里谁也不认识。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hat hier jemand meinen Schlüssel?</div><div class="pzh">这里有谁拿了我的钥匙吗？</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die ganze Nacht hat der Radiosprecher Peter Veit am Bett von seiner Tochter verbracht.</div><div class="pzh">整整一夜，电台主持人 Peter Veit 都守在他女儿的床边。（Relativsatz 主格示例的先行句）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Radiosprecher, der die Nachrichten verpasst hat, war sehr müde.</div><div class="pzh">那位错过了新闻的电台主持人非常疲惫。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Besonders gut hat Karl T. ein kleines Bild gefallen.</div><div class="pzh">Karl T. 特别喜欢一幅小画。（Relativsatz 宾格示例的先行句）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Bild, das Karl T. auf dem Flohmarkt gekauft hat, ist wertvoll.</div><div class="pzh">Karl T. 在跳蚤市场买的那幅画很值钱。</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Radiosprecher, der am Bett von seiner Tochter war, war sehr müde.</div><div class="pzh">那位守在女儿床边的电台主持人非常疲惫。（插入式定语从句）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Bild, das Karl T. gekauft hat, ist wertvoll.</div><div class="pzh">Karl T. 买的那幅画很值钱。（插入式定语从句）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist der Mann, der sehr berühmt ist.</div><div class="pzh">这就是那位非常有名的男士。（关系代词 der）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist die Frau, die sehr berühmt ist.</div><div class="pzh">这就是那位非常有名的女士。（关系代词 die）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist das Kind, das sehr berühmt ist.</div><div class="pzh">这就是那个非常有名的孩子。（关系代词 das）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das sind die Kinder, die sehr berühmt sind.</div><div class="pzh">这些就是那些非常有名的孩子。（关系代词 die，复数）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist der Mann, den alle kennen.</div><div class="pzh">这就是所有人都认识的那位男士。（宾格关系代词 den）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist die Frau, die alle kennen.</div><div class="pzh">这就是所有人都认识的那位女士。（宾格关系代词 die）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist das Kind, das alle kennen.</div><div class="pzh">这就是所有人都认识的那个孩子。（宾格关系代词 das）</div></div><div class="pat"><div class="pde"><button class="sentplay" data-src="audio/sent/Kap12_KuK_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das sind die Kinder, die alle kennen.</div><div class="pzh">这些就是所有人都认识的那些孩子。（宾格关系代词 die，复数）</div></div>
+</div>
+</section>
+
+
+<section id="hoeren">
+<div class="card">
+  <span class="tag">HÖREN · S.136–137</span>
+  <h3>Hören 01 · Fünf Gespräche zu den Texten <span class="cnt">课本 S.136–137 练习 1d · 原版 2.47–2.51</span></h3>
+  <p class="guide">五段短对话，正是 Lesen 01 五则短文的话题。课本练习 1d 的要求是：<b>边听边记笔记</b>（每段 2–3 个要点）。先自己记，再点开官方笔记对照。</p>
+  <div class="passage-label">原版录音 · Audio 2.47 · Schloss Neuschwanstein</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-47_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="passage-label">原版录音 · Audio 2.48 · Gronkh</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-48_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="passage-label">原版录音 · Audio 2.49 · Die unendliche Geschichte</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-49_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="passage-label">原版录音 · Audio 2.50 · Hamburger Kunsthalle</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-50_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="passage-label">原版录音 · Audio 2.51 · Babylon Berlin</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-51_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="block-title">📝 Übung 1d · Notizen machen（课本原题：边听边记，每段记 2–3 个要点）</div>
+  <div class="otext" lang="de">
+    <p>1. Schloss Neuschwanstein: <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u></p>
+    <p>2. Gronkh: <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u></p>
+    <p>3. Die unendliche Geschichte: <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u></p>
+    <p>4. Hamburger Kunsthalle: <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u></p>
+    <p>5. Babylon Berlin: <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u></p>
+  </div>
+  <button class="detail-toggle">👉 点开看官方笔记（Lösungen zu Ü1d）</button>
+      <div class="detail"><div class="analysis show">
+    <p><b>1 Schloss Neuschwanstein:</b> interessante Führung, zu voll, ein bisschen stressig</p>
+    <p><b>2 Gronkh:</b> Mann: schaut die Videos gerne an, spielt aber lieber selbst; Frau: lustig, manchmal braucht er lang, wenn er etwas sucht</p>
+    <p><b>3 Die unendliche Geschichte:</b> Frau 1: Anna liest gerade das Buch; Frau 1 hat als Kind das Buch auch gelesen, tolle Fantasiewelt; Frau 2: Buch und Film haben ihr super gefallen</p>
+    <p><b>4 Hamburger Kunsthalle:</b> Mann: schlägt Museumsbesuch vor, war lange nicht mehr da; Frau: tolle Ausstellung über Fotokunst, alte Bilder und Gemälde sieht sie gern, Führung um 11 Uhr</p>
+    <p><b>5 Babylon Berlin:</b> Frau: Mann sieht müde aus; Mann: einige Folgen angesehen, Serie ist echt spannend und interessant, Berlin vor 100 Jahren, ist spät ins Bett gekommen</p>
+  </div></div>
+  <p class="guide">转写说明：五段录音的原文就是 Lesen 01 的五则短文对应的口语版——2.47 / 2.49 / 2.50 / 2.51 的发言与短文内容一致，2.48 的对话略有口语化改写（如 „Manchmal schaue ich mir ja gern die Videos an“），下方 Transkript 按录音原文呈现。</p>
+  <button class="detail-toggle">📄 Transkript 原文（点开）</button>
+      <div class="detail"><div class="transcript">
+        <p class="otext"><b>2.47 · Schloss Neuschwanstein</b></p>
+        <p class="otext"><span class="who">Person 1：</span>
+          <span class="sent">Da war ich letztes Jahr.<span class="zh">我去年去过那里。</span></span>
+          <span class="sent">Das war toll, ich habe eine interessante Führung mitgemacht und habe viel vom Schloss gesehen.<span class="zh">太棒了，我参加了一次很有意思的导览，看了城堡的很多地方。</span></span>
+          <span class="sent">Aber es war zu voll, sooooo viele Leute, das war ein bisschen stressig.<span class="zh">但人太多了，好多好多人，有点让人紧张。</span></span></p>
+        <p class="otext"><span class="who">Person 2：</span>
+          <span class="sent">Hast du Fotos gemacht?<span class="zh">你拍照了吗？</span></span></p>
+        <p class="otext"><b>2.48 · Gronkh</b></p>
+        <p class="otext"><span class="who">Mann：</span>
+          <span class="sent">Manchmal schaue ich mir ja gern die Videos an, aber eigentlich spiele ich lieber selbst.<span class="zh">我有时挺喜欢看这些视频的，但其实我更喜欢自己玩。</span></span></p>
+        <p class="otext"><span class="who">Frau：</span>
+          <span class="sent">Ja, aber ich finde es immer ziemlich lustig.<span class="zh">是啊，但我总觉得特别有意思。</span></span>
+          <span class="sent">Manchmal braucht er so lang, wenn er etwas finden möchte.<span class="zh">他想找个东西的时候，有时要花好长时间。</span></span></p>
+        <p class="otext"><b>2.49 · Die unendliche Geschichte</b></p>
+        <p class="otext"><span class="who">Frau 1：</span>
+          <span class="sent">Weißt du, was Anna gerade liest? „Die unendliche Geschichte“.<span class="zh">你知道 Anna 正在读什么吗？《永远讲不完的故事》。</span></span>
+          <span class="sent">Das habe ich als Kind auch so gern gelesen.<span class="zh">这本书我小时候也特别喜欢读。</span></span>
+          <span class="sent">Diese Fantasiewelt war so toll.<span class="zh">那个幻想世界太棒了。</span></span></p>
+        <p class="otext"><span class="who">Frau 2：</span>
+          <span class="sent">Ich habe auch das Buch gelesen und den Film gesehen – mir hat beides super gefallen.<span class="zh">我也读过这本书、看过电影——两个我都超级喜欢。</span></span></p>
+        <p class="otext"><b>2.50 · Hamburger Kunsthalle</b></p>
+        <p class="otext"><span class="who">Mann：</span>
+          <span class="sent">Wollen wir am Wochenende mal wieder ins Museum gehen?<span class="zh">我们周末再去一次博物馆怎么样？</span></span>
+          <span class="sent">Ich war schon lange nicht mehr in der Kunsthalle.<span class="zh">我已经很久没去美术馆了。</span></span></p>
+        <p class="otext"><span class="who">Frau：</span>
+          <span class="sent">Sehr gern.<span class="zh">非常乐意。</span></span>
+          <span class="sent">Es ist gerade eine tolle Ausstellung über Fotokunst.<span class="zh">现在正好有一个很棒的摄影艺术展。</span></span>
+          <span class="sent">Und die alten Bilder und Gemälde sehe ich auch immer wieder gern.<span class="zh">那些古老的图画和油画我也百看不厌。</span></span>
+          <span class="sent">Um 11 Uhr gibt es da immer eine Führung.<span class="zh">那里 11 点总有一场导览。</span></span>
+          <span class="sent">Wollen wir da nicht mitgehen?<span class="zh">我们要不要跟着一起去？</span></span></p>
+        <p class="otext"><b>2.51 · Babylon Berlin</b></p>
+        <p class="otext"><span class="who">Frau：</span>
+          <span class="sent">Oh, du siehst aber müde aus.<span class="zh">哎，你看起来好累啊。</span></span></p>
+        <p class="otext"><span class="who">Mann：</span>
+          <span class="sent">Ach, ich habe gestern „Babylon Berlin“ angesehen, also einige Folgen.<span class="zh">唉，我昨天看了《巴比伦柏林》，看了好几集。</span></span>
+          <span class="sent">Die Serie ist echt spannend und interessant, wie Berlin so vor 100 Jahren war.<span class="zh">这部剧真的很扣人心弦、很有意思，讲的是 100 年前柏林的样子。</span></span>
+          <span class="sent">Unglaublich!<span class="zh">太不可思议了！</span></span>
+          <span class="sent">Da bin ich natürlich viel zu spät ins Bett gekommen …<span class="zh">我当然就睡得太晚了……</span></span></p>
+      </div></div>
+</div>
+
+
+<div class="card">
+  <span class="tag">HÖREN · S.138</span>
+  <h3>Hören 02 · Der Festivalbesuch: Marek und Lina entscheiden sich <span class="cnt">课本 S.138 练习 3 · 原版 2.52</span></h3>
+  <p class="guide">长对话：两人比较三个音乐节（音乐、时间、地点、票价），最后做出选择。先做 3b 的选择题，再点开 3c 的信息卡核对细节。</p>
+  <div class="passage-label">原版录音 · Audio 2.52 · Gespräch: Marek und Lina</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-52_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <figure>
+    <img class="kb" src="assets/kb-s138-wacken.jpg" alt="Wacken Festival">
+    <figcaption>Wacken (Metal-Festival)<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s138-rockimpark.jpg" alt="Rock im Park">
+    <figcaption>Rock im Park, Nürnberg<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <figure>
+    <img class="kb" src="assets/kb-s138-appletree.jpg" alt="Apple Tree Festival">
+    <figcaption>Apple Tree Festival, Diepholz<span class="fig-note">📷 高清重绘（依课本原图）</span></figcaption>
+  </figure>
+  <div class="block-title">✏️ Interaktiv · 互动练习（课本 S.138 练习 3b）</div>
+      <div class="qitem" data-answer="b">
+          <div class="qstem">Übung 3b：Für welches Festival entscheiden sich Marek und Lina？（两人最后选了哪个音乐节？）</div>
+          <div class="opts"><button data-val="a">Wacken</button><button data-val="b">Rock im Park in Nürnberg</button><button data-val="c">Apple Tree Festival in Diepholz</button><button data-val="d">Sie entscheiden sich nicht</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：Rock im Park。录音依据：Lina 最后说 „Aber dann fahren wir doch nach Nürnberg!“——因为 Apple Tree 已售罄（„es ist schon ausverkauft“），Wacken 又太贵（220 €）。</div>
+        </div>
+  <div class="block-title">📝 Übung 3c · Die Festival-Karten ergänzen（课本原题，空格点开看答案）</div>
+  <div class="otext" lang="de">
+    <p><b>Wacken:</b> Musik: … · Zeit: 1.–3. August · Ort: Wacken · Preis: …</p>
+    <p><b>Rock im Park:</b> Musik: Rockmusik · Zeit: … · Ort: Nürnberg · Preis: …</p>
+    <p><b>Apple Tree Festival:</b> Musik: Indie, Rock, Elektro · Zeit: … · Ort: Diepholz · Preis: …</p>
+  </div>
+  <button class="detail-toggle">👉 点开看 3c 官方答案（Lösungen，来自录音 2.52）</button>
+      <div class="detail"><div class="analysis show">
+    <p><b>Wacken:</b> Musik: Metal und Hardrock · Zeit: 1.–3. August · Ort: Wacken · Preis: 220 € (3 Tage)</p>
+    <p><b>Rock im Park:</b> Musik: Rockmusik · Zeit: meistens im Juni · Ort: Nürnberg · Preis: 149 € (3 Tage)</p>
+    <p><b>Apple Tree Festival:</b> Musik: Indie, Rock, Elektro · Zeit: 1.–4. August · Ort: Diepholz · Preis: 90 € (4 Tage), ausverkauft</p>
+  </div></div>
+  <button class="detail-toggle">📄 Transkript 原文（点开）</button>
+      <div class="detail"><div class="transcript">
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Bald ist das Semester vorbei und ich habe echt wieder Lust auf ein Festival.<span class="zh">学期快结束了，我又特别想去音乐节了。</span></span>
+          <span class="sent">Du auch, Lina?<span class="zh">你呢，Lina？</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Total.<span class="zh">特别想。</span></span>
+          <span class="sent">Ich würde echt gern mal nach Wacken fahren, da ist es bestimmt super!<span class="zh">我真想去一次 Wacken，那里肯定超棒！</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Nach Wacken? Ich weiß nicht.<span class="zh">去 Wacken？我有点犹豫。</span></span>
+          <span class="sent">Die spielen da eher so Metal, oder?<span class="zh">那里演的多半是金属乐，对吧？</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Genau! Hardrock und Metal.<span class="zh">没错！硬摇滚和金属。</span></span>
+          <span class="sent">Ich finde die Musik toll, weil sie so schnell und laut ist.<span class="zh">我喜欢这种音乐，因为它又快又响。</span></span>
+          <span class="sent">Die Atmosphäre dort ist auch cool, das haben mir Freunde erzählt.<span class="zh">那里的氛围也很酷，是朋友告诉我的。</span></span>
+          <span class="sent">Warte, ich schaue das mal kurz nach …<span class="zh">等等，我查一下……</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Na ja, die Stimmung ist auf Festivals doch immer super!<span class="zh">嗯，音乐节的气氛反正总是超棒！</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Also, das ist Anfang August, drei Tage lang.<span class="zh">嗯，是在八月初，一共三天。</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Und wie viel kosten die Karten?<span class="zh">票多少钱？</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Oh, ein Drei-Tages-Ticket kostet 220 Euro!<span class="zh">哦，三天票要 220 欧！</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Und dann noch die Fahrt dahin und übernachten und so.<span class="zh">再加上路费、住宿什么的。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Hm, ja, das ist vielleicht zu teuer.<span class="zh">嗯，是有点太贵了。</span></span>
+          <span class="sent">Was gibt es denn noch für gute Festivals?<span class="zh">还有什么好的音乐节？</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Also, ich höre ja gern Rockmusik.<span class="zh">我呢，喜欢听摇滚。</span></span>
+          <span class="sent">Und vor ein paar Jahren war ich bei Rock im Park.<span class="zh">几年前我去过 Rock im Park。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Stimmt, das ist ja auch total bekannt.<span class="zh">对，那个也特别有名。</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Ja, es war super dort.<span class="zh">是的，那里超棒。</span></span>
+          <span class="sent">Das ist meistens so im Juni.<span class="zh">一般在六月左右。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Wo ist das nochmal genau? Bei Frankfurt?<span class="zh">具体在哪儿来着？在法兰克福附近？</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Nee, in Nürnberg.<span class="zh">不，在纽伦堡。</span></span>
+          <span class="sent">Da wohnen auch Freunde von mir, da könnten wir übernachten.<span class="zh">我有朋友住在那里，我们可以住他们家。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Und wie teuer sind die Tickets?<span class="zh">票多少钱？</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Also, so ein normales Ticket kostet 149 Euro.<span class="zh">普通票 149 欧。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Für einen Tag?<span class="zh">一天的？</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Nee, für drei Tage. Das geht ja noch.<span class="zh">不，三天的。还算可以。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Ja, es geht, aber vielleicht gibt es noch ein kleineres Festival?<span class="zh">是还行，不过也许还有更小一点的音乐节？</span></span>
+          <span class="sent">Das ist bestimmt billiger.<span class="zh">那肯定更便宜。</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Mein Bruder wohnt in Diepholz.<span class="zh">我兄弟住在 Diepholz。</span></span>
+          <span class="sent">Die haben da ein kleines Festival mit gemischter Musik: Indie, Rock, Elektro.<span class="zh">那里有个小音乐节，音乐风格混合：独立、摇滚、电子。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Das klingt auch gut.<span class="zh">听起来也不错。</span></span>
+          <span class="sent">Wann ist das denn genau?<span class="zh">具体是什么时候？</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Also, dieses Jahr ist es vom … warte, hier steht’s … vom 1. bis 4. August, also vier Tage.<span class="zh">今年是……等等，这里写着……8 月 1 日到 4 日，一共四天。</span></span>
+          <span class="sent">Und es ist voll günstig.<span class="zh">而且特别便宜。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Echt? Wie viel kostet es denn?<span class="zh">真的？多少钱？</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Für vier Tage nur 90 Euro.<span class="zh">四天只要 90 欧。</span></span>
+          <span class="sent">Aber warte mal … Mist, es ist schon ausverkauft.<span class="zh">但等等……糟糕，已经售罄了。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Schade!<span class="zh">太可惜了！</span></span>
+          <span class="sent">Aber dann fahren wir doch nach Nürnberg!<span class="zh">那我们就去纽伦堡吧！</span></span>
+          <span class="sent">Also, wenn wir bei deinen Freunden übernachten können.<span class="zh">前提是能住你朋友家。</span></span></p>
+        <p class="otext"><span class="who">Marek：</span>
+          <span class="sent">Ja, ich schreibe ihnen gleich mal.<span class="zh">好，我马上给他们写消息。</span></span></p>
+        <p class="otext"><span class="who">Lina：</span>
+          <span class="sent">Und ich frage die Nachbarn, ob sie meine Katze nehmen können.<span class="zh">我去问问邻居能不能帮我照看猫。</span></span>
+          <span class="sent">Hoffentlich haben sie Zeit!<span class="zh">希望他们有时间！</span></span></p>
+      </div></div>
+</div>
+
+<div class="card">
+  <span class="tag">HÖREN · S.139</span>
+  <h3>Hören 03 · Gut gesagt: „etwas“ oder „was“？ <span class="cnt">课本 S.139 · 原版 2.53</span></h3>
+  <p class="guide">语音小框：口语里 etwas 常说成 was（„Hast du was?“ = „Hast du etwas?“）。听三组小对话，体会 was 的口语用法。</p>
+  <div class="passage-label">原版录音 · Audio 2.53 · Gut gesagt</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-53_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="otext" lang="de">
+    <p><b>Gut gesagt:</b> <i>etwas</i> sagt man in der gesprochenen Sprache oft als <i>was</i>: „Hast du <b>was</b>?“ · „Ist <b>was</b>?“ · „Ich muss dir <b>was</b> sagen.“ · „So <b>was</b>!“</p>
+  </div>
+  <button class="detail-toggle">📄 Transkript 原文（点开）</button>
+      <div class="detail"><div class="transcript">
+        <p class="otext"><span class="who">1a：</span>
+          <span class="sent">Hast du was?<span class="zh">你怎么了？（直译：你有什么事吗？）</span></span></p>
+        <p class="otext"><span class="who">1b：</span>
+          <span class="sent">Ja. Ich habe schon seit 2 Tagen Kopfschmerzen.<span class="zh">嗯，我已经头痛两天了。</span></span></p>
+        <p class="otext"><span class="who">2a：</span>
+          <span class="sent">Du bist so still. Ist was?<span class="zh">你这么安静。怎么了？</span></span></p>
+        <p class="otext"><span class="who">2b：</span>
+          <span class="sent">Mhm … Ich muss dir was sagen.<span class="zh">嗯……我有件事要跟你说。</span></span></p>
+        <p class="otext"><span class="who">3a：</span>
+          <span class="sent">So was! Jetzt habe ich schon wieder den Schlüssel vergessen!<span class="zh">真是的！我又把钥匙忘了！</span></span></p>
+      </div></div>
+</div>
+
+<div class="card">
+  <span class="tag">HÖREN · S.139</span>
+  <h3>Hören 04 · Aussprache: Rückfragen üben <span class="cnt">课本 S.139 练习 5a · 原版 2.54</span></h3>
+  <p class="guide">这段对话练的是「没听清就追问」：Wer spielt da? / Was hat sie gesungen? / Warum …? 对话原文也印在课本 S.139 上。</p>
+  <div class="passage-label">原版录音 · Audio 2.54 · Rückfragen</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-54_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="block-title">✏️ Interaktiv · 互动练习（依据录音原文自编，选项全德语）</div>
+      <div class="qitem" data-answer="b">
+          <div class="qstem">Wer spielt auf dem Festival？（音乐节上谁演出？）</div>
+          <div class="opts"><button data-val="a">Clueso</button><button data-val="b">Namika</button><button data-val="c">Mark Forster</button><button data-val="d">Gronkh</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 录音原文依据：„Namika, eine deutsche Sängerin. Sie hat ‚Lieblingsmensch‘ gesungen.“</div>
+        </div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Warum kennt der Mann das Lied nicht？（男士为什么不知道这首歌？）</div>
+          <div class="opts"><button data-val="a">Weil er nie Radio hört.</button><button data-val="b">Weil er keine Musik mag.</button><button data-val="c">Weil er nie fernsieht.</button><button data-val="d">Weil er aus Österreich kommt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 录音原文依据：„Warum ich das nicht kenne? Vielleicht, weil ich nie Radio höre …“</div>
+        </div>
+  <button class="detail-toggle">📄 Transkript 原文（点开）</button>
+      <div class="detail"><div class="transcript">
+        <p class="otext"><span class="who">A：</span>
+          <span class="sent">Wer spielt auf dem Festival?<span class="zh">音乐节上谁演出？</span></span></p>
+        <p class="otext"><span class="who">B：</span>
+          <span class="sent">Namika.<span class="zh">Namika。</span></span></p>
+        <p class="otext"><span class="who">A：</span>
+          <span class="sent">Wer spielt da?<span class="zh">谁在那儿演出？（追问句）</span></span></p>
+        <p class="otext"><span class="who">B：</span>
+          <span class="sent">Namika, eine deutsche Sängerin. Sie hat „Lieblingsmensch“ gesungen.<span class="zh">Namika，一位德国歌手。她唱过《Lieblingsmensch》。</span></span></p>
+        <p class="otext"><span class="who">A：</span>
+          <span class="sent">Was hat sie gesungen?<span class="zh">她唱了什么？（追问句）</span></span></p>
+        <p class="otext"><span class="who">B：</span>
+          <span class="sent">„Lieblingsmensch“. Warum kennst du das Lied denn nicht?<span class="zh">《Lieblingsmensch》。你怎么会不知道这首歌？</span></span></p>
+        <p class="otext"><span class="who">A：</span>
+          <span class="sent">Warum ich das nicht kenne? Vielleicht, weil ich nie Radio höre …<span class="zh">为什么我不知道？也许是因为我从不听广播……</span></span></p>
+      </div></div>
+</div>
+
+<div class="card">
+  <span class="tag">HÖREN · S.142</span>
+  <h3>Hören 05 · Im Kunstmuseum: Audioguide „Tiere in der Kunst“ <span class="cnt">课本 S.142 练习 10 · 原版 2.55</span></h3>
+  <p class="guide">美术馆语音导览：从丢勒的野兔讲到当代街头艺术。先做 10b 选标题，再做 10c 的画作配对（画都在 Lesen 05 与本卡里）。</p>
+  <div class="passage-label">原版录音 · Audio 2.55 · Audioguide</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-55_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="block-title">✏️ Interaktiv · 互动练习（课本 S.142 练习 10b / 10c）</div>
+      <div class="qitem" data-answer="b">
+          <div class="qstem">Übung 10b：Welcher Titel passt zum Audioguide？（哪个标题最适合这段语音导览？）</div>
+          <div class="opts"><button data-val="a">Tiere fotografieren – gestern und heute</button><button data-val="b">Tiere in der Kunst – gestern und heute</button><button data-val="c">Tiere im Zoo – gestern und heute</button><button data-val="d">Menschen in der Kunst – gestern und heute</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：2 号标题 „Tiere in der Kunst – gestern und heute“。录音依据：导览开场即说 „Herzlich willkommen zur Ausstellung ‚Tiere in der Kunst‘“。</div>
+        </div><div class="qitem" data-answer="b">
+          <div class="qstem">Übung 10c · Bild 1：Das Bild zeigt zwei Wildschweine in bunten Farben.</div>
+          <div class="opts"><button data-val="a">Albrecht Dürer · 1502</button><button data-val="b">Franz Marc · 1913</button><button data-val="c">M. Loomit Köhler · 2011</button><button data-val="d">Caspar David Friedrich · 1840</button><button data-val="e">Ernst Ludwig Kirchner · 1925</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：1B —— 蓝红两头野猪出自 Franz Marc（1913）；课文 11a 描述的正是这幅。</div>
+        </div><div class="qitem" data-answer="e">
+          <div class="qstem">Übung 10c · Bild 2：Das Bild zeigt eine Stadt in den Bergen mit einem Bahnhof.</div>
+          <div class="opts"><button data-val="a">Albrecht Dürer · 1502</button><button data-val="b">Franz Marc · 1913</button><button data-val="c">M. Loomit Köhler · 2011</button><button data-val="d">Caspar David Friedrich · 1840</button><button data-val="e">Ernst Ludwig Kirchner · 1925</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：2E —— 《达沃斯车站》是 Kirchner 1925 年的作品。</div>
+        </div><div class="qitem" data-answer="d">
+          <div class="qstem">Übung 10c · Bild 3：Das Bild zeigt einen Wanderer über einem Meer aus Nebel.</div>
+          <div class="opts"><button data-val="a">Albrecht Dürer · 1502</button><button data-val="b">Franz Marc · 1913</button><button data-val="c">M. Loomit Köhler · 2011</button><button data-val="d">Caspar David Friedrich · 1840</button><button data-val="e">Ernst Ludwig Kirchner · 1925</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：3D —— 《雾海上的漫游者》是 Caspar David Friedrich 的名作（Lesen 01 提到，约 1818 年；此处按课本选项作答）。</div>
+        </div><div class="qitem" data-answer="a">
+          <div class="qstem">Übung 10c · Bild 4：Das Bild zeigt einen Hasen, sehr genau und realistisch gemalt.</div>
+          <div class="opts"><button data-val="a">Albrecht Dürer · 1502</button><button data-val="b">Franz Marc · 1913</button><button data-val="c">M. Loomit Köhler · 2011</button><button data-val="d">Caspar David Friedrich · 1840</button><button data-val="e">Ernst Ludwig Kirchner · 1925</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：4A —— 《野兔》是 Dürer 1502 年的作品；录音原文：„So hat auch Albrecht Dürer 1502 den berühmten Hasen gemalt.“</div>
+        </div><div class="qitem" data-answer="c">
+          <div class="qstem">Übung 10c · Bild 5：Das Bild zeigt eine Kuh mit Taucherbrille (Streetart).</div>
+          <div class="opts"><button data-val="a">Albrecht Dürer · 1502</button><button data-val="b">Franz Marc · 1913</button><button data-val="c">M. Loomit Köhler · 2011</button><button data-val="d">Caspar David Friedrich · 1840</button><button data-val="e">Ernst Ludwig Kirchner · 1925</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 官方答案（Lösungen）：5C —— 《潜水的牛》是 M. Loomit Köhler 2011 年的街头艺术作品。</div>
+        </div>
+  <button class="detail-toggle">📄 Transkript 原文（点开）</button>
+      <div class="detail"><div class="transcript">
+        <p class="otext"><span class="who">Audioguide ○：</span>
+          <span class="sent">Herzlich willkommen zur Ausstellung „Tiere in der Kunst“ hier im Kunstmuseum.<span class="zh">欢迎来到美术馆的《艺术中的动物》展览。</span></span>
+          <span class="sent">Sie sehen in der Ausstellung viele Bilder von Tieren aus verschiedenen Jahrhunderten.<span class="zh">在本次展览中，您会看到来自不同世纪的许多动物画。</span></span>
+          <span class="sent">Aber beginnen wir mit der Frage: Haben Maler schon immer Tiere gemalt? Oder ist das eine moderne Idee?<span class="zh">但让我们先从一个问题开始：画家们一直都在画动物吗？还是这是一个现代的想法？</span></span></p>
+        <p class="otext"><span class="who">Audioguide ●：</span>
+          <span class="sent">Nein, die Idee ist nicht neu.<span class="zh">不，这并不是新想法。</span></span>
+          <span class="sent">Schon immer haben Künstler Tiere gemalt.<span class="zh">艺术家们自古以来就画动物。</span></span>
+          <span class="sent">Früher haben sie die Tiere zuerst genau angesehen und dann in ihren Zimmern oder im Atelier gezeichnet.<span class="zh">过去，他们先仔细观察动物，然后在房间或画室里把它们画下来。</span></span>
+          <span class="sent">So hat auch Albrecht Dürer 1502 den berühmten Hasen gemalt: Der Hase war beim Malen nicht dabei.<span class="zh">阿尔布雷希特·丢勒 1502 年那幅著名的野兔也是这样画的：画的时候野兔并不在场。</span></span></p>
+        <p class="otext"><span class="who">Audioguide ○：</span>
+          <span class="sent">Im 19. Jahrhundert waren Tierbilder sehr beliebt, weil die Menschen die Tiere jetzt in Zoos und Tierparks ansehen konnten.<span class="zh">19 世纪，动物画非常受欢迎，因为人们如今可以在动物园里看动物了。</span></span>
+          <span class="sent">Es hat aber noch keine Fotoapparate gegeben, deshalb haben die Leute damals sehr gerne Bilder gekauft, die wie Fotos ausgesehen haben.<span class="zh">但当时还没有照相机，所以人们很喜欢买那些看起来像照片的画。</span></span>
+          <span class="sent">Erst in dieser Zeit haben die Maler ihre Tierbilder direkt bei den Tieren gemalt.<span class="zh">直到这个时期，画家们才开始直接在动物面前画动物画。</span></span>
+          <span class="sent">Sie haben also die Tiere tatsächlich gesehen und dabei gezeichnet.<span class="zh">也就是说，他们真的看着动物、边看边画。</span></span></p>
+        <p class="otext"><span class="who">Audioguide ●：</span>
+          <span class="sent">Im 20. Jahrhundert wird die Fotografie Alltag.<span class="zh">20 世纪，摄影成为日常。</span></span>
+          <span class="sent">Es ist nicht mehr so wichtig, dass die Tiere auf den Bildern realistisch aussehen, denn dafür hat man Fotos.<span class="zh">画中的动物是否逼真不再那么重要，因为有照片了。</span></span>
+          <span class="sent">Den Malern geht es jetzt mehr um neue Ideen und Kreativität.<span class="zh">画家们如今更看重新的想法和创造力。</span></span>
+          <span class="sent">Die Künstler verwenden zum Beispiel bunte Farben und malen die Tiere abstrakt und nicht mehr realistisch.<span class="zh">艺术家们会使用鲜艳的色彩，把动物画得抽象，不再写实。</span></span></p>
+        <p class="otext"><span class="who">Audioguide ○：</span>
+          <span class="sent">Ja, und in der heutigen Kunst, im 21. Jahrhundert also, sind die Tiere auch oft wie Menschen dargestellt.<span class="zh">是的，而在今天的艺术中，也就是 21 世纪，动物还常被画得像人一样。</span></span>
+          <span class="sent">Das bedeutet, die Tiere machen Sachen, die eigentlich nur Menschen machen.<span class="zh">也就是说，动物做着其实只有人才做的事。</span></span>
+          <span class="sent">Sie machen z. B. Autorennen, sehen fern oder fahren in den Urlaub.<span class="zh">比如它们赛车、看电视，或者去度假。</span></span></p>
+      </div></div>
+</div>
+
+<div class="card">
+  <span class="tag">HÖREN · PLATTFORM S.149</span>
+  <h3>Hören 06 · Plattform: Kulturnachrichten und Mozart <span class="cnt">课本平台 S.149 练习 6 · 原版 2.56 / 2.57</span></h3>
+  <p class="guide">平台听力两段：6A 文化新闻播报（两场音乐活动推荐），6B 一段莫扎特小传。诗篇 2.58 / 2.59 的原版录音在 Lesen 06 里。</p>
+  <div class="passage-label">原版录音 · Audio 2.56 · Kulturnachrichten</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-56_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="passage-label">原版录音 · Audio 2.57 · Mozart</div><audio class="orig" controls preload="metadata" src="audio/Kap12_Audio_2-57_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+  <div class="block-title">✏️ Interaktiv · 互动练习（依据录音原文自编，选项全德语）</div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Übung 6A：Wann und wo spielt Mark Forster？（Mark Forster 何时何地演出？）</div>
+          <div class="opts"><button data-val="a">am Sonntagabend in der Stadthalle</button><button data-val="b">am Samstag im Stadtpark</button><button data-val="c">am Sonntagabend im Stadtpark</button><button data-val="d">am Freitag in der Stadthalle</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 录音原文依据：„Mark Forster spielt ab 19 Uhr in der Stadthalle.“ / „… Tickets für das Mark-Forster-Konzert am Sonntagabend …“</div>
+        </div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Wie viel kostet der Eintritt zum Sommerfestival pro Tag？（夏季音乐节每天门票多少钱？）</div>
+          <div class="opts"><button data-val="a">15 Euro</button><button data-val="b">50 Euro</button><button data-val="c">90 Euro</button><button data-val="d">149 Euro</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 录音原文依据：„Der Eintritt kostet nur 15 Euro pro Tag.“（50 Euro 是 Mark Forster 演唱会所剩门票的价格）</div>
+        </div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Übung 6B：Wo wurde Mozart geboren？（莫扎特出生在哪里？）</div>
+          <div class="opts"><button data-val="a">in Salzburg</button><button data-val="b">in Wien</button><button data-val="c">in Nürnberg</button><button data-val="d">in München</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 录音原文依据：„Er wurde am 27. Januar 1756 in Salzburg geboren …“</div>
+        </div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Wie alt wurde Mozart？（莫扎特活了多少岁？）</div>
+          <div class="opts"><button data-val="a">35 Jahre</button><button data-val="b">45 Jahre</button><button data-val="c">25 Jahre</button><button data-val="d">56 Jahre</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 录音原文依据：„Er wurde nur 35 Jahre alt.“</div>
+        </div>
+      <div class="qitem" data-answer="a">
+          <div class="qstem">Welche Sinfonie hören wir gleich？（接下来听哪一首交响曲？）</div>
+          <div class="opts"><button data-val="a">die Sinfonie Nummer 25</button><button data-val="b">die Sinfonie Nummer 5</button><button data-val="c">die Sinfonie Nummer 40</button><button data-val="d">die Sinfonie Nummer 9</button></div>
+          <div class="feedback"></div>
+          <div class="analysis">✅ 录音原文依据：„… wir spielen jetzt die Sinfonie Nummer 25.“</div>
+        </div><button class="detail-toggle">📄 Transkript 原文（点开）</button>
+      <div class="detail"><div class="transcript">
+        <p class="otext"><b>2.56 · Kulturnachrichten</b></p>
+        <p class="otext"><span class="sent">Dann kommen wir noch zu unseren Kulturnachrichten.<span class="zh">接下来是我们的文化新闻。</span></span>
+          <span class="sent">Diese Woche möchten wir euch zwei Musikveranstaltungen empfehlen.<span class="zh">本周我们想向大家推荐两场音乐活动。</span></span>
+          <span class="sent">Hört ihr gern Popmusik? Mögt ihr Gute-Laune-Musik?<span class="zh">你喜欢流行音乐吗？喜欢让人心情好的音乐吗？</span></span>
+          <span class="sent">Dann könnt ihr noch Tickets für das Mark-Forster-Konzert am Sonntagabend bekommen.<span class="zh">那么你还可以买到周日晚 Mark Forster 演唱会的票。</span></span>
+          <span class="sent">Mark Forster spielt ab 19 Uhr in der Stadthalle.<span class="zh">Mark Forster 19 点起在市政大厅演出。</span></span>
+          <span class="sent">Es gibt nur noch wenige Tickets für 50 Euro, also entscheidet euch schnell!<span class="zh">50 欧的票只剩很少了，快决定吧！</span></span>
+          <span class="sent">Und wer von euch Popmusik mag, aber auch Reggae und Rockmusik – wer sich also nicht für einen Musikstil entscheiden kann, der geht am besten zum Sommerfestival im Park.<span class="zh">如果你既喜欢流行乐，也喜欢雷鬼和摇滚——也就是无法只选一种风格——那最适合去公园的夏季音乐节。</span></span>
+          <span class="sent">Das Festival ist am Samstag und Sonntag im Stadtpark.<span class="zh">音乐节周六和周日在市立公园举行。</span></span>
+          <span class="sent">Der Eintritt kostet nur 15 Euro pro Tag.<span class="zh">门票每天只要 15 欧。</span></span>
+          <span class="sent">Es spielen Bands aus der Stadt, jeweils ab 17 Uhr.<span class="zh">本市的乐队演出，每天 17 点开始。</span></span>
+          <span class="sent">Das Wetter soll super werden, das ist also eine perfekte Möglichkeit zum Feiern!<span class="zh">天气会很好，这可是庆祝的绝佳机会！</span></span></p>
+        <p class="otext"><b>2.57 · Mozart</b></p>
+        <p class="otext"><span class="sent">Gleich hören wir eine Sinfonie von Wolfgang Amadeus Mozart, dem vielleicht bekanntesten Komponisten aus Österreich.<span class="zh">接下来我们将听到沃尔夫冈·阿马德乌斯·莫扎特的一首交响曲，他也许是奥地利最著名的作曲家。</span></span>
+          <span class="sent">Er wurde am 27. Januar 1756 in Salzburg geboren und hat schon mit vier Jahren Klavier und Violine gelernt, zusammen mit seiner Schwester.<span class="zh">他 1756 年 1 月 27 日出生于萨尔茨堡，四岁起就和姐姐一起学钢琴和小提琴。</span></span>
+          <span class="sent">Auch sein Vater war Komponist und so hat auch der kleine Mozart schon früh mit dem Komponieren begonnen.<span class="zh">他的父亲也是作曲家，所以小莫扎特很早就开始作曲了。</span></span>
+          <span class="sent">In seiner Kindheit musste er viel reisen und Konzerte geben, später war er zum Teil angestellt, zum Teil hat er freiberuflich gearbeitet.<span class="zh">童年时他必须到处旅行、开音乐会，后来他有时受雇于人，有时自由职业。</span></span>
+          <span class="sent">Er hat zahlreiche Opern, Sinfonien und Konzerte geschrieben.<span class="zh">他写了大量的歌剧、交响曲和协奏曲。</span></span>
+          <span class="sent">Im Dezember 1791 ist er schwer krank geworden und am 5. Dezember gestorben.<span class="zh">1791 年 12 月他病重，于 12 月 5 日去世。</span></span>
+          <span class="sent">Er wurde nur 35 Jahre alt.<span class="zh">他只活了 35 岁。</span></span>
+          <span class="sent">Seine Musik lebt heute noch mit uns und wir spielen jetzt die Sinfonie Nummer 25.<span class="zh">他的音乐今天仍与我们同在，我们现在播放他的第 25 号交响曲。</span></span>
+          <span class="sent">Viel Freude beim Zuhören!<span class="zh">祝您欣赏愉快！</span></span></p>
+      </div></div>
+  
+</div>
+
+<div class="endcard">
+  🎉 <b>Geschafft!</b> Kapitel 12 ist fertig – und damit das ganze Buch <b>Netzwerk neu A2</b>!<br>
+  读完这一章，Netzwerk neu A2 全 12 章就全部学完了，恭喜你！
+</div>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Netzwerk neu A2 · Kapitel 12 „Gute Unterhaltung!“ · Lesen &amp; Hören 互动精讲</p>
+    <p>Margitta专研 · Netzwerk neu A2 全 12 章 · 完</p>
+  </div>
+</footer>
+
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
