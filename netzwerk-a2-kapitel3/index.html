@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netzwerk neu A2 · 第 3 章 Immer online? · Lesen &amp; Hören 互动精讲</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a2">A2</span></span>
+    <span class="tag">第 3 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main>
+  <section class="unit-head">
+    <div class="no">KAPITEL 3 · LESEN &amp; HÖREN</div>
+    <h1>Immer online?</h1>
+    <div class="zh">总是在线？—— 比较大小多少 · 发表看法 · 谈论电影</div>
+    <p>紧贴《Netzwerk neu A2》课本第 3 章（书 S. 28–37 与 Plattform 1 的 S. 42–43）：阅读原文逐字录自课本，逐句点译；听力使用<b>出版社原版音频</b>（音频 1.18–1.28），原文默认折叠、做完题再看。阅读朗读为合成音频（已标注）：整篇朗读分常速、慢速两档，每句可点 🔊 逐句点读。每道题的答案都对照官方 Lösungen，并给出原文依据。本章 S. 36 的 Netzwerk-WG 视频部分按惯例不收录；Plattform 的复习棋盘游戏与口语活动（S. 38–41）不属于 Lesen / Hören，也未收录。</p>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>组阅读原文</span></div>
+      <div class="stat"><b>11</b><span>段原版听力</span></div>
+      <div class="stat"><b>62</b><span>道互动小题</span></div>
+      <div class="stat"><b>3</b><span>档朗读语速</span></div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">本章精讲设计</h2>
+  <p class="sec-sub">从读懂、听懂，到自己开口读出来</p>
+  <section class="five">
+    <div class="f"><div class="thumb"><img src="assets/five-1.jpg" alt=""></div><div class="fbody"><h3><span class="num">01</span>原文精读</h3><p>阅读原文与课本逐字一致，保留页码、练习号；点任意一句，中文翻译立刻展开，读不懂的地方不跳过。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-2.jpg" alt=""></div><div class="fbody"><h3><span class="num">02</span>逐句对照</h3><p>每篇阅读、每段听力原文都做成「一句德语 + 一句中文」，先自己读、自己听，再点开核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-3.jpg" alt=""></div><div class="fbody"><h3><span class="num">03</span>整篇朗读 · 逐句点读</h3><p>阅读配合成朗读：整篇常速 / 慢速当听力材料练，每句可点 🔊 只听这一句。听力是原版录音，可用 0.75× 慢速播放。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-4.jpg" alt=""></div><div class="fbody"><h3><span class="num">04</span>原版听力</h3><p>第 3 章 11 段听力全部使用出版社原版 MP3（音频 1.18–1.28），不是合成音冒充原版。音频与课本编号的对应按文件顺序与时长核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-5.jpg" alt=""></div><div class="fbody"><h3><span class="num">05</span>互动做题 · 答案解析</h3><p>点选即判对错；每题展开「正确答案 + 原文依据 + 中文解析」，干扰项为什么错也讲清楚。</p></div></div>
+  </section>
+
+  <nav class="modnav" id="modnav">
+    <button class="on" data-go="lesen">📖 阅读精讲 Lesen</button>
+    <button data-go="kurzundklar">🧾 句式与语法 kurz und klar</button>
+    <button data-go="hoeren">🎧 听力精讲 Hören</button>
+  </nav>
+
+<section class="module" id="lesen">
+    <div class="mod-head">
+      <h2>Lesen · 阅读精讲</h2>
+      <p class="meta">共 <b>4 组</b>阅读原文（课本 S. 31、S. 32、S. 34 与 Plattform S. 42–43）。用法：先自己读一遍 → 点句子看中文 → 听整篇朗读（常速 / 慢速）或逐句点读跟读 → 做互动题 → 展开下方看重点词汇与句式。课本 S. 37 的全章句式与语法总结在阅读之后单独成节。四篇课文已逐篇与本章听力原文比对：原版录音中没有整篇对应的音轨，整篇朗读用合成音频并逐处标注。</p>
+    </div>
+    <div class="cards">
+<article class="card" id="lesen01">
+      <span class="badge">课本 S. 31 · 练习 6</span>
+      <h3 class="ctitle">Das mache ich am liebsten. 我最喜欢做的事</h3>
+      <p class="csub">两个人介绍自己：计算机系学生 Gloria Rubens 在开发一款 App，摄影师 Lars Brinkhoff 最喜欢拍动物。课本练习 6a 先给六个问题，读完课文把问题配给对的人（下面的互动题就是这一题）。</p>
+      <div class="task"><b>练习 6a · Arbeiten Sie zu zweit. Jede/r liest einen Text. Welche Fragen passen zu Ihrem Text?</b>（两人一组，各读一篇。哪几个问题与你的课文相配？）1. Wen findet er/sie am tollsten? 2. Was war am Anfang am schwierigsten? 3. Was gefällt ihm/ihr im Beruf am besten? 4. Was macht er/sie in der Freizeit am liebsten? 5. Was macht ihn/sie am glücklichsten? 6. Was ist ihm/ihr am wichtigsten?</div>
+      <figure><img src="assets/kb-s31-gloria.jpg" alt="Gloria Rubens 肖像" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 31 Gloria Rubens 肖像</p><p class="otext"><span class="who">Gloria Rubens, Informatik-Studentin：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich studiere seit drei Jahren an der Uni.<span class="zh">我在大学学习已经三年了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Meine Informatik-Professorin finde ich am interessantesten, weil es bei ihr nie langweilig ist.<span class="zh">我觉得我的计算机教授最有意思，因为在她那儿从来不会无聊。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir machen jetzt zum Beispiel ein Projekt: Wir entwickeln eine App für Studierende zum Thema „Günstig leben“.<span class="zh">我们现在比如在做一个项目：为大学生开发一款主题为「省钱生活」的 App。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zuerst haben wir eine Umfrage gemacht, jetzt programmieren wir die App.<span class="zh">我们先做了一项调查，现在正在编写这款 App。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Später möchte ich mit zwei Freunden ein Start-Up gründen.<span class="zh">以后我想和两个朋友一起创办一家初创公司。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir wollen Apps mit Tipps für das „normale“ Leben entwickeln und so Menschen helfen, denn das finde ich am wichtigsten.<span class="zh">我们想开发带有「日常」生活小贴士的 App，以此来帮助人们，因为我觉得这是最重要的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In meiner Freizeit bin ich weniger online als meine Freunde.<span class="zh">闲暇时我上网比朋友们少。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin am liebsten draußen in der Natur und treffe Menschen.<span class="zh">我最喜欢待在户外的自然中，和人们见面。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist für mich am schönsten und so bekomme ich auch wieder Ideen für Projekte.<span class="zh">这对我来说是最美好的，这样我也能重新获得做项目的灵感。</span></span>
+      </p>
+      <figure><img src="assets/kb-s31-lars.jpg" alt="Lars Brinkhoff 肖像" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 31 Lars Brinkhoff 肖像</p><p class="otext"><span class="who">Lars Brinkhoff, Fotograf：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wollte unbedingt Fotograf werden, weil ich Fotos liebe und schon als Kind gern fotografiert habe.<span class="zh">我非常想成为摄影师，因为我热爱照片，小时候就喜欢拍照。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nach der Schule habe ich eine Ausbildung zum Fotografen gemacht – das war viel spannender als die Schule.<span class="zh">毕业后我做了摄影师的职业培训——那比上学有意思多了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Anfang hat mir die Ausbildung nicht gefallen, weil ich vieles noch nicht konnte.<span class="zh">一开始我不喜欢这个培训，因为很多东西我还不会。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt habe ich schon lange ein Studio und mache am liebsten Fotos von Tieren.<span class="zh">现在我早就有了自己的工作室，我最喜欢拍动物的照片。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für so ein Foto brauche ich viel Vorbereitung und natürlich auch nach dem Shooting viel Zeit am Computer.<span class="zh">拍这样一张照片需要很多准备，拍摄之后自然也要在电脑上花很多时间。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das dauert manchmal lang, aber ich mache das total gern.<span class="zh">有时要花很长时间，但我非常喜欢做这件事。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen01_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Meine Fotos sollen perfekt sein und die Menschen glücklich machen – dann bin ich selbst am glücklichsten!<span class="zh">我的照片应该完美，让人们开心——那样我自己就是最幸福的！</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap03_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap03_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6a · Welche Fragen passen zu welchem Text? 六个问题分别属于哪篇课文？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Frage 1: Wen findet er/sie am tollsten? – Die Frage passt zu ______</div>
+          <div class="opts"><button data-val="A">A Gloria Rubens</button><button data-val="B">B Lars Brinkhoff</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Gloria Rubens。</b><span class='basis'>原文依据：Gloria: „Meine Informatik-Professorin finde ich am interessantesten.“</span> 解析：只有 Gloria 的课文里出现了她最欣赏的人——她的计算机教授。官方答案 6a：Gloria 1, 4, 6。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Frage 2: Was war am Anfang am schwierigsten? – Die Frage passt zu ______</div>
+          <div class="opts"><button data-val="A">A Gloria Rubens</button><button data-val="B">B Lars Brinkhoff</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Lars Brinkhoff。</b><span class='basis'>原文依据：Lars: „Am Anfang hat mir die Ausbildung nicht gefallen, weil ich vieles noch nicht konnte.“</span> 解析：培训刚开始时很多东西还不会，说的是 Lars。官方答案 6a：Lars 2, 3, 5。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Frage 3: Was gefällt ihm/ihr im Beruf am besten? – Die Frage passt zu ______</div>
+          <div class="opts"><button data-val="A">A Gloria Rubens</button><button data-val="B">B Lars Brinkhoff</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Lars Brinkhoff。</b><span class='basis'>原文依据：Lars: „Jetzt habe ich schon lange ein Studio und mache am liebsten Fotos von Tieren.“</span> 解析：谈职业中「最喜欢做的事」的是摄影师 Lars。官方答案 6a：Lars 2, 3, 5。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Frage 4: Was macht er/sie in der Freizeit am liebsten? – Die Frage passt zu ______</div>
+          <div class="opts"><button data-val="A">A Gloria Rubens</button><button data-val="B">B Lars Brinkhoff</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Gloria Rubens。</b><span class='basis'>原文依据：Gloria: „Ich bin am liebsten draußen in der Natur und treffe Menschen.“</span> 解析：闲暇时最喜欢待在自然里、见朋友的是 Gloria。官方答案 6a：Gloria 1, 4, 6。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. Frage 5: Was macht ihn/sie am glücklichsten? – Die Frage passt zu ______</div>
+          <div class="opts"><button data-val="A">A Gloria Rubens</button><button data-val="B">B Lars Brinkhoff</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Lars Brinkhoff。</b><span class='basis'>原文依据：Lars: „Meine Fotos sollen perfekt sein und die Menschen glücklich machen – dann bin ich selbst am glücklichsten!“</span> 解析：「最幸福」的时刻出现在 Lars 的结尾句。官方答案 6a：Lars 2, 3, 5。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Frage 6: Was ist ihm/ihr am wichtigsten? – Die Frage passt zu ______</div>
+          <div class="opts"><button data-val="A">A Gloria Rubens</button><button data-val="B">B Lars Brinkhoff</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Gloria Rubens。</b><span class='basis'>原文依据：Gloria: „… und so Menschen helfen, denn das finde ich am wichtigsten.“</span> 解析：「最重要」一词直接出现在 Gloria 的课文里。官方答案 6a：Gloria 1, 4, 6。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">7. Was entwickelt Gloria in ihrem Projekt? Gloria 在项目里开发什么？</div>
+          <div class="opts"><button data-val="A">A eine App für Studierende</button><button data-val="B">B ein Computerspiel</button><button data-val="C">C eine Webseite für Fotografen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A eine App für Studierende。</b><span class='basis'>原文依据：„Wir entwickeln eine App für Studierende zum Thema „Günstig leben“.“</span> 解析：项目是为大学生开发一款「省钱生活」主题的 App，不是游戏也不是摄影网站。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">👀 练习 6b 参考答案（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p><b>Gloria Rubens:</b> 1. Informatik-Professorin（问题 1 的答案）; 4. In der Natur sein und Menschen treffen; 6. Menschen helfen</p><p><b>Lars Brinkhoff:</b> 2. Er konnte am Anfang vieles noch nicht; 3. Fotos von Tieren machen; 5. Menschen glücklich machen</p></div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">die Informatik</td><td>名词（阴性）</td><td>计算机科学</td><td>Meine Informatik-Professorin</td></tr><tr><td class="de">die Umfrage, -n</td><td>名词（阴性）</td><td>调查、问卷</td><td>Wir haben eine Umfrage gemacht.</td></tr><tr><td class="de">die App, -s</td><td>名词（阴性）</td><td>应用、App</td><td>Wir entwickeln eine App.</td></tr><tr><td class="de">das Start-Up, -s</td><td>名词（中性）</td><td>初创公司</td><td>ein Start-Up gründen</td></tr><tr><td class="de">der Tipp, -s</td><td>名词（阳性）</td><td>小贴士、建议</td><td>Apps mit Tipps</td></tr><tr><td class="de">die Natur</td><td>名词（阴性）</td><td>自然、大自然</td><td>draußen in der Natur</td></tr><tr><td class="de">der Fotograf, -en</td><td>名词（阳性）</td><td>摄影师</td><td>Ich wollte Fotograf werden.</td></tr><tr><td class="de">die Ausbildung, -en</td><td>名词（阴性）</td><td>职业培训</td><td>eine Ausbildung zum Fotografen</td></tr><tr><td class="de">spannend</td><td>形容词</td><td>有意思的、激动人心的</td><td>viel spannender als die Schule</td></tr><tr><td class="de">das Shooting, -s</td><td>名词（中性）</td><td>拍摄</td><td>nach dem Shooting</td></tr><tr><td class="de">perfekt</td><td>形容词</td><td>完美的</td><td>Meine Fotos sollen perfekt sein.</td></tr><tr><td class="de">glücklich</td><td>形容词</td><td>幸福的、开心的</td><td>die Menschen glücklich machen</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">Ich finde … am interessantesten / am wichtigsten.</div><div class="pzh">我觉得……最有意思 / 最重要（Superlativ：am + -sten）　例句：Ich finde das Projekt am interessantesten.</div></div><div class="pat"><div class="pde">Wir wollen … entwickeln und so Menschen helfen.</div><div class="pzh">我们想开发……，以此帮助人们　例句：Wir wollen eine App entwickeln und so Schülern helfen.</div></div><div class="pat"><div class="pde">Ich bin am liebsten draußen in der Natur.</div><div class="pzh">我最喜欢待在户外的自然中（gern → am liebsten）　例句：Ich bin am liebsten zu Hause.</div></div><div class="pat"><div class="pde">…, weil ich vieles noch nicht konnte.</div><div class="pzh">……因为很多东西我还不会（weil + 动词放句尾）　例句：Es war schwer, weil ich die Sprache nicht konnte.</div></div><div class="pat"><div class="pde">Meine Fotos sollen perfekt sein.</div><div class="pzh">我的照片应该完美（sollen + 原形动词放句尾）　例句：Die App soll einfach sein.</div></div></div>
+    </article>
+<article class="card" id="lesen02">
+      <span class="badge">课本 S. 32 · 练习 8b / 9</span>
+      <h3 class="ctitle">Immer und überall 随时随地</h3>
+      <p class="csub">网页 „Immer und überall“ 上的四条评论：Carla、Nadica、Konstantin、Ferdinand 谈「发照片」这件事——谁赞成、谁反对，先读原文再做题。</p>
+      <div class="task"><b>练习 8b · Lesen Sie die Kommentare. Wer findet das Posten von Fotos gut, wer nicht?</b>（读评论：谁觉得发照片好，谁觉得不好？）</div>
+      <figure><img src="assets/kb-s32-carla.jpg" alt="Carla Riemer 肖像" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 32 Carla Riemer 肖像</p><p class="otext"><span class="who">CARLA RIEMER：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Also, ich finde mein Handy sehr praktisch.<span class="zh">嗯，我觉得我的手机非常实用。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ich finde es zum Beispiel echt blöd, dass manche Leute jede Aktivität mitteilen.<span class="zh">但我真的觉得很烦，比如有些人每件小事都要分享出来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was soll das?<span class="zh">这算什么呀？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es interessiert mich nicht, dass eine Freundin ein Käsebrot in den Bergen isst.<span class="zh">某个朋友在山里吃奶酪面包，我对这个不感兴趣。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>– Oder doch, es interessiert mich natürlich schon.<span class="zh">——或者说，我当然还是感兴趣的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ich möchte, dass sie mich anruft und mir alles erzählt.<span class="zh">但我希望她打电话给我，亲口把一切讲给我听。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es nervt, dass die Leute Fotos immer an alle schicken.<span class="zh">人们总是把照片发给所有人，这很让人烦。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wollen doch nur zeigen, dass sie super aktiv sind.<span class="zh">他们不过是想炫耀自己过得超级充实。</span></span>
+      </p>
+      <figure><img src="assets/kb-s32-nadica.jpg" alt="Nadica Horvat 肖像" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 32 Nadica Horvat 肖像</p><p class="otext"><span class="who">NADICA HORVAT：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde es toll, dass man Freunde und Bekannte so schnell und einfach informieren kann.<span class="zh">我觉得能这么快速简单地通知朋友和熟人，真是太棒了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ich finde, dass das Handy nicht immer an sein muss und man zum Beispiel nicht jede Party posten muss.<span class="zh">但我觉得手机不必一直开着，比如不必把每个派对都发出来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist oft peinlich!<span class="zh">那常常很丢脸！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein Kollege von mir hat zum Beispiel im Büro angerufen und gesagt, dass er krank ist.<span class="zh">我的一个同事比如打电话到办公室，说他生病了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Abend hat er dann ein Foto gepostet: Er mit Freunden auf einer Party …<span class="zh">到了晚上他却发了一张照片：他和朋友们在派对上……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er hat vergessen, dass seine Kollegen und seine Chefin das Foto sehen können.<span class="zh">他忘了，他的同事和女上司都能看到这张照片。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt sucht er einen neuen Job.<span class="zh">现在他在找新工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dumm, oder?<span class="zh">够傻的吧？</span></span>
+      </p>
+      <figure><img src="assets/kb-s32-konstantin.jpg" alt="Konstantin Bührer 肖像" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 32 Konstantin Bührer 肖像</p><p class="otext"><span class="who">KONSTANTIN BÜHRER：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde es sehr gut, dass man immer Kontakt mit Freunden hat.<span class="zh">我觉得能一直和朋友保持联系非常好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gestern war ich zum Beispiel auf einem Konzert.<span class="zh">比如昨天我去了一场音乐会。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das war super.<span class="zh">太棒了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Meinen Freunden hat gefallen, dass ich gleich Fotos vom Konzert gepostet habe.<span class="zh">朋友们很喜欢我立刻把音乐会的照片发了出来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe ganz viele Likes bekommen.<span class="zh">我收到了好多点赞。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich mag es, dass ich alles sofort mit meinen Freunden teilen kann.<span class="zh">我喜欢能立刻把一切和朋友们分享。</span></span>
+      </p>
+      <figure><img src="assets/kb-s32-ferdinand.jpg" alt="Ferdinand Weisensee 肖像" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 32 Ferdinand Weisensee 肖像</p><p class="otext"><span class="who">FERDINAND WEISENSEE：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Also, ich sehe das alles sehr kritisch.<span class="zh">嗯，我对这一切持很批判的态度。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde es ja okay, dass man Fotos und Videos posten kann.<span class="zh">能发照片和视频，我觉得还行。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und es ist auch schön, dass die Oma jeden Tag ein Foto von ihrem Enkel sehen kann.<span class="zh">奶奶每天能看到孙子的照片，这也很好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ich finde es gar nicht gut, dass viele Leute Fotos von ihren Kindern posten.<span class="zh">但很多人发自己孩子的照片，我觉得非常不好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Kinder können nicht sagen, dass sie das nicht wollen.<span class="zh">孩子们没法说他们不愿意。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich denke, dass die Leute da vorsichtiger sein sollen.<span class="zh">我认为人们在这方面应该更谨慎。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen02_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte doch auch nicht, dass jemand zum Beispiel ein Foto von mir beim Schlafen hochlädt!<span class="zh">我也不想有人比如把我睡觉的照片上传啊！</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap03_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap03_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8b · Wer findet das Posten von Fotos gut, wer nicht? 谁赞成发照片，谁不赞成？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Carla Riemer: Wie findet sie das Posten von Fotos?</div>
+          <div class="opts"><button data-val="A">A Sie/Er findet es gut.</button><button data-val="B">B Sie/Er findet es nicht gut.</button><button data-val="C">C Sie/Er findet es gut, aber nicht immer.</button><button data-val="D">D Sie/Er findet es okay, aber nicht immer.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B findet es nicht gut。</b><span class='basis'>原文依据：Carla: „Es nervt, dass die Leute Fotos immer an alle schicken.“</span> 解析：Carla 虽然觉得手机实用，但对「什么都发」很反感。官方答案 8b：Carla findet das Posten von Fotos nicht gut。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Nadica Horvat: Wie findet sie das Posten von Fotos?</div>
+          <div class="opts"><button data-val="A">A Sie/Er findet es gut.</button><button data-val="B">B Sie/Er findet es nicht gut.</button><button data-val="C">C Sie/Er findet es gut, aber nicht immer.</button><button data-val="D">D Sie/Er findet es okay, aber nicht immer.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C findet es gut, aber nicht immer。</b><span class='basis'>原文依据：Nadica: „Ich finde es toll, dass man Freunde und Bekannte so schnell und einfach informieren kann. Aber … nicht jede Party posten muss. Das ist oft peinlich!“</span> 解析：她肯定快速通知朋友的好处，但反对什么都发。官方答案 8b 与此一致。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Konstantin Bührer: Wie findet er das Posten von Fotos?</div>
+          <div class="opts"><button data-val="A">A Sie/Er findet es gut.</button><button data-val="B">B Sie/Er findet es nicht gut.</button><button data-val="C">C Sie/Er findet es gut, aber nicht immer.</button><button data-val="D">D Sie/Er findet es okay, aber nicht immer.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A findet es gut。</b><span class='basis'>原文依据：Konstantin: „Ich mag es, dass ich alles sofort mit meinen Freunden teilen kann.“</span> 解析：他享受立刻分享和收到点赞，态度最积极。官方答案 8b：Konstantin findet es gut。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">4. Ferdinand Weisensee: Wie findet er das Posten von Fotos?</div>
+          <div class="opts"><button data-val="A">A Sie/Er findet es gut.</button><button data-val="B">B Sie/Er findet es nicht gut.</button><button data-val="C">C Sie/Er findet es gut, aber nicht immer.</button><button data-val="D">D Sie/Er findet es okay, aber nicht immer.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D findet es okay, aber nicht immer。</b><span class='basis'>原文依据：Ferdinand: „Ich finde es ja okay, dass man Fotos und Videos posten kann. … Aber ich finde es gar nicht gut, dass viele Leute Fotos von ihren Kindern posten.“</span> 解析：一般发照片可以，但发孩子的照片不行。官方答案 8b：okay, aber nicht immer (nicht bei Kinderfotos)。</div>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 9c · Wer sagt das in 8b? Schreiben Sie dass-Sätze. 下面这些话分别是谁说的？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Wer sagt das in 8b? 谁在 8b 里这样说？ „1. Handys sind praktisch.“</div>
+          <div class="opts"><button data-val="A">A Carla Riemer</button><button data-val="B">B Nadica Horvat</button><button data-val="C">C Konstantin Bührer</button><button data-val="D">D Ferdinand Weisensee</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Carla Riemer。</b><span class='basis'>原文依据：Carla: „Also, ich finde mein Handy sehr praktisch.“</span> 解析：这句是 Carla 评论的开头（课本 9c 的示例句也是这一条）。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Wer sagt das in 8b? 谁在 8b 里这样说？ „2. Ein Kollege hat durch Posten seinen Job verloren.“</div>
+          <div class="opts"><button data-val="A">A Carla Riemer</button><button data-val="B">B Nadica Horvat</button><button data-val="C">C Konstantin Bührer</button><button data-val="D">D Ferdinand Weisensee</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Nadica Horvat。</b><span class='basis'>原文依据：Nadica: „Ein Kollege von mir hat … gesagt, dass er krank ist. Am Abend hat er dann ein Foto gepostet … Jetzt sucht er einen neuen Job.“</span> 解析：请病假却发派对照片、同事和上司都看得见——是 Nadica 讲的故事。官方答案 9c 第 2 条。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">Wer sagt das in 8b? 谁在 8b 里这样说？ „3. Man kann sofort viele Likes bekommen.“</div>
+          <div class="opts"><button data-val="A">A Carla Riemer</button><button data-val="B">B Nadica Horvat</button><button data-val="C">C Konstantin Bührer</button><button data-val="D">D Ferdinand Weisensee</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Konstantin Bührer。</b><span class='basis'>原文依据：Konstantin: „Ich habe ganz viele Likes bekommen.“</span> 解析：立刻收到很多点赞，是 Konstantin 的体验。官方答案 9c 第 3 条。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">Wer sagt das in 8b? 谁在 8b 里这样说？ „4. Man soll keine Fotos von Kindern posten.“</div>
+          <div class="opts"><button data-val="A">A Carla Riemer</button><button data-val="B">B Nadica Horvat</button><button data-val="C">C Konstantin Bührer</button><button data-val="D">D Ferdinand Weisensee</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D Ferdinand Weisensee。</b><span class='basis'>原文依据：Ferdinand: „Ich finde es gar nicht gut, dass viele Leute Fotos von ihren Kindern posten.“</span> 解析：反对发孩子照片的是 Ferdinand。官方答案 9c 第 4 条。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Wer sagt das in 8b? 谁在 8b 里这样说？ „5. Manche Leute schicken Fotos immer an alle.“</div>
+          <div class="opts"><button data-val="A">A Carla Riemer</button><button data-val="B">B Nadica Horvat</button><button data-val="C">C Konstantin Bührer</button><button data-val="D">D Ferdinand Weisensee</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Carla Riemer。</b><span class='basis'>原文依据：Carla: „Es nervt, dass die Leute Fotos immer an alle schicken.“</span> 解析：抱怨人们把照片发给所有人的是 Carla。官方答案 9c 第 5 条。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">👀 练习 8c 参考答案 · Vorteile（优点，点开看）</button>
+      <div class="detail"><p>Man kann Freunde und Bekannte schnell und einfach informieren; man hat immer Kontakt mit Freunden; man bekommt viele Likes; man kann alles sofort mit Freunden teilen; die Oma kann jeden Tag ein Foto von ihrem Enkel sehen.（官方 Lösungen 8c）</p></div>
+      <button class="detail-toggle" type="button">👀 练习 8c 参考答案 · Nachteile（缺点，点开看）</button>
+      <div class="detail"><p>Es nervt, dass die Leute Fotos an alle schicken; alles posten ist oft peinlich; Leute schicken Fotos von Kindern und Freunden ohne ihre Erlaubnis …（官方 Lösungen 8c）</p></div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">praktisch</td><td>形容词</td><td>实用的</td><td>ich finde mein Handy sehr praktisch</td></tr><tr><td class="de">die Aktivität, -en</td><td>名词（阴性）</td><td>活动</td><td>jede Aktivität mitteilen</td></tr><tr><td class="de">das Käsebrot, -e</td><td>名词（中性）</td><td>奶酪面包</td><td>ein Käsebrot in den Bergen</td></tr><tr><td class="de">nerven</td><td>动词</td><td>使烦恼、惹人烦</td><td>Es nervt, dass …</td></tr><tr><td class="de">der Bekannte, -n</td><td>名词（阳性）</td><td>熟人</td><td>Freunde und Bekannte</td></tr><tr><td class="de">peinlich</td><td>形容词</td><td>丢脸的、尴尬的</td><td>Das ist oft peinlich!</td></tr><tr><td class="de">der Kollege, -n</td><td>名词（阳性）</td><td>同事</td><td>Ein Kollege von mir</td></tr><tr><td class="de">die Chefin, -nen</td><td>名词（阴性）</td><td>女上司</td><td>seine Chefin</td></tr><tr><td class="de">der Kontakt, -e</td><td>名词（阳性）</td><td>联系</td><td>Kontakt mit Freunden haben</td></tr><tr><td class="de">das Like, -s</td><td>名词（中性）</td><td>（社交媒体）点赞</td><td>ganz viele Likes bekommen</td></tr><tr><td class="de">teilen</td><td>动词</td><td>分享</td><td>alles mit meinen Freunden teilen</td></tr><tr><td class="de">kritisch</td><td>形容词</td><td>批判的</td><td>ich sehe das alles sehr kritisch</td></tr><tr><td class="de">der Enkel, –</td><td>名词（阳性）</td><td>孙子</td><td>ein Foto von ihrem Enkel</td></tr><tr><td class="de">vorsichtig</td><td>形容词</td><td>谨慎的</td><td>vorsichtiger sein</td></tr><tr><td class="de">hochladen</td><td>动词（可分）</td><td>上传</td><td>ein Foto hochlädt</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">Ich finde es (nicht) gut / blöd / toll, dass …</div><div class="pzh">我觉得……（很）好 / 很烦 / 很棒（dass 从句动词放句尾）　例句：Ich finde es toll, dass man Freunde schnell informieren kann.</div></div><div class="pat"><div class="pde">Es nervt, dass …</div><div class="pzh">……让人很烦　例句：Es nervt, dass die Leute alles posten.</div></div><div class="pat"><div class="pde">Ich mag es, dass …</div><div class="pzh">我喜欢……　例句：Ich mag es, dass ich alles sofort teilen kann.</div></div><div class="pat"><div class="pde">Ich möchte, dass sie mich anruft.</div><div class="pzh">我希望她给我打电话（möchte + dass 从句）　例句：Ich möchte, dass du mich anrufst.</div></div><div class="pat"><div class="pde">Ich denke, dass die Leute vorsichtiger sein sollen.</div><div class="pzh">我认为人们应该更谨慎　例句：Ich denke, dass man weniger posten soll.</div></div></div>
+    </article>
+<article class="card" id="lesen03">
+      <span class="badge">课本 S. 34 · 练习 12b</span>
+      <h3 class="ctitle">Kino! Kino! 电影！电影！</h3>
+      <p class="csub">三部电影的简介（A/B/C）与三张海报。课本练习 12b：给每部电影配上对的标题（Überschriften）——标题先不写在课文上方，做完题再对答案。</p>
+      <div class="task"><b>练习 12b · Lesen Sie die Filmbeschreibungen und ordnen Sie die Überschriften zu.</b>（读电影简介，把标题配给对的电影。）标题池照课本原样：Eine Autobiografie zum Lachen und zum Weinen | Freunde fürs Leben | Ist das Leben langweilig?</div>
+      <figure><img src="assets/kb-s34-film-a.jpg" alt="电影海报 A Club der roten Bänder" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 海报 A „CLUB DER ROTEN BÄNDER“（标题与原图逐字一致）</p>
+      <p class="otext"><span class="who">Film A：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sechs Jugendliche, sechs Leben mit Problemen und Sorgen – alles ganz „normal“.<span class="zh">六个年轻人，六种带着问题和烦恼的生活——一切都很「平常」。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Anfang kennen sie sich nicht.<span class="zh">一开始他们互不相识。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ihre Leben sind so verschieden, dass man nicht weiß, wie und warum diese Jugendlichen Freunde werden können.<span class="zh">他们的生活如此不同，人们不知道这些年轻人怎么会、为什么会成为朋友。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber alle haben ein Schicksal: Eine Krankheit oder ein Unfall und plötzlich ist alles anders.<span class="zh">但他们都有一个共同的命运：一场疾病或一次事故，突然一切都变了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Krankenhaus werden die Jugendlichen „Der Club der roten Bänder“.<span class="zh">在医院里，这些年轻人成了「红色手环俱乐部」。</span></span>
+      </p>
+      <figure><img src="assets/kb-s34-film-b.jpg" alt="电影海报 B Rückenwind von vorn" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 海报 B „RÜCKENWIND VON VORN“（标题与原图逐字一致）</p>
+      <p class="otext"><span class="who">Film B：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Charlie ist Lehrerin.<span class="zh">Charlie 是一名教师。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie lebt zusammen mit ihrem Freund Marco in Berlin.<span class="zh">她和男朋友 Marco 一起住在柏林。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie mag Marco, aber sie merkt, dass sie oft andere Träume hat als ihr Freund.<span class="zh">她喜欢 Marco，但她发现自己的梦想常常和男朋友不一样。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie findet ihr Leben langweilig und dann wird auch noch ihre Oma krank.<span class="zh">她觉得自己的生活很无聊，而这时她的奶奶又病了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie weiß nicht, was sie tun soll – und plötzlich macht sie eine Reise nach Tschechien …<span class="zh">她不知道该怎么办——突然，她踏上了去捷克的旅行……</span></span>
+      </p>
+      <figure><img src="assets/kb-s34-film-c.jpg" alt="电影海报 C Der Junge muss an die frische Luft" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· 海报 C „DER JUNGE MUSS AN DIE FRISCHE LUFT“（标题与原图逐字一致）</p>
+      <p class="otext"><span class="who">Film C：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hape (Hans-Peter) Kerkeling ist ein Entertainer aus Deutschland.<span class="zh">Hape（Hans-Peter）Kerkeling 是德国的一位演艺人。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Film beschreibt seine Kindheit.<span class="zh">这部电影讲述他的童年。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hans-Peter hat schon mit 9 Jahren viel Talent und seine Familie lacht über seine Witze.<span class="zh">Hans-Peter 9 岁时就很有天赋，家人常被他的笑话逗乐。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Mutter von Hans-Peter ist sehr krank und er möchte sie mit seinem Humor fröhlich machen.<span class="zh">Hans-Peter 的母亲病得很重，他想用自己的幽默让母亲开心。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber sie stirbt viel zu jung.<span class="zh">但她去世得太早了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Film zeigt, dass Familie wichtig ist.<span class="zh">这部电影表明，家庭很重要。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap03_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap03_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 12b · Ordnen Sie die Überschriften zu. 给三部电影配标题，再答内容题</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Welche Überschrift passt zu Film A? 哪个标题适合电影 A？</div>
+          <div class="opts"><button data-val="A">A Freunde fürs Leben</button><button data-val="B">B Ist das Leben langweilig?</button><button data-val="C">C Eine Autobiografie zum Lachen und zum Weinen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Freunde fürs Leben。</b><span class='basis'>原文依据：„Ihre Leben sind so verschieden, dass man nicht weiß, wie und warum diese Jugendlichen Freunde werden können.“</span> 解析：六个年轻人在医院里成为朋友——「一生的朋友」。官方答案 12b：A Freunde fürs Leben。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Welche Überschrift passt zu Film B? 哪个标题适合电影 B？</div>
+          <div class="opts"><button data-val="A">A Freunde fürs Leben</button><button data-val="B">B Ist das Leben langweilig?</button><button data-val="C">C Eine Autobiografie zum Lachen und zum Weinen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Ist das Leben langweilig?</b><span class='basis'>原文依据：„Sie findet ihr Leben langweilig und dann wird auch noch ihre Oma krank.“</span> 解析：Charlie 觉得生活无聊，才有了后面的旅行。官方答案 12b：B Ist das Leben langweilig?</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Welche Überschrift passt zu Film C? 哪个标题适合电影 C？</div>
+          <div class="opts"><button data-val="A">A Freunde fürs Leben</button><button data-val="B">B Ist das Leben langweilig?</button><button data-val="C">C Eine Autobiografie zum Lachen und zum Weinen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Eine Autobiografie zum Lachen und zum Weinen。</b><span class='basis'>原文依据：„Der Film beschreibt seine Kindheit. … Aber sie stirbt viel zu jung.“</span> 解析：C 讲的是 Hape Kerkeling 的童年自传，有笑有泪。官方答案 12b：C Eine Autobiografie zum …（完整标题见课本）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Wo lebt Charlie? Charlie 住在哪里？</div>
+          <div class="opts"><button data-val="A">A in Berlin</button><button data-val="B">B in Tschechien</button><button data-val="C">C in München</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A in Berlin。</b><span class='basis'>原文依据：„Sie lebt zusammen mit ihrem Freund Marco in Berlin.“</span> 解析：捷克是她后来旅行的目的地，不是住处。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Was passiert mit Charlies Oma? Charlie 的奶奶怎么了？</div>
+          <div class="opts"><button data-val="A">A Sie wird krank.</button><button data-val="B">B Sie macht eine Reise.</button><button data-val="C">C Sie zieht nach Berlin.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Sie wird krank.</b><span class='basis'>原文依据：„… und dann wird auch noch ihre Oma krank.“</span> 解析：去旅行的是 Charlie 本人；奶奶是生病了。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">6. Wie alt war Hans-Peter, als er schon viel Talent hatte? Hans-Peter 几岁时就已经很有天赋？</div>
+          <div class="opts"><button data-val="A">A 6 Jahre</button><button data-val="B">B 9 Jahre</button><button data-val="C">C 12 Jahre</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B 9 Jahre。</b><span class='basis'>原文依据：„Hans-Peter hat schon mit 9 Jahren viel Talent …“</span> 解析：原文数字直接给出：9 岁。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">der Jugendliche, -n</td><td>名词（阳性）</td><td>青少年</td><td>Sechs Jugendliche</td></tr><tr><td class="de">die Sorge, -n</td><td>名词（阴性）</td><td>烦恼、担忧</td><td>mit Problemen und Sorgen</td></tr><tr><td class="de">das Schicksal, -e</td><td>名词（中性）</td><td>命运</td><td>alle haben ein Schicksal</td></tr><tr><td class="de">die Krankheit, -en</td><td>名词（阴性）</td><td>疾病</td><td>Eine Krankheit oder ein Unfall</td></tr><tr><td class="de">der Unfall, Unfälle</td><td>名词（阳性）</td><td>事故</td><td>Eine Krankheit oder ein Unfall</td></tr><tr><td class="de">das Krankenhaus, -häuser</td><td>名词（中性）</td><td>医院</td><td>Im Krankenhaus</td></tr><tr><td class="de">der Traum, Träume</td><td>名词（阳性）</td><td>梦想</td><td>andere Träume hat</td></tr><tr><td class="de">langweilig</td><td>形容词</td><td>无聊的</td><td>Sie findet ihr Leben langweilig.</td></tr><tr><td class="de">die Kindheit</td><td>名词（阴性）</td><td>童年</td><td>beschreibt seine Kindheit</td></tr><tr><td class="de">das Talent, -e</td><td>名词（中性）</td><td>天赋</td><td>viel Talent</td></tr><tr><td class="de">der Witz, -e</td><td>名词（阳性）</td><td>笑话</td><td>lacht über seine Witze</td></tr><tr><td class="de">der Humor</td><td>名词（阳性）</td><td>幽默</td><td>mit seinem Humor</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">Der Film erzählt die Geschichte von …</div><div class="pzh">这部电影讲述……的故事　例句：Der Film erzählt die Geschichte von sechs Jugendlichen.</div></div><div class="pat"><div class="pde">Die Hauptperson ist … / Die Hauptpersonen sind …</div><div class="pzh">主人公是……　例句：Die Hauptperson ist Charlie, eine Lehrerin.</div></div><div class="pat"><div class="pde">Es geht um …</div><div class="pzh">（电影）讲的是……　例句：Es geht um Freundschaft und Familie.</div></div><div class="pat"><div class="pde">Der Film zeigt, dass …</div><div class="pzh">这部电影表明……　例句：Der Film zeigt, dass Familie wichtig ist.</div></div></div>
+    </article>
+<article class="card" id="lesen04">
+      <span class="badge">课本 S. 42–43 · Plattform 1 · 练习 8</span>
+      <h3 class="ctitle">Filmorte in D-A-CH 德语区电影外景地</h3>
+      <p class="csub">先做电影知识竞答（练习 8a，答案在电台节目 „Kino aktuell“ 里，听 Hören 的 1.28 核对），再读五段短文（练习 8c），把文字配给对的照片 A–E。</p>
+      <div class="task"><b>练习 8a · Film-Quiz. Arbeiten Sie zu zweit und lesen Sie die Fragen. Einigen Sie sich auf eine Antwort.</b>（电影竞答：两人一组读题，商量出一个答案。做完后听音频 1.28 对答案。）</div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8a · Film-Quiz 电影知识竞答（课本原题）</div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">1. Wie viele Kinofilme entstehen pro Jahr in Deutschland?</div>
+          <div class="opts"><button data-val="a">a 125.</button><button data-val="b">b 250.</button><button data-val="c">c 500.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b 250.。</b><span class='basis'>原文依据（音频 1.28）：„insgesamt gibt es viel mehr deutsche Filme, nämlich 250 pro Jahr.“</span> 解析：答案都在电台节目 „Kino aktuell“ 里，听完 Hören 的 1.28 再核对。官方答案 8a 与此一致。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">2. Wie viele Zuschauer sehen pro Jahr deutsche Kinofilme?</div>
+          <div class="opts"><button data-val="a">a Circa 8 Millionen.</button><button data-val="b">b Circa 18 Millionen.</button><button data-val="c">c Circa 28 Millionen.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：c Circa 28 Millionen.。</b><span class='basis'>原文依据（音频 1.28）：„28 Millionen Kinobesucher in Deutschland sehen deutsche Filme.“</span> 解析：答案都在电台节目 „Kino aktuell“ 里，听完 Hören 的 1.28 再核对。官方答案 8a 与此一致。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">3. Wie heißt ein deutsches Filmfestival?</div>
+          <div class="opts"><button data-val="a">a Berlinale.</button><button data-val="b">b Lola.</button><button data-val="c">c Goldener Bär.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：a Berlinale.。</b><span class='basis'>原文依据（音频 1.28）：„das Programm auf einem Filmfestival, zum Beispiel der Berlinale“</span> 解析：答案都在电台节目 „Kino aktuell“ 里，听完 Hören 的 1.28 再核对。官方答案 8a 与此一致。</div>
+        </div>
+        <div class="qitem" data-answer="c">
+          <div class="qstem">4. Wie alt sind die Filmstudios „Babelsberg“?</div>
+          <div class="opts"><button data-val="a">a Über 50 Jahre.</button><button data-val="b">b Über 75 Jahre.</button><button data-val="c">c Über 100 Jahre.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：c Über 100 Jahre.。</b><span class='basis'>原文依据（音频 1.28）：„Die gibt es schon seit 1912, also schon über ein Jahrhundert lang.“</span> 解析：答案都在电台节目 „Kino aktuell“ 里，听完 Hören 的 1.28 再核对。官方答案 8a 与此一致。</div>
+        </div>
+        <div class="qitem" data-answer="b">
+          <div class="qstem">5. Wo gibt es eine Universität für Film?</div>
+          <div class="opts"><button data-val="a">a In Göttingen.</button><button data-val="b">b In München.</button><button data-val="c">c In Stuttgart.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：b In München.。</b><span class='basis'>原文依据（音频 1.28）：„In München gibt es … eine bekannte Universität, die Hochschule für Fernsehen und Film.“</span> 解析：答案都在电台节目 „Kino aktuell“ 里，听完 Hören 的 1.28 再核对。官方答案 8a 与此一致。</div>
+        </div>
+        <div class="qitem" data-answer="a">
+          <div class="qstem">6. Was ist Wim Wenders von Beruf?</div>
+          <div class="opts"><button data-val="a">a Regisseur.</button><button data-val="b">b Schauspieler.</button><button data-val="c">c Filmproduzent.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：a Regisseur.。</b><span class='basis'>原文依据（音频 1.28）：„Der Regisseur hat hier studiert …“（说 Wim Wenders）</span> 解析：答案都在电台节目 „Kino aktuell“ 里，听完 Hören 的 1.28 再核对。官方答案 8a 与此一致。</div>
+        </div>
+      </div>
+      <figure><img src="assets/kb-s42-ort-a.jpg" alt="Foto A 维尔茨堡" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto A</p>
+      <p class="otext"><span class="who">Text 1：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Tribute von Panem hat man auch an verschiedenen Orten in Deutschland gefilmt, für „Mocking Jay“ zum Beispiel in Berlin an einem alten Flughafen und in einer alten Chemiefabrik bei Berlin.<span class="zh">《饥饿游戏》也在德国多地取景，比如《嘲笑鸟》在柏林一座旧机场和柏林附近的一家旧化工厂拍摄。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Atmosphäre von diesen Orten kann man in den Filmszenen spüren.<span class="zh">这些地方的氛围能在电影场景中感受到。</span></span>
+      </p>
+      <figure><img src="assets/kb-s42-ort-b.jpg" alt="Foto B 瑞士阿尔卑斯" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto B</p>
+      <p class="otext"><span class="who">Text 2：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>James Bond reist in seinen Filmen um die ganze Welt.<span class="zh">詹姆斯·邦德在他的电影里环游世界。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Für „Spectre“ war er auch in Österreich: Einige Szenen spielen in Sölden in den Alpen.<span class="zh">拍《幽灵党》时他也去了奥地利：一些场景发生在阿尔卑斯山的索尔登。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Film ist das Gebäude eine Privatklinik, aber in Wirklichkeit ist es ein Restaurant.<span class="zh">电影里这座建筑是私人诊所，但实际上它是一家餐厅。</span></span>
+      </p>
+      <figure><img src="assets/kb-s43-ort-c.jpg" alt="Foto C 格尔利茨" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto C</p>
+      <p class="otext"><span class="who">Text 3：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Filmfans haben Görlitz zu „Europas Filmlocation des Jahrzehnts“ gewählt.<span class="zh">影迷们把格尔利茨评为「欧洲十年最佳外景地」。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In über 80 Filmen sieht man die Altstadt von Görlitz, zum Beispiel auch in „Grand Budapest Hotel“ oder „Werk ohne Autor“.<span class="zh">在 80 多部电影里能看到格尔利茨的老城，比如《布达佩斯大饭店》或《无主之作》。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Filmfans nennen die Stadt im Osten von Deutschland auch „Görliwood“.<span class="zh">影迷们还把这座德国东部的城市称为「格尔利坞」。</span></span>
+      </p>
+      <figure><img src="assets/kb-s43-ort-d.jpg" alt="Foto D 旧工厂" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto D</p>
+      <p class="otext"><span class="who">Text 4：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Würzburg ist schon über 1.300 Jahre alt und berühmt für das Stadtzentrum und die Residenz.<span class="zh">维尔茨堡已有 1300 多年历史，以市中心和主教宫闻名。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Film „Die drei Musketiere“ spielt eigentlich in Paris – aber manche Szenen sind aus Würzburg.<span class="zh">电影《三个火枪手》的故事其实发生在巴黎——但有些场景取自维尔茨堡。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man sieht im Film zum Beispiel die alte Mainbrücke und die Residenz.<span class="zh">比如在电影里能看到古老的美因桥和主教宫。</span></span>
+      </p>
+      <figure><img src="assets/kb-s43-ort-e.jpg" alt="Foto E 山顶玻璃建筑" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto E</p>
+      <p class="otext"><span class="who">Text 5：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wunderbare Natur ist für Filme oft sehr wichtig.<span class="zh">美妙的自然风光对电影常常非常重要。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In der Schweiz bieten die Alpen viele tolle Bilder.<span class="zh">在瑞士，阿尔卑斯山提供了许多绝美的画面。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das kann man zum Beispiel im Film „Grindelwalds Verbrechen“ sehen.<span class="zh">比如在电影《格林德沃之罪》里就能看到。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_Lesen04_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber auch viele Bollywood-Filme und einige James-Bond-Filme spielen in der Schweiz.<span class="zh">但也有许多宝莱坞电影和一些詹姆斯·邦德电影在瑞士取景。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap03_Lesen04_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap03_Lesen04_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8c · Sehen Sie die Fotos an und lesen Sie die Texte. Ordnen Sie zu. 把文字配给照片</div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">Welches Foto passt zu Text 1? 哪个照片与文字 1 相配？</div>
+          <div class="opts"><button data-val="A">A Foto A · 维尔茨堡美因桥与要塞（Mainbrücke und Festung Würzburg)</button><button data-val="B">B Foto B · 阿尔卑斯山与瑞士国旗（Alpen mit Schweizer Flagge)</button><button data-val="C">C Foto C · 格尔利茨老城广场（Altstadt von Görlitz)</button><button data-val="D">D Foto D · 旧工厂厂房（alte Fabrik / Chemiefabrik)</button><button data-val="E">E Foto E · 山顶玻璃建筑（Glasgebäude in den Bergen)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D Foto D · 旧工厂厂房（alte Fabrik / Chemiefabrik)。</b><span class='basis'>原文依据：Text 1: „… in Berlin an einem alten Flughafen und in einer alten Chemiefabrik bei Berlin.“</span> 解析：文字 1 说的是旧化工厂，对应照片 D 的旧厂房。官方答案 8c：1D, 2E, 3C, 4A, 5B。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">Welches Foto passt zu Text 2? 哪个照片与文字 2 相配？</div>
+          <div class="opts"><button data-val="A">A Foto A · 维尔茨堡美因桥与要塞（Mainbrücke und Festung Würzburg)</button><button data-val="B">B Foto B · 阿尔卑斯山与瑞士国旗（Alpen mit Schweizer Flagge)</button><button data-val="C">C Foto C · 格尔利茨老城广场（Altstadt von Görlitz)</button><button data-val="D">D Foto D · 旧工厂厂房（alte Fabrik / Chemiefabrik)</button><button data-val="E">E Foto E · 山顶玻璃建筑（Glasgebäude in den Bergen)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E Foto E · 山顶玻璃建筑（Glasgebäude in den Bergen)。</b><span class='basis'>原文依据：Text 2: „Einige Szenen spielen in Sölden in den Alpen. Im Film ist das Gebäude eine Privatklinik, aber in Wirklichkeit ist es ein Restaurant.“</span> 解析：索尔登山顶的玻璃建筑（电影里的私人诊所）是照片 E。官方答案 8c：1D, 2E, 3C, 4A, 5B。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">Welches Foto passt zu Text 3? 哪个照片与文字 3 相配？</div>
+          <div class="opts"><button data-val="A">A Foto A · 维尔茨堡美因桥与要塞（Mainbrücke und Festung Würzburg)</button><button data-val="B">B Foto B · 阿尔卑斯山与瑞士国旗（Alpen mit Schweizer Flagge)</button><button data-val="C">C Foto C · 格尔利茨老城广场（Altstadt von Görlitz)</button><button data-val="D">D Foto D · 旧工厂厂房（alte Fabrik / Chemiefabrik)</button><button data-val="E">E Foto E · 山顶玻璃建筑（Glasgebäude in den Bergen)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Foto C · 格尔利茨老城广场（Altstadt von Görlitz)。</b><span class='basis'>原文依据：Text 3: „In über 80 Filmen sieht man die Altstadt von Görlitz …“</span> 解析：格尔利茨老城广场是照片 C。官方答案 8c：1D, 2E, 3C, 4A, 5B。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Welches Foto passt zu Text 4? 哪个照片与文字 4 相配？</div>
+          <div class="opts"><button data-val="A">A Foto A · 维尔茨堡美因桥与要塞（Mainbrücke und Festung Würzburg)</button><button data-val="B">B Foto B · 阿尔卑斯山与瑞士国旗（Alpen mit Schweizer Flagge)</button><button data-val="C">C Foto C · 格尔利茨老城广场（Altstadt von Görlitz)</button><button data-val="D">D Foto D · 旧工厂厂房（alte Fabrik / Chemiefabrik)</button><button data-val="E">E Foto E · 山顶玻璃建筑（Glasgebäude in den Bergen)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Foto A · 维尔茨堡美因桥与要塞（Mainbrücke und Festung Würzburg)。</b><span class='basis'>原文依据：Text 4: „Man sieht im Film zum Beispiel die alte Mainbrücke und die Residenz.“</span> 解析：美因桥与维尔茨堡要塞是照片 A。官方答案 8c：1D, 2E, 3C, 4A, 5B。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Welches Foto passt zu Text 5? 哪个照片与文字 5 相配？</div>
+          <div class="opts"><button data-val="A">A Foto A · 维尔茨堡美因桥与要塞（Mainbrücke und Festung Würzburg)</button><button data-val="B">B Foto B · 阿尔卑斯山与瑞士国旗（Alpen mit Schweizer Flagge)</button><button data-val="C">C Foto C · 格尔利茨老城广场（Altstadt von Görlitz)</button><button data-val="D">D Foto D · 旧工厂厂房（alte Fabrik / Chemiefabrik)</button><button data-val="E">E Foto E · 山顶玻璃建筑（Glasgebäude in den Bergen)</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Foto B · 阿尔卑斯山与瑞士国旗（Alpen mit Schweizer Flagge)。</b><span class='basis'>原文依据：Text 5: „In der Schweiz bieten die Alpen viele tolle Bilder.“</span> 解析：瑞士阿尔卑斯与瑞士国旗是照片 B。官方答案 8c：1D, 2E, 3C, 4A, 5B。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">der Ort, -e</td><td>名词（阳性）</td><td>地点</td><td>an verschiedenen Orten</td></tr><tr><td class="de">der Flughafen, -häfen</td><td>名词（阳性）</td><td>机场</td><td>an einem alten Flughafen</td></tr><tr><td class="de">die Szene, -n</td><td>名词（阴性）</td><td>场景</td><td>Einige Szenen spielen in Sölden.</td></tr><tr><td class="de">die Wirklichkeit</td><td>名词（阴性）</td><td>现实</td><td>in Wirklichkeit</td></tr><tr><td class="de">die Altstadt, -städte</td><td>名词（阴性）</td><td>老城</td><td>die Altstadt von Görlitz</td></tr><tr><td class="de">berühmt</td><td>形容词</td><td>著名的</td><td>berühmt für das Stadtzentrum</td></tr><tr><td class="de">die Residenz, -en</td><td>名词（阴性）</td><td>主教宫、宫殿</td><td>die alte Mainbrücke und die Residenz</td></tr><tr><td class="de">das Verbrechen, –</td><td>名词（中性）</td><td>罪行</td><td>Grindelwalds Verbrechen</td></tr><tr><td class="de">der Regisseur, -e</td><td>名词（阳性）</td><td>导演</td><td>Wim Wenders ist Regisseur.</td></tr><tr><td class="de">das Filmfestival, -s</td><td>名词（中性）</td><td>电影节</td><td>die Berlinale ist ein Filmfestival</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">… hat man in … gefilmt.</div><div class="pzh">……是在……拍摄的（man + Perfekt）　例句：Den Film hat man in Berlin gefilmt.</div></div><div class="pat"><div class="pde">Im Film ist …, aber in Wirklichkeit ist es …</div><div class="pzh">电影里是……，但实际上是……　例句：Im Film ist das Gebäude eine Klinik, aber in Wirklichkeit ist es ein Restaurant.</div></div><div class="pat"><div class="pde">… ist berühmt für …</div><div class="pzh">……以……闻名　例句：Würzburg ist berühmt für die Residenz.</div></div></div>
+    </article>
+    </div>
+  </section>
+
+<section class="module" id="kurzundklar">
+    <div class="mod-head">
+      <h2>kurz und klar · 句式与语法总结</h2>
+      <p class="meta">照课本 <b>S. 37</b> 总结页 „kurz und klar: Redemittel und Grammatik“ 原样整理。能成句的句子都配了 🔊 合成朗读；带 „…“ 的框架句式照原页呈现、不配音；带 „/“ 的变体句式录第一个变体。</p>
+    </div>
+    <div class="cards">
+    <article class="card">
+      <span class="badge">课本 S. 37 · kurz und klar</span>
+      <h3 class="ctitle">Redemittel und Grammatik</h3>
+      <h4><span class="dot"></span>die eigene Meinung ausdrücken 表达自己的看法（框架句式，照原页呈现）</h4>
+      <p class="otext">
+      <span class="sent">Ich glaube/denke/finde/meine (nicht), dass …</span><br>
+      <span class="sent">Ich finde es (nicht) gut/wichtig/interessant, dass …</span><br>
+      <span class="sent">Ich bin (nicht) froh/glücklich/…, dass …</span><br>
+      <span class="sent">Es ist gut/schlecht/…, dass …</span><br>
+      <span class="sent">Ich mag es (nicht), dass …</span></p>
+      <h4><span class="dot"></span>über Filme sprechen/schreiben 谈论 / 写电影 · einen Film beschreiben 描述电影（框架句式）</h4>
+      <p class="otext">
+      <span class="sent">Der Film heißt …</span><br>
+      <span class="sent">Der Film erzählt die Geschichte von …</span><br>
+      <span class="sent">Die Geschichte spielt in …</span><br>
+      <span class="sent">Die Hauptperson ist / Die Hauptpersonen sind …</span><br>
+      <span class="sent">Es geht um …</span><br>
+      <span class="sent">Der Film zeigt, dass …</span></p>
+      <h4><span class="dot"></span>einen Film kommentieren 评论电影 · ☺ 正面（例句配 🔊）</h4>
+      <p class="otext"><span class="sent">Der Film ist/war (sehr) toll/lustig/spannend/…</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Film war sehr lustig.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Film hat mir sehr gut gefallen.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Geschichte war sehr interessant.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Filmmusik war sehr gut.</span><br>
+      <span class="sent">… hat wirklich toll gespielt.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde, die Schauspieler waren super.</span></p>
+      <h4><span class="dot"></span>einen Film kommentieren 评论电影 · ☹ 负面（例句配 🔊）</h4>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Film hat mir überhaupt nicht gefallen.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Handlung ist nicht logisch.</span><br>
+      <span class="sent">Der Film ist (ein bisschen) langweilig/…</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde, dass der Film sehr lang war.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Schauspieler haben nicht gut gespielt.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Ende hat mir nicht so gut gefallen.</span></p>
+      <h4><span class="dot"></span>Adjektive: Komparativ und Superlativ 形容词比较级与最高级（照原页表格）</h4>
+      <table class="vocab">
+        <tr><th></th><th>Komparativ</th><th>Superlativ</th></tr>
+        <tr><td class="de">billig</td><td>billiger</td><td>am billigsten</td></tr>
+        <tr><td class="de">leicht</td><td>leichter</td><td>am leichtesten</td></tr>
+        <tr><td class="de">teuer</td><td>teurer</td><td>am teuersten</td></tr>
+        <tr><td class="de">groß</td><td>größer</td><td>am größten</td></tr>
+        <tr><td class="de">kurz</td><td>kürzer</td><td>am kürzesten</td></tr>
+        <tr><td class="de">nah</td><td>näher</td><td>am nächsten</td></tr>
+        <tr><td class="de">gut</td><td>besser</td><td>am besten</td></tr>
+        <tr><td class="de">gern</td><td>lieber</td><td>am liebsten</td></tr>
+        <tr><td class="de">viel</td><td>mehr</td><td>am meisten</td></tr>
+      </table>
+      <p>原页说明：Viele kurze Adjektive haben im Komparativ und Superlativ einen Umlaut.（许多短形容词在比较级和最高级里要变元音）Viele Adjektive mit der Endung d, t, s/ss/ß oder z bilden den Superlativ mit -esten.（以 d、t、s/ss/ß、z 结尾的形容词，最高级用 -esten）点睛：gut–besser–am besten、gern–lieber–am liebsten、viel–mehr–am meisten 是不规则变化，要整组记。</p>
+      <h4><span class="dot"></span>Vergleiche mit als und wie 用 als 和 wie 做比较（例句配 🔊）</h4>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Tablet ist praktischer als der Laptop.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Laptop ist genauso praktisch wie das Tablet.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Laptop ist nicht so leicht wie das Tablet.</span></p>
+      <p>点睛：不同级比较用 „比较级 + als“；同级比较用 „(genau)so … wie“；「不如……」用 „nicht so … wie“。</p>
+      <h4><span class="dot"></span>Nebensatz mit dass dass 从句（例句配 🔊）</h4>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich finde es sehr gut, dass man immer Kontakt mit Freunden hat.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ihnen hat gefallen, dass ich gleich Fotos vom Konzert gepostet habe.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich mag es, dass ich alles sofort mit meinen Freunden teilen kann.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap03_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte, dass sie mich anruft.</span></p>
+      <p>原页规则：Der Nebensatz beginnt mit dass, dann folgt das Subjekt. Das konjugierte Verb steht ganz am Ende. Trennbare Verben sind im Nebensatz nicht getrennt.（从句以 dass 开头，后接主语；变位动词放在最末尾；可分动词在从句里不分开——如 anruft 不拆开）</p>
+      <p class="audio-note">🔊 本板块朗读为<b>合成音频</b>（AI 配音，非原版录音），共 17 句。</p>
+    </article>
+    </div>
+  </section>
+
+<section class="module" id="hoeren">
+    <div class="mod-head">
+      <h2>Hören · 听力精讲</h2>
+      <p class="meta">第 3 章共 <b>8 组、11 段听力（音频 1.18–1.28）</b>，全部使用 Reese 提供的<b>出版社原版 MP3</b>，不是合成音；音频与课本编号的对应按文件顺序与时长核对。做法：先听原版录音做题 → 再展开听力原文核对（原文默认折叠，点句可看中文）。</p>
+    </div>
+    <div class="cards">
+<article class="card">
+      <span class="badge">课本 S. 28 · 练习 2a · 音频 1.18</span>
+      <h3 class="ctitle">Nora und Sven: Was haben die beiden online gemacht? 昨天两人在网上做了什么</h3>
+      <p class="csub">Nora 在做一份关于「媒体」的在线调查，哥哥 Sven 问她昨天在网上做了什么，两人聊起各自的上网日常。课本 2a 是记笔记式练习：先听录音做笔记，再展开下面的官方答案核对。</p>
+      <div class="task"><b>练习 2a · Hören Sie das Gespräch von Nora und ihrem Bruder Sven und notieren Sie. Was haben die beiden online gemacht?（听 Nora 和哥哥 Sven 的对话并做笔记：两人在网上做了什么？）</b></div>
+      <p style='margin-top:10px'><b>1.18 · Gespräch Nora und Sven</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-18_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">👀 练习 2a 笔记参考答案（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p><b>Nora:</b> Artikel recherchiert und gelesen, berufliche und private E-Mails gelesen und geschrieben, auf dem Smartphone gespielt</p><p><b>Sven:</b> Fotos gepostet, Nachrichten geschrieben, Songs heruntergeladen, Videos und eine Serie angesehen, Kinotickets gekauft, im Internet gelesen（据原文整理，与 Lösungen 2a 一致）</p></div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">○ Nora：</span><span class="sent">Hi Sven! Willst du auch einen Tee?<span class="zh">嗨 Sven！你也想喝杯茶吗？</span></span><br><span class="who">● Sven：</span><span class="sent">Danke, gern. Was machst du denn gerade?<span class="zh">谢谢，好啊。你在做什么呢？</span></span><br><span class="who">○ Nora：</span><span class="sent">Ach, da gibt es so eine Online-Umfrage zum Thema „Medien“.<span class="zh">哦，有一个关于「媒体」的在线调查。</span></span><br><span class="who">● Sven：</span><span class="sent">Echt? Und was sind das für Fragen?<span class="zh">真的？都是些什么问题？</span></span><br><span class="who">○ Nora：</span><span class="sent">Na, zum Beispiel, was ich gestern online gemacht habe.<span class="zh">比如，我昨天在网上做了什么。</span></span><br><span class="who">● Sven：</span><span class="sent">Und?<span class="zh">那你呢？</span></span><br><span class="who">○ Nora：</span><span class="sent">Na, beim Frühstück lese ich ja immer die Zeitung online und in der Arbeit musste ich Artikel recherchieren und lesen.<span class="zh">嗯，我早餐时总是上网看报纸，工作中我必须查阅和阅读文章。</span></span><br><span class="who">● Sven：</span><span class="sent">Und wahrscheinlich E-Mails schreiben.<span class="zh">大概还要写邮件吧。</span></span><br><span class="who">○ Nora：</span><span class="sent">Genau, in der Arbeit lese und schreibe ich bestimmt so ein bis zwei Stunden E-Mails. Mindestens! Und in der Freizeit checke ich auch noch meine privaten Mails …<span class="zh">没错，工作中我读和写邮件肯定有一两个小时。至少！而且闲暇时我还要查看私人邮件……</span></span><br><span class="who">● Sven：</span><span class="sent">Machst du das auch in der Arbeit?<span class="zh">你在工作时也做这个吗？</span></span><br><span class="who">○ Nora：</span><span class="sent">Nee, dafür habe ich gar keine Zeit. Aber in der Pause oder wenn ich mit der U-Bahn fahre, da habe ich ja mein Smartphone. Oder abends auf meinem Tablet.<span class="zh">不，我根本没那个时间。但休息时或者坐地铁时，我有手机嘛。或者晚上用平板。</span></span><br><span class="who">● Sven：</span><span class="sent">Und abends hast du wahrscheinlich wieder eine Serie geschaut und dein Handyspiel gespielt?<span class="zh">晚上你大概又看了一部剧，还玩了手机游戏吧？</span></span><br><span class="who">○ Nora：</span><span class="sent">Gestern Abend nicht, aber eigentlich hast du ja recht. Gestern war ich mit Matthias essen, aber ein paar Minuten habe ich bestimmt auch mal was gespielt … Und du, bist du immer online?<span class="zh">昨晚没有，不过你说得基本对。昨晚我和 Matthias 去吃饭了，但肯定也玩了几分钟游戏……你呢，你总是在线吗？</span></span><br><span class="who">● Sven：</span><span class="sent">Immer online? Na ja, also gestern habe ich ein paar Fotos gepostet und Nachrichten geschrieben. Und sonst? Ach ja, ich habe mir ein paar Songs runtergeladen.<span class="zh">总是在线？嗯，昨天我发了几张照片，写了几条消息。其他的？哦对，我下载了几首歌。</span></span><br><span class="who">○ Nora：</span><span class="sent">Und du hast doch bestimmt eine Serie gesehen?<span class="zh">你肯定也看了一部剧吧？</span></span><br><span class="who">● Sven：</span><span class="sent">Ja, schon. Kevin war abends da. Wir haben zuerst ein paar Videos angesehen und danach noch so eine coole Serie.<span class="zh">是啊，看了。Kevin 晚上在，我们先看了几个视频，然后又看了一部很酷的剧。</span></span><br><span class="who">○ Nora：</span><span class="sent">Und das war alles. Nicht mehr?<span class="zh">就这些？没别的了？</span></span><br><span class="who">● Sven：</span><span class="sent">Puh, also natürlich habe ich was im Internet gelesen. Ach ja, Kevin und ich haben noch Kinotickets gekauft.<span class="zh">哎，我当然也在网上看了些东西。哦对，Kevin 和我还买了电影票。</span></span><br><span class="who">○ Nora：</span><span class="sent">Na, also bist du ja auch ganz schön viel online.<span class="zh">看吧，你上网也挺多的。</span></span><br><span class="who">● Sven：</span><span class="sent">Klar, ich habe ja auch nie was anderes gesagt!<span class="zh">当然，我从来没说过别的！</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>die Online-Umfrage, -n</b> 在线调查　· <b>recherchieren</b> 查阅、检索　· <b>die Zeitung online lesen</b> 上网看报纸　· <b>Songs herunterladen</b> 下载歌曲　· <b>Kinotickets kaufen</b> 买电影票</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 30 · 练习 4 · 音频 1.19–1.21</span>
+      <h3 class="ctitle">Was ist besser? 什么更好？三个对话配三张照片</h3>
+      <p class="csub">练习 4a 先看三张照片（A 手表 / B 笔记本与平板 / C 电子书阅读器），4b 听三段对话，把对话配给对的照片。</p>
+      <div class="task"><b>练习 4a/4b · Was sehen Sie auf den Fotos? Beschreiben Sie. / Hören Sie die Gespräche. Ordnen Sie sie den Fotos zu.（先描述照片，再听对话配图。）</b></div>
+      <figure><img src="assets/kb-s30-foto-a.jpg" alt="Foto A 手表与智能手表" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto A</p>
+      <figure><img src="assets/kb-s30-foto-b.jpg" alt="Foto B 平板与笔记本" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto B</p>
+      <figure><img src="assets/kb-s30-foto-c.jpg" alt="Foto C 电子书阅读器" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto C</p>
+      <p style='margin-top:10px'><b>1.19 · Gespräch 1 · Laptops und Tablets</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-19_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.20 · Gespräch 2 · E-Book-Reader</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-20_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.21 · Gespräch 3 · Smartwatch</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-21_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 4b · Ordnen Sie die Gespräche den Fotos zu. 把对话配给照片</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Gespräch 1 (Audio 1.19, Laptops und Tablets im Geschäft) passt zu ______</div>
+          <div class="opts"><button data-val="A">A Foto A</button><button data-val="B">B Foto B</button><button data-val="C">C Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Foto B。</b><span class='basis'>原文依据：„Mhm, das sind aber viele Laptops hier.“ / „Kauf doch ein Tablet.“</span> 解析：对话 1 谈的是笔记本和平板，对应照片 B。课本 4b 顺序：1.19→B。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Gespräch 2 (Audio 1.20, E-Book-Reader) passt zu ______</div>
+          <div class="opts"><button data-val="A">A Foto A</button><button data-val="B">B Foto B</button><button data-val="C">C Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Foto C。</b><span class='basis'>原文依据：„Hast du keinen E-Book-Reader?“</span> 解析：对话 2 谈电子书阅读器，对应照片 C（阅读器压在书上）。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Gespräch 3 (Audio 1.21, Smartwatch zum Geburtstag) passt zu ______</div>
+          <div class="opts"><button data-val="A">A Foto A</button><button data-val="B">B Foto B</button><button data-val="C">C Foto C</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Foto A。</b><span class='basis'>原文依据：„Aber dann eine Smartwatch, oder?“</span> 解析：对话 3 谈智能手表，对应照片 A（普通手表与智能手表）。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><h4><span class='dot'></span>1.19 · Gespräch 1</h4><p class='otext'><span class="who">○：</span><span class="sent">Mhm, das sind aber viele Laptops hier. Da weiß man ja gar nicht, was man nehmen soll.<span class="zh">嗯，这里笔记本电脑可真多。都不知道该选哪个了。</span></span><br><span class="who">●：</span><span class="sent">Kauf doch ein Tablet. Das ist viel leichter als ein Laptop. Und praktischer ist es auch.<span class="zh">买个平板吧。比笔记本轻得多，也更实用。</span></span><br><span class="who">○：</span><span class="sent">Findest du? Auf dem Laptop kann man aber besser schreiben und der Bildschirm ist größer.<span class="zh">是吗？但笔记本打字更方便，屏幕也更大。</span></span><br><span class="who">●：</span><span class="sent">Aber ein Laptop kostet mehr als ein Tablet. Tablets sind billiger als Laptops.<span class="zh">但笔记本比平板贵。平板比笔记本便宜。</span></span><br><span class="who">○：</span><span class="sent">Das stimmt. Aber ich arbeite lieber mit einem Laptop. Also, ich glaube, der hier ist gut. Wo ist denn hier ein Verkäufer? Ah, hallo, Entschuldigung, …?<span class="zh">没错。但我更喜欢用笔记本。嗯，我觉得这个不错。售货员在哪儿呢？啊，你好，请问……？</span></span><br></p><h4><span class='dot'></span>1.20 · Gespräch 2</h4><p class='otext'><span class="who">○：</span><span class="sent">Warum willst du denn noch in den Buchladen? Hast du keinen E-Book-Reader?<span class="zh">你为什么还要去书店？你没有电子书阅读器吗？</span></span><br><span class="who">●：</span><span class="sent">Nee, habe ich nicht. Ich weiß, E-Books sind praktischer als Bücher. Aber ich mag Bücher lieber.<span class="zh">没有。我知道电子书比纸书更实用，但我更喜欢纸书。</span></span><br><span class="who">○：</span><span class="sent">Hast du es denn schon mal ausprobiert? Ich hab‘ seit einem Jahr einen E-Book-Reader und find‘ ihn super.<span class="zh">你试过吗？我用电子书阅读器一年了，觉得特别好。</span></span><br><span class="who">●：</span><span class="sent">Aber viele E-Books sind doch auch nicht billiger als Bücher.<span class="zh">但很多电子书也不比纸书便宜啊。</span></span><br><span class="who">○：</span><span class="sent">Das stimmt, neue Bücher nicht. Aber es gibt viel kostenlos oder ganz billig. Und nachts lesen ist viel angenehmer. Man braucht keine Lampe und stört niemanden.<span class="zh">没错，新书不是。但有很多免费或很便宜的。而且晚上看书舒服多了。不用开灯，也不会打扰别人。</span></span><br><span class="who">●：</span><span class="sent">Hmm, vielleicht probiere ich es mal aus. Kannst du mir deinen E-Book-Reader mal leihen? Dann …<span class="zh">嗯，也许我试试。你能把你的阅读器借我用用吗？然后……</span></span><br></p><h4><span class='dot'></span>1.21 · Gespräch 3</h4><p class='otext'><span class="who">○：</span><span class="sent">Was wünschst du dir eigentlich zum Geburtstag?<span class="zh">你生日到底想要什么？</span></span><br><span class="who">●：</span><span class="sent">Vielleicht eine Uhr. Meine gefällt mir nicht mehr.<span class="zh">也许一块手表吧。我的这块我不喜欢了。</span></span><br><span class="who">○：</span><span class="sent">Aber dann eine Smartwatch, oder? Die kann viel mehr als eine Uhr.<span class="zh">那就买智能手表吧？它可比普通手表功能多多了。</span></span><br><span class="who">●：</span><span class="sent">Du meinst beim Sport und so?<span class="zh">你是说运动的时候之类的？</span></span><br><span class="who">○：</span><span class="sent">Nein, nicht nur. Da bekommst du Nachrichten und hast auch andere Apps drauf. Das ist fast wie ein Tablet, nur viel, viel kleiner.<span class="zh">不，不只是。能收消息，还有其他应用。简直像个平板，只是小得多得多。</span></span><br><span class="who">●：</span><span class="sent">Sind Smartwatches nicht superteuer?<span class="zh">智能手表不是超级贵吗？</span></span><br><span class="who">○：</span><span class="sent">Nein, die sind nicht unbedingt teurer. Komm, wir schauen mal im Internet nach. Vielleicht gefällt dir da was …<span class="zh">不，不一定更贵。来，我们上网看看。也许你会喜欢上哪款……</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>der Bildschirm, -e</b> 屏幕　· <b>der Verkäufer, –</b> 售货员　· <b>ausprobieren</b> 试一试　· <b>leihen</b> 借（给/入）　· <b>unbedingt</b> 一定、务必（此处：nicht unbedingt teurer 不一定更贵）</p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 5a · Was passt zusammen? Ordnen Sie zu. 把句子配完整（课本 S. 30）</div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">1. Die Smartwatch ist so groß ______</div>
+          <div class="opts"><button data-val="A">A wie ein Tablet</button><button data-val="B">B als der Fernseher</button><button data-val="C">C wie die Uhr</button><button data-val="D">D als das Smartphone</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C wie die Uhr。</b><span class='basis'>原文依据（课本语法框）：„Der Laptop ist (genau)so praktisch wie das Tablet.“ —— so … wie 表同级比较。</span> 解析：so groß 后面用 wie；智能手表和普通手表一样大。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">2. Das Handy ist älter ______</div>
+          <div class="opts"><button data-val="A">A wie ein Tablet</button><button data-val="B">B als der Fernseher</button><button data-val="C">C wie die Uhr</button><button data-val="D">D als das Smartphone</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D als das Smartphone。</b><span class='basis'>原文依据（课本语法框）：„Das Tablet ist praktischer als der Laptop.“ —— 比较级 + als。</span> 解析：älter 是比较级，后面用 als；老式手机比智能手机旧。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Ein E-Book-Reader ist nicht so teuer ______</div>
+          <div class="opts"><button data-val="A">A wie ein Tablet</button><button data-val="B">B als der Fernseher</button><button data-val="C">C wie die Uhr</button><button data-val="D">D als das Smartphone</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A wie ein Tablet。</b><span class='basis'>原文依据（课本语法框）：„Der Laptop ist nicht so leicht wie das Tablet.“</span> 解析：nicht so … wie 表「不如……那么」；阅读器没有平板贵。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Der Laptop ist kleiner ______</div>
+          <div class="opts"><button data-val="A">A wie ein Tablet</button><button data-val="B">B als der Fernseher</button><button data-val="C">C wie die Uhr</button><button data-val="D">D als das Smartphone</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B als der Fernseher。</b><span class='basis'>原文依据（课本语法框）：„Das Tablet ist praktischer als der Laptop.“</span> 解析：kleiner 是比较级，用 als；笔记本比电视机小。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">👀 练习 5b 参考句（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>A Der Laptop ist größer als das Tablet. B Die Smartwatch ist so teuer wie das Smartphone. C Das Buch ist dicker als das E-Book. D Das Computerspiel ist billiger als die VR-Brille.</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 30 · 练习 4c · 音频 1.22</span>
+      <h3 class="ctitle">Ergänzen Sie das Gespräch. 补全对话（比较级填空）</h3>
+      <p class="csub">课本 4c 是填空式练习：用词池里的比较级形式补全对话，再听音频 1.22 核对。按原题呈现，不改选择题；答案折叠在下面。词池照课本原样：lieber | besser | praktischer | größer | billiger | mehr | leichter。</p>
+      <div class="task"><b>练习 4c · Ergänzen Sie das Gespräch. Hören Sie dann zur Kontrolle.（补全对话，然后听录音核对。）</b></div>
+      <p style='margin-top:10px'><b>1.22 · Gespräch zur Kontrolle</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-22_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p class="otext">○ Kauf doch ein Tablet. Das ist viel (1) ______ als ein Laptop. Und (2) ______ ist es auch.<br>● Findest du? Auf dem Laptop kann man aber (3) ______ schreiben und der Bildschirm ist (4) ______.<br>○ Aber ein Laptop kostet (5) ______ als ein Tablet. Tablets sind (6) ______ als Laptops.<br>● Das stimmt. Aber ich arbeite (7) ______ mit einem Laptop.</p>
+      <button class="detail-toggle" type="button">👀 练习 4c 参考答案（据听力原文 · 点开看）</button>
+      <div class="detail"><p>1 leichter · 2 praktischer · 3 besser · 4 größer · 5 mehr · 6 billiger · 7 lieber</p><p>依据：音频 1.22 原文与 Transkript 一致（„Das ist viel leichter als ein Laptop. Und praktischer ist es auch. … ich arbeite lieber mit einem Laptop.“）。</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 31 · 音频 1.23</span>
+      <h3 class="ctitle">Gut gesagt: Beim Sprechen Zeit gewinnen 说话时争取时间</h3>
+      <p class="csub">三句课本原句示范：想不起词的时候，用 „wie sagt man gleich?“、„warte mal“、„ein Dings“ 先把话接下去。这是朗读示范（Aussprache），没有标准答案题，听原版录音跟读即可。</p>
+      <div class="task"><b>Gut gesagt · Hören Sie die Beispiele und sprechen Sie nach.（听示例并跟读。）</b></div>
+      <p style='margin-top:10px'><b>1.23 · Beispiele</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-23_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">📄 原文（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="sent">Er macht lieber Fotos von Tieren als von – ähm …, wie sagt man gleich? – Landschaften.<span class="zh">他更喜欢拍动物，而不是——嗯……那个词怎么说来着？——风景。</span></span><span class="sent">Für das Projekt haben sie – warte mal – eine, eine Umfrage gemacht.<span class="zh">为了这个项目他们——等一下——做了一项，嗯，调查。</span></span><span class="sent">Sie entwickeln gerade, ein, ein Dings, für das Smartphone. Wie heißt das?<span class="zh">他们正在开发一个，一个，那个东西，给智能手机用的。那个叫什么来着？</span></span></p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 32 · 练习 8a · 音频 1.24</span>
+      <h3 class="ctitle">Im Restaurant: Zuerst ein Foto! 在餐馆：先拍张照！</h3>
+      <p class="csub">练习 8a 先听对话猜：两个人在哪里？问题出在哪里？听完做下面的题，再展开原文核对。</p>
+      <div class="task"><b>练习 8a · Hören Sie das Gespräch. Wo sind die Personen? Was ist das Problem?（听对话：他们在哪里？问题是什么？）</b></div>
+      <p style='margin-top:10px'><b>1.24 · Gespräch im Restaurant</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-24_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8a · Hören Sie das Gespräch. 听对话答题</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Wo sind die Personen? 这两个人身在哪里？</div>
+          <div class="opts"><button data-val="A">A in einem Restaurant</button><button data-val="B">B in einem Kino</button><button data-val="C">C in einem Café am Bahnhof</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A in einem Restaurant。</b><span class='basis'>原文依据：服务员上菜 „So, hier ist einmal das Schnitzel mit Pommes und Salat.“</span> 解析：有服务员上正餐（炸肉排、意面），是餐馆。官方答案 8a：Die Personen sind in einem Restaurant。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Was ist das Problem? 问题出在哪里？</div>
+          <div class="opts"><button data-val="A">A Der Mann möchte das Essen fotografieren und sein Foto posten, die Frau findet das nicht gut.</button><button data-val="B">B Die Frau hat keinen Hunger mehr.</button><button data-val="C">C Das Essen ist zu kalt.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A。</b><span class='basis'>原文依据：„Ach, jetzt leg doch das Handy weg. Ich habe Hunger und will jetzt essen.“</span> 解析：男方（Konsti）一直拍照、发帖，女方饿了想吃饭。官方答案 8a 与此一致。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">△ Kellner：</span><span class="sent">So, hier ist einmal das Schnitzel mit Pommes und Salat.<span class="zh">好的，这是您点的炸肉排配薯条和沙拉。</span></span><br><span class="who">●：</span><span class="sent">Ja, das ist für mich – danke.<span class="zh">嗯，这是我的——谢谢。</span></span><br><span class="who">△ Kellner：</span><span class="sent">Und die Spaghetti mit Lachs für Sie.<span class="zh">这是您的三文鱼意面。</span></span><br><span class="who">○ Konsti：</span><span class="sent">Vielen Dank. Hm, das sieht ja lecker aus. Guten Appetit!<span class="zh">非常感谢。嗯，看起来真好吃。祝胃口好！</span></span><br><span class="who">●：</span><span class="sent">Ja, ich habe echt Hunger! Guten Appetit.<span class="zh">是啊，我真的饿了！祝胃口好。</span></span><br><span class="who">○ Konsti：</span><span class="sent">Ach, Moment. Warte mal kurz, noch nicht essen, ich mache noch ein Foto von deinem Schnitzel.<span class="zh">啊，等一下。先别吃，我还要给你的炸肉排拍张照。</span></span><br><span class="who">●：</span><span class="sent">Ach, jetzt leg doch das Handy weg. Ich habe Hunger und will jetzt essen.<span class="zh">哎，把手机放下吧。我饿了，现在想吃饭。</span></span><br><span class="who">○ Konsti：</span><span class="sent">Nur ganz kurz, das sieht so lecker aus!<span class="zh">就一下下，看起来太好吃了！</span></span><br><span class="who">●：</span><span class="sent">So, können wir jetzt essen?<span class="zh">好了，我们现在能吃了吗？</span></span><br><span class="who">○ Konsti：</span><span class="sent">Ja, fang ruhig an, ich poste das nur noch schnell.<span class="zh">好，你先吃，我赶紧把照片发出去。</span></span><br><span class="who">●：</span><span class="sent">Oh Mann, Konsti, das nervt echt! Willst du hier mit mir essen oder deinen Freunden Fotos schicken? Glaubst du wirklich, dass die das interessant finden?<span class="zh">天哪，Konsti，真烦人！你到底是想和我吃饭，还是给朋友发照片？你真的觉得他们会感兴趣吗？</span></span><br><span class="who">○ Konsti：</span><span class="sent">Ach, jetzt sei doch nicht so! Ich bin doch schon fertig. Also, guten Appetit.<span class="zh">哎，别这样嘛！我已经发完了。好了，祝胃口好。</span></span><br><span class="who">●：</span><span class="sent">N‘ Guten!<span class="zh">好，吃饭！</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>das Schnitzel, –</b> 炸肉排　· <b>der Lachs, -e</b> 三文鱼　· <b>Guten Appetit!</b> 祝胃口好！　· <b>das Handy weglegen</b> 把手机放下　· <b>Das nervt!</b> 真烦人！</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 33 · 练习 11 · 音频 1.25 / 1.26</span>
+      <h3 class="ctitle">Aussprache: b oder w? 发音：是 b 还是 w？</h3>
+      <p class="csub">练习 11a：听音频 1.25 读出的网址，在每组两个拼写里选对的一个（b/w 在德语里听起来很接近）。11b 是六个 w 问句，听音频 1.26 跟读核对。</p>
+      <div class="task"><b>练习 11a · Aussprache: b oder w? Welche Web-Adresse hören Sie? Kreuzen Sie an.（听网址，勾选对的拼写。）</b></div>
+      <p style='margin-top:10px'><b>1.25 · Web-Adressen</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-25_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.26 · Fragen zur Kontrolle</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-26_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 11a · Welche Web-Adresse hören Sie? 你听到的是哪个网址？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A balder.de</button><button data-val="B">B walder.de</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A balder.de。</b><span class='basis'>原文依据：音频 1.25 第 1 条读的是 balder.de（课本已标出这一条）。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A beiser.at</button><button data-val="B">B weiser.at</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A beiser.at。</b><span class='basis'>原文依据：音频 1.25 第 2 条：beiser.at。官方答案 11a：2 beiser.at。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A benger.ch</button><button data-val="B">B wenger.ch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B wenger.ch。</b><span class='basis'>原文依据：音频 1.25 第 3 条：wenger.ch。官方答案 11a：3 wenger.ch。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A billner.ch</button><button data-val="B">B willner.ch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B willner.ch。</b><span class='basis'>原文依据：音频 1.25 第 4 条：willner.ch。官方答案 11a：4 willner.ch。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A balter.at</button><button data-val="B">B walter.at</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B walter.at。</b><span class='basis'>原文依据：音频 1.25 第 5 条：walter.at。官方答案 11a：5 walter.at。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A bachmann.de</button><button data-val="B">B wachmann.de</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A bachmann.de。</b><span class='basis'>原文依据：音频 1.25 第 6 条：bachmann.de。官方答案 11a：6 bachmann.de。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">7. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A busch.de</button><button data-val="B">B wusch.de</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A busch.de。</b><span class='basis'>原文依据：音频 1.25 第 7 条：busch.de。官方答案 11a：7 busch.de。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">8. Welche Web-Adresse hören Sie?</div>
+          <div class="opts"><button data-val="A">A bock.at</button><button data-val="B">B wock.at</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B wock.at。</b><span class='basis'>原文依据：音频 1.25 第 8 条：wock.at。官方答案 11a：8 wock.at。</span> 解析：b 和 w 在德语里发音接近，听的时候注意词首是清脆的 b 还是带气的 w。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 练习 11b 原文（点开 · 跟读核对）</button>
+      <div class="detail"><p class='otext'><span class="sent">1. Wann willst du das Buch bezahlen?<span class="zh">你想什么时候付这本书的钱？</span></span><span class="sent">2. Wahrscheinlich will er wieder ein E-Book.<span class="zh">他大概又想要一本电子书。</span></span><span class="sent">3. Warum willst du den Blogbeitrag nicht lesen?<span class="zh">你为什么不想读这篇博文？</span></span><span class="sent">4. Wer braucht wie oft sein Handy?<span class="zh">谁多久需要用一次手机？</span></span><span class="sent">5. Wo bist du am Wochenende?<span class="zh">你周末在哪儿？</span></span><span class="sent">6. Warum hat Ben die Nachricht nicht beantwortet?<span class="zh">Ben 为什么没有回复这条消息？</span></span></p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 35 · 练习 13 · 音频 1.27</span>
+      <h3 class="ctitle">Nach dem Kinobesuch 看完电影之后</h3>
+      <p class="csub">练习 13a：听对话——两人看了 12b 里的哪部电影？什么地方两人都喜欢？13b：判断十一条评价句哪些是正面、哪些是负面（课本原列表照原样呈现）。</p>
+      <div class="task"><b>练习 13a · Nach dem Kinobesuch. Hören Sie das Gespräch. Welchen Film aus 12b haben die Personen gesehen? Was hat beiden gefallen?（听对话：他们看了哪部电影？两人共同喜欢什么？）</b></div>
+      <p style='margin-top:10px'><b>1.27 · Gespräch nach dem Kinobesuch</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-27_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 13a · Welchen Film haben die Personen gesehen? 他们看了哪部电影？</div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">1. Welchen Film aus 12b haben die Personen gesehen? 两个人在电影院看了 12b 中的哪部电影？</div>
+          <div class="opts"><button data-val="A">A Club der roten Bänder</button><button data-val="B">B Rückenwind von vorn</button><button data-val="C">C Der Junge muss an die frische Luft</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Der Junge muss an die frische Luft。</b><span class='basis'>原文依据：„vor allem der Junge hat wirklich toll gespielt“ + „Ich bin kein Fan von Autobiografien.“</span> 解析：谈的是一个男孩的童年自传片——正是 C。官方答案 13a：„Der Junge muss an die frische Luft“；beide fanden die Schauspieler sehr gut。</div>
+        </div>
+      </div><div class="quiz">
+        <div class="qhead">✏️ 练习 13b · Welche Formulierungen sind positiv, welche negativ? 哪些说法是正面、哪些是负面？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">„Ich finde, die Schauspieler waren super.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A positiv。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 正面（☺） 一栏。</span> 解析：褒义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">„… hat wirklich toll gespielt.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A positiv。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 正面（☺） 一栏。</span> 解析：褒义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">„Der Film ist ein bisschen langweilig.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B negativ。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 负面（☹） 一栏。</span> 解析：贬义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">„Die Geschichte war sehr interessant.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A positiv。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 正面（☺） 一栏。</span> 解析：褒义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">„Der Film war sehr lustig.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A positiv。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 正面（☺） 一栏。</span> 解析：褒义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">„Das Ende hat mir nicht so gut gefallen.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B negativ。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 负面（☹） 一栏。</span> 解析：贬义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">„Die Handlung ist nicht logisch.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B negativ。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 负面（☹） 一栏。</span> 解析：贬义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">„Die Filmmusik war sehr gut.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A positiv。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 正面（☺） 一栏。</span> 解析：褒义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">„Der Film hat mir überhaupt nicht gefallen.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B negativ。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 负面（☹） 一栏。</span> 解析：贬义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">„Ich finde, dass der Film sehr lang war.“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B negativ。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 负面（☹） 一栏。</span> 解析：贬义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">„Sehr spannend!“ – Ist die Formulierung positiv oder negativ? 这句评价是正面还是负面？</div>
+          <div class="opts"><button data-val="A">A positiv</button><button data-val="B">B negativ</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A positiv。</b><span class='basis'>原文依据：这句出自课本 13b 列表，也收录在 S. 37 kurz und klar 的 „einen Film kommentieren“ 正面（☺） 一栏。</span> 解析：褒义评价。官方 Lösungen 13b 与 S. 37 分栏一致。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">○：</span><span class="sent">Und, wie hat dir der Film gefallen?<span class="zh">怎么样，你觉得这部电影如何？</span></span><br><span class="who">●：</span><span class="sent">Sehr gut! Ich finde, die Schauspieler waren super.<span class="zh">非常好！我觉得演员们太棒了。</span></span><br><span class="who">○：</span><span class="sent">Ja, vor allem der Junge hat wirklich toll gespielt. Aber ich fand den Film auch ein bisschen langweilig.<span class="zh">是啊，尤其是那个男孩演得真的很好。但我觉得电影也有点无聊。</span></span><br><span class="who">●：</span><span class="sent">Langweilig? Echt??? Nein, das finde ich gar nicht. Ich finde die Geschichte sehr interessant. Ich kann mir richtig gut vorstellen, wie die Kindheit damals war. Und der Film war lustig, ich habe viel gelacht! Aber er war auch sehr traurig. Solche Filme mag ich gern.<span class="zh">无聊？真的吗？？？不，我完全不这么觉得。我觉得故事很有意思。我能很好地想象当时的童年是什么样子。而且电影很有趣，我笑了很多！但也很悲伤。我喜欢这样的电影。</span></span><br><span class="who">○：</span><span class="sent">Ja, du hast schon recht, schlecht war der Film nicht. Aber ich finde es einfach nicht so gut, dass der Film nur um das Leben von einer Person geht. Ich bin kein Fan von Autobiografien.<span class="zh">是，你说得对，电影不差。但我就是不太喜欢电影只围绕一个人的生活。我不是自传片的粉丝。</span></span><br><span class="who">●：</span><span class="sent">Ach, du hast doch immer irgendwas zu meckern.<span class="zh">哎，你总是有的挑。</span></span><br><span class="who">○：</span><span class="sent">Ja, ja, ich weiß! Aber die Schauspieler waren wirklich toll! Sollen wir noch etwas trinken gehen?<span class="zh">是是，我知道！但演员们真的很棒！我们再去喝点什么吧？</span></span><br><span class="who">●：</span><span class="sent">Ja, gerne, komm.<span class="zh">好啊，走吧。</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>der Schauspieler, –</b> 男演员　· <b>die Autobiografie, -n</b> 自传　· <b>die Kindheit</b> 童年　· <b>meckern</b> 挑剔、抱怨　· <b>langweilig</b> 无聊的</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 43 · Plattform 1 · 练习 8b · 音频 1.28</span>
+      <h3 class="ctitle">„Kino aktuell“ 电台节目《电影新闻》</h3>
+      <p class="csub">Plattform 1 的电台节目：主持人介绍电影之国德国——每年多少部电影、柏林电影节金熊奖、巴贝尔斯贝格制片厂、慕尼黑的电影大学。Lesen04 的竞答题（练习 8a）就用这段录音核对答案。</p>
+      <div class="task"><b>练习 8b · Hören Sie die Radiosendung und kontrollieren Sie Ihre Antworten in 8a.（听电台节目，核对 8a 的答案。）</b></div>
+      <p style='margin-top:10px'><b>1.28 · Radiosendung „Kino aktuell“</b></p><audio class="orig" controls preload="metadata" src="audio/Kap03_Audio_1-28_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="sent">Hallo und herzlich willkommen zu unserer Sendung „Kino aktuell“.<span class="zh">大家好，欢迎收听我们的节目《电影新闻》。</span></span><span class="sent">Ich beginne heute mit ein paar Informationen zum Filmland Deutschland.<span class="zh">今天我先介绍一些关于电影之国德国的信息。</span></span><span class="sent">Jedes Jahr kommen sicher fünf bis zehn populäre deutsche Filme in die Kinos. Aber insgesamt gibt es viel mehr deutsche Filme, nämlich 250 pro Jahr.<span class="zh">每年肯定有五到十部受欢迎的德国电影上映。但德国电影总数多得多，每年有 250 部。</span></span><span class="sent">28 Millionen Kinobesucher in Deutschland sehen deutsche Filme.<span class="zh">德国有 2800 万电影观众观看德国电影。</span></span><span class="sent">Sehen Sie auch gern deutsche oder internationale Filme? Dann ist das Programm auf einem Filmfestival, zum Beispiel der Berlinale, für Sie interessant.<span class="zh">您也喜欢看德国或国际电影吗？那么电影节的节目，比如柏林电影节，会让您感兴趣。</span></span><span class="sent">Der beste Film gewinnt dort den Goldenen Bären. Oder Sie recherchieren: Welcher Film hat die Lola gewonnen? Die Lola ist ein anderer deutscher Filmpreis.<span class="zh">最佳影片在那里赢得金熊奖。或者您可以查一查：哪部电影赢得了洛拉奖？洛拉是另一个德国电影奖。</span></span><span class="sent">Viele Filme kommen aus den Filmstudios Babelsberg bei Berlin. Die gibt es schon seit 1912, also schon über ein Jahrhundert lang.<span class="zh">许多电影来自柏林附近的巴贝尔斯贝格制片厂。它自 1912 年就存在，已有超过一个世纪。</span></span><span class="sent">In München gibt es die Bavaria-Filmstudios und eine bekannte Universität, die Hochschule für Fernsehen und Film.<span class="zh">慕尼黑有巴伐利亚制片厂和一所著名的大学——电视与电影大学。</span></span><span class="sent">Kennen Sie zum Beispiel Wim Wenders? Der Regisseur hat hier studiert, ebenso wie viele andere bekannte Schauspieler und Regisseure.<span class="zh">您认识比如维姆·文德斯吗？这位导演曾在这里学习，许多其他著名演员和导演也是。</span></span><span class="sent">Aber jetzt zu den Filmstarts: Doris Dörrie hat wieder …<span class="zh">但现在来看新上映的电影：多丽丝·多里厄又……（原文到此为节目预告，本页收录到此）</span></span></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>die Radiosendung, -en</b> 电台节目　· <b>der Kinobesucher, –</b> 电影观众　· <b>der Goldene Bär</b> 金熊奖　· <b>das Filmstudio, -s</b> 制片厂　· <b>die Hochschule für Fernsehen und Film</b> 电视与电影大学（慕尼黑）</p></div>
+    </article>
+    </div>
+  </section>
+
+  <div class="endcard">
+    <h3>本章小结</h3>
+    <p>学完自检：四组阅读能不看翻译读下来吗？十一段听力能不看原文听懂大意吗？比较级与最高级（billiger / am billigsten）、als 与 wie 的区别、dass 从句的动词位置，能自己各说一个例句吗？<br>下一章（Kapitel 4 „Große und kleine Gefühle“）</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="l1">Netzwerk neu A2 · 第 3 章 Lesen &amp; Hören 精讲</div>
+  <div class="l2">教材原文与官方答案 © Ernst Klett Sprachen GmbH；本页为课堂教学辅助材料，听力为出版社原版音频，阅读与总结页朗读为合成音频（已逐处标注）。<br>Margitta专研 · Netzwerk neu A2 互动精讲</div>
+</footer>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script></body></html>
