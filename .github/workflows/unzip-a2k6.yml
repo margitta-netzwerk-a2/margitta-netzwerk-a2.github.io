@@ -1,0 +1,30 @@
+name: Unzip A2 Kapitel 6
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip all four parts into repository root
+        run: |
+          ls -l a2k6-part*.zip
+          unzip -o a2k6-part1.zip
+          unzip -o a2k6-part2.zip
+          unzip -o a2k6-part3.zip
+          unzip -o a2k6-part4.zip
+          rm a2k6-part1.zip a2k6-part2.zip a2k6-part3.zip a2k6-part4.zip
+          ls -ld netzwerk-a2-kapitel6
+      - name: Commit extracted Kapitel 6 files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Unzip A2 Kapitel 6" || echo "Nothing to commit"
+          git push
