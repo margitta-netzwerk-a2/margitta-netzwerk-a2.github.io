@@ -1,0 +1,2143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netzwerk neu A2 · 第 6 章 Lesen &amp; Hören 精讲 | Margitta专研</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a2">A2</span></span>
+    <span class="tag">第 6 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main>
+  <!-- ===== 章首 ===== -->
+  <section class="unit-head">
+    <div class="no">KAPITEL 6 · LESEN &amp; HÖREN</div>
+    <h1>Arbeitswelten</h1>
+    <div class="zh">工作世界 —— 谈工作日常 · 买火车票 · 打电话 · 职业梦想与节日</div>
+    <p>紧贴《Netzwerk neu A2》课本第 6 章（书 S. 64–79）：阅读原文逐字录自课本，逐句点译；听力使用<b>出版社原版音频</b>（1.52–1.63），原文默认折叠、做完题再看。阅读朗读为合成音频（已标注）：整篇朗读分常速、慢速两档，每句可点 🔊 逐句点读。每道题的答案都对照官方 Lösungen，并给出原文依据。S. 72 的 Netzwerk-WG 部分按惯例不收录；S. 74、S. 76 的 Plattform 棋盘与文字游戏为课堂活动，本页不收录（见阅读 06 下方说明）。</p>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>篇阅读原文</span></div>
+      <div class="stat"><b>12</b><span>段原版听力</span></div>
+      <div class="stat"><b>73</b><span>道互动小题</span></div>
+      <div class="stat"><b>3</b><span>档朗读语速</span></div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">本章精讲设计</h2>
+  <p class="sec-sub">从读懂、听懂，到自己开口读出来</p>
+  <section class="five">
+    <div class="f"><div class="thumb"><img src="assets/five-1.jpg" alt=""></div><div class="fbody"><h3><span class="num">01</span>原文精读</h3><p>阅读原文与课本逐字一致，保留页码、练习号；点任意一句，中文翻译立刻展开，读不懂的地方不跳过。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-2.jpg" alt=""></div><div class="fbody"><h3><span class="num">02</span>逐句对照</h3><p>每篇阅读、每段听力原文都做成「一句德语 + 一句中文」，先自己读、自己听，再点开核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-3.jpg" alt=""></div><div class="fbody"><h3><span class="num">03</span>整篇朗读 · 逐句点读</h3><p>阅读配合成朗读：整篇常速 / 慢速当听力材料练，每句可点 🔊 只听这一句。听力是原版录音，可用 0.75× 慢速播放。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-4.jpg" alt=""></div><div class="fbody"><h3><span class="num">04</span>原版听力</h3><p>第 6 章 12 段听力全部使用出版社原版 MP3（音频 1.52–1.63），不是合成音冒充原版。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-5.jpg" alt=""></div><div class="fbody"><h3><span class="num">05</span>互动做题 · 答案解析</h3><p>点选即判对错；每题展开「正确答案 + 原文依据 + 中文解析」，干扰项为什么错也讲清楚。</p></div></div>
+  </section>
+
+  <nav class="modnav" id="modnav">
+    <button class="on" data-go="lesen">📖 阅读精讲 Lesen</button>
+    <button data-go="kurzundklar">🧾 句式与语法 kurz und klar</button>
+    <button data-go="hoeren">🎧 听力精讲 Hören</button>
+  </nav>
+
+  <!-- ===== LESEN ===== -->
+  <section class="module" id="lesen">
+    <div class="mod-head">
+      <h2>Lesen · 阅读精讲</h2>
+      <p class="meta">共 <b>6 篇</b>阅读原文（课本 S. 64–79）。用法：先自己读一遍 → 点句子看中文 → 听整篇朗读（常速 / 慢速）或逐句点读跟读 → 做互动题 → 展开下方看重点词汇与句式。课本 S. 73 的全章句式与语法总结在阅读之后单独成节。已逐篇与本章听力原文（Transkript）核对：本章 6 篇阅读均为书面文本，<b>没有</b>对应的原版录音，故朗读全部使用合成音频并逐处标注。</p>
+    </div>
+    <div class="cards">
+
+
+    <!-- Lesen 01 -->
+    <article class="card" id="lesen01">
+      <span class="badge">课本 S. 64–65 · 练习 1</span>
+      <h3 class="ctitle">Sechs Nachrichten 短信六则</h3>
+      <p class="csub">建筑师 Ella 的一周（六幅图 SA–FR）与六条短信（Samuel 与 Ella 互发、朋友催 Samuel）。先看图、读短信，再做配对题。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s64-sa.jpg" alt="课本图 · SA · Ella auf der Baustelle"><figcaption>SA</figcaption></figure>
+        <figure><img src="assets/kb-s64-so.jpg" alt="课本图 · SO · Ella isst mit Freunden"><figcaption>SO</figcaption></figure>
+        <figure><img src="assets/kb-s64-mo.jpg" alt="课本图 · MO · Ella im Bad"><figcaption>MO</figcaption></figure>
+        <figure><img src="assets/kb-s65-di.jpg" alt="课本图 · DI · Ella kommt zu spät"><figcaption>DI</figcaption></figure>
+        <figure><img src="assets/kb-s65-mi.jpg" alt="课本图 · MI · Ella im Büro"><figcaption>MI</figcaption></figure>
+        <figure><img src="assets/kb-s65-fr.jpg" alt="课本图 · FR · Ella fährt Fahrrad"><figcaption>FR</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 64–65 练习 1 的六幅图：Ella 的一周（SA 工地 / SO 与朋友吃饭 / MO 浴室 / DI 深夜赶路 / MI 办公室 / FR 骑行）。</p>
+      <p class="otext"><span class="who">Nachricht 1 · Samuel：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann leider nicht kommen, muss noch korrigieren.<span class="zh">很抱歉来不了，我还得批改作业。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das muss heute fertig werden.<span class="zh">今天必须改完。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Euch einen schönen Abend!<span class="zh">祝你们晚上愉快！</span></span>
+      </p>
+      <p class="otext"><span class="who">Nachricht 2 · Ella：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist eine Baustelle! 😠<span class="zh">这可是个建筑工地！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hier klappt gar nichts.<span class="zh">这里什么都不顺。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Denke, dass ich am späten Nachmittag zu Hause bin.<span class="zh">估计傍晚才能到家。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bis dann!<span class="zh">到时候见！</span></span>
+      </p>
+      <p class="otext"><span class="who">Nachricht 3 · Ella：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bin schon auf der Rückfahrt.<span class="zh">我已经在回来的路上了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das neue Fahrrad ist super!<span class="zh">新自行车棒极了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Freu mich auf ein schönes Wochenende mit dir!<span class="zh">期待和你过个愉快的周末！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Habe keine Arbeit mit nach Hause genommen. 🙂<span class="zh">我没把工作带回家。</span></span>
+      </p>
+      <p class="otext"><span class="who">Nachricht 4 · an Samuel：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wann kommst du?<span class="zh">你什么时候来？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Beeil dich, wir warten.<span class="zh">快点，我们在等你。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dein Bier wird warm.<span class="zh">你的啤酒要变温了。</span></span>
+      </p>
+      <p class="otext"><span class="who">Nachricht 5 · Samuel：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Guten Morgen!<span class="zh">早上好！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bin heute bis 5 in der Schule.<span class="zh">我今天在学校待到 5 点。</span></span>
+      </p>
+      <p class="otext"><span class="who">Nachricht 6 · Ella：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie läuft's in Köln?<span class="zh">科隆那边怎么样？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kein Ärger mit den Schülern?<span class="zh">学生没给你添麻烦吧？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen01_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bin noch im Büro, viel Arbeit auf meiner Lieblingsbaustelle. 🙂<span class="zh">我还在办公室，我那“最爱的工地”上一堆活儿。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。Samuel 的短信用男声、Ella 的用女声。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 1b · Welche Nachricht passt zu welchem Bild? 哪条短信配哪幅图？（官方答案顺序 SA–FR：2-1-5-4-6-3）</div>
+        <div class="qitem" data-answer="2">
+          <div class="qstem">1. Samstag (SA) · Ella auf der Baustelle —— 哪条短信属于这幅图？</div>
+          <div class="opts"><button data-val="1">1</button><button data-val="2">2</button><button data-val="3">3</button><button data-val="4">4</button><button data-val="5">5</button><button data-val="6">6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：短信 2。</b><span class="basis">原文依据：短信 2 „Das ist eine Baustelle! Hier klappt gar nichts.“</span> 解析：Ella 是建筑师，周六还在工地上，短信里抱怨「什么都不顺」，和图上戴安全帽的工地画面正对应。</div>
+        </div>
+        <div class="qitem" data-answer="1">
+          <div class="qstem">2. Sonntag (SO) · Ella isst mit Freunden —— 哪条短信属于这幅图？</div>
+          <div class="opts"><button data-val="1">1</button><button data-val="2">2</button><button data-val="3">3</button><button data-val="4">4</button><button data-val="5">5</button><button data-val="6">6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：短信 1。</b><span class="basis">原文依据：短信 1 „Kann leider nicht kommen, muss noch korrigieren.“</span> 解析：周日和朋友吃饭的是 Ella，但发短信缺席的是 Samuel（老师，要批改作业 korrigieren）——图是聚餐，短信是「来不了」的那条。</div>
+        </div>
+        <div class="qitem" data-answer="5">
+          <div class="qstem">3. Montag (MO) · Ella im Bad —— 哪条短信属于这幅图？</div>
+          <div class="opts"><button data-val="1">1</button><button data-val="2">2</button><button data-val="3">3</button><button data-val="4">4</button><button data-val="5">5</button><button data-val="6">6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：短信 5。</b><span class="basis">原文依据：短信 5 „Guten Morgen! Bin heute bis 5 in der Schule.“</span> 解析：周一清晨的浴室场景配的是 Samuel 的晨间短信：„Guten Morgen!“（早上好）+ Schule（学校）都是老师 Samuel 的标志。</div>
+        </div>
+        <div class="qitem" data-answer="4">
+          <div class="qstem">4. Dienstag (DI) · Ella kommt zu spät in die Bar —— 哪条短信属于这幅图？</div>
+          <div class="opts"><button data-val="1">1</button><button data-val="2">2</button><button data-val="3">3</button><button data-val="4">4</button><button data-val="5">5</button><button data-val="6">6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：短信 4。</b><span class="basis">原文依据：短信 4 „Wann kommst du? Beeil dich, wir warten. Dein Bier wird warm.“</span> 解析：图上是 Ella 迟到去酒吧，而这条短信是朋友们发给 Samuel 的催促（„Dein Bier wird warm.“）——六幅图画的是 Ella 的一周，六条短信里却混着 Samuel 与朋友的消息，配对时先分清每条短信的发送者。</div>
+        </div>
+        <div class="qitem" data-answer="6">
+          <div class="qstem">5. Mittwoch (MI) · Ella im Büro —— 哪条短信属于这幅图？</div>
+          <div class="opts"><button data-val="1">1</button><button data-val="2">2</button><button data-val="3">3</button><button data-val="4">4</button><button data-val="5">5</button><button data-val="6">6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：短信 6。</b><span class="basis">原文依据：短信 6 „Bin noch im Büro, viel Arbeit auf meiner Lieblingsbaustelle.“</span> 解析：„im Büro“（在办公室）与图完全对应；„Lieblingsbaustelle“（最爱的工地）是反话——她其实在办公室加班。</div>
+        </div>
+        <div class="qitem" data-answer="3">
+          <div class="qstem">6. Freitag (FR) · Ella fährt Fahrrad —— 哪条短信属于这幅图？</div>
+          <div class="opts"><button data-val="1">1</button><button data-val="2">2</button><button data-val="3">3</button><button data-val="4">4</button><button data-val="5">5</button><button data-val="6">6</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：短信 3。</b><span class="basis">原文依据：短信 3 „Bin schon auf der Rückfahrt. Das neue Fahrrad ist super!“</span> 解析：„Fahrrad“（自行车）一词直接点题；这条短信里她没把工作带回家，周末正式开始。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 1a 参考 · Ella 和 Samuel 分别做什么？（官方 Lösungen）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Ella ist Architektin.</b> Sie ist auf einer Baustelle und baut ein Haus. Sie isst mit Freunden, ist im Bad, kommt zu spät in die Bar, arbeitet am Computer im Büro und fährt Fahrrad.<br>
+        <b>Samuel ist Lehrer.</b> Er frühstückt, korrigiert (Hefte), unterrichtet, trinkt ein Bier in der Kneipe, macht eine Klassenfahrt nach Köln und schließt die Tür auf.<br>
+        解析：判断职业看标志词——Baustelle / Haus bauen → Architektin（建筑师）；korrigieren / unterrichten / Klassenfahrt → Lehrer（教师）。听力 1.52 里两人还会细谈各自喜欢和不喜欢的工作内容。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Baustelle, -n</td><td>名词（阴性）</td><td>建筑工地</td><td>Das ist eine Baustelle!</td></tr>
+          <tr><td class="de">klappen</td><td>动词</td><td>（事情）顺利、行得通</td><td>Hier klappt gar nichts.</td></tr>
+          <tr><td class="de">korrigieren</td><td>动词</td><td>批改（作业）</td><td>muss noch korrigieren</td></tr>
+          <tr><td class="de">die Rückfahrt, -en</td><td>名词（阴性）</td><td>返程</td><td>Bin schon auf der Rückfahrt.</td></tr>
+          <tr><td class="de">sich beeilen</td><td>反身动词</td><td>赶快、抓紧</td><td>Beeil dich, wir warten.</td></tr>
+          <tr><td class="de">der Ärger</td><td>名词（阳性）</td><td>麻烦、烦恼</td><td>Kein Ärger mit den Schülern?</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式</h4>
+        <div class="pat"><div class="pde">Ich muss noch …</div><div class="pzh">我还得……（替换词：korrigieren / arbeiten / lernen）　例句：Ich muss noch korrigieren.</div></div>
+        <div class="pat"><div class="pde">Ich freue mich auf …</div><div class="pzh">我期待……（sich freuen auf + 四格）　例句：Freu mich auf ein schönes Wochenende mit dir!</div></div>
+        <div class="pat"><div class="pde">Wie läuft's bei dir / in …?</div><div class="pzh">……怎么样？（口语问候）　例句：Wie läuft's in Köln?</div></div>
+      </div>
+    </article>
+
+
+    <!-- Lesen 02 -->
+    <article class="card" id="lesen02">
+      <span class="badge">课本 S. 67 · 练习 5a / 5c</span>
+      <h3 class="ctitle">Was ist los in Wiesbaden? 威斯巴登有什么活动？</h3>
+      <p class="csub">四则广告（A–D）：音乐会、餐厅、健身房、戏剧。David 和 Andreas 出差到 Wiesbaden，晚上想找点节目。</p>
+      <p class="otext"><span class="who">Anzeige A：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Musikerin kommt mit einer tollen Band und mit einem neuen Album.<span class="zh">这位女歌手将带着一支出色的乐队和一张新专辑前来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Erleben Sie eine große Sängerin mit ihren neuen Liedern.<span class="zh">来现场感受这位大牌女歌手的新歌吧。</span></span>
+      </p>
+      <p class="otext"><span class="who">Anzeige B · Trattoria Callas：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie suchen ein elegantes Restaurant für einen schönen Abend?<span class="zh">您在找一家优雅的餐厅，度过一个美好的夜晚吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann sind Sie bei uns genau richtig.<span class="zh">那您来我们这儿就对了。</span></span>
+      </p>
+      <p class="otext"><span class="who">Anzeige C · Fit plus：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein modernes Studio wartet mit günstigen Preisen auf Sie!<span class="zh">一家现代化健身房以优惠价格等您光临！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auch Tagesgäste sind willkommen.<span class="zh">也欢迎单日体验的客人。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Machen Sie sich fit für den Frühling.<span class="zh">让自己健健康康地迎接春天。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Professionelle Trainer/innen erwarten Sie!<span class="zh">专业教练团队恭候您！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Täglich geöffnet, auch an Feiertagen.<span class="zh">每天营业，节假日也不例外。</span></span>
+      </p>
+      <p class="otext"><span class="who">Anzeige D · r(h)eintheater：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein bekannter Klassiker mit einem aktuellen Thema kommt auf die Bühne!<span class="zh">一部题材紧跟现实的著名经典剧作即将登台！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das r(h)eintheater lädt zu einem schönen Abend ein.<span class="zh">莱茵剧院邀您共度一个美好的夜晚。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>20:00 Uhr, Tickets 17 Euro, Ermäßigung für Schüler und Studenten.<span class="zh">20:00 开演，票价 17 欧元，学生可享优惠。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5a · Welches Angebot passt zu welchem Thema? 哪条广告属于哪个主题？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Essen und Trinken 吃喝 —— 哪条广告？</div>
+          <div class="opts"><button data-val="A">A Namika-Konzert</button><button data-val="B">B Trattoria Callas</button><button data-val="C">C Fit plus</button><button data-val="D">D Theaterstück</button><button data-val="E">E kein Angebot</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Trattoria Callas。</b><span class="basis">原文依据：„Sie suchen ein elegantes Restaurant für einen schönen Abend?“</span> 解析：Restaurant（餐厅）就是吃喝类；地址在 Luisenplatz 45。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Sport 运动 —— 哪条广告？</div>
+          <div class="opts"><button data-val="A">A Namika-Konzert</button><button data-val="B">B Trattoria Callas</button><button data-val="C">C Fit plus</button><button data-val="D">D Theaterstück</button><button data-val="E">E kein Angebot</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Fit plus。</b><span class="basis">原文依据：„Machen Sie sich fit für den Frühling. Professionelle Trainer/innen erwarten Sie!“</span> 解析：Studio + Trainer（教练）= 健身房，运动类。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">3. Theater 戏剧 —— 哪条广告？</div>
+          <div class="opts"><button data-val="A">A Namika-Konzert</button><button data-val="B">B Trattoria Callas</button><button data-val="C">C Fit plus</button><button data-val="D">D Theaterstück</button><button data-val="E">E kein Angebot</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D Theaterstück。</b><span class="basis">原文依据：„Ein bekannter Klassiker … kommt auf die Bühne!“</span> 解析：Bühne（舞台）、Klassiker（经典剧作）都是戏剧标志词；剧目是 Dürrenmatt 的 „Der Besuch der alten Dame“。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">4. Museum 博物馆 —— 哪条广告？</div>
+          <div class="opts"><button data-val="A">A Namika-Konzert</button><button data-val="B">B Trattoria Callas</button><button data-val="C">C Fit plus</button><button data-val="D">D Theaterstück</button><button data-val="E">E kein Angebot</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E kein Angebot（没有对应广告）。</b><span class="basis">原文依据：四条广告分别是音乐会（A）、餐厅（B）、健身（C）、戏剧（D），没有一条是博物馆。</span> 解析：这是课本特意设的「无对应项」——听力 1.55 里 David 提到的 Ausstellung（展览）开放时间是 10–17 点，但那不是本页的广告，别混淆。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Konzert 音乐会 —— 哪条广告？</div>
+          <div class="opts"><button data-val="A">A Namika-Konzert</button><button data-val="B">B Trattoria Callas</button><button data-val="C">C Fit plus</button><button data-val="D">D Theaterstück</button><button data-val="E">E kein Angebot</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Namika-Konzert。</b><span class="basis">原文依据：„Die Musikerin kommt mit einer tollen Band und mit einem neuen Album.“</span> 解析：Musikerin（女音乐人）、Band（乐队）、Album（专辑）——音乐会无疑。</div>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5c · Adjektive nach dem unbestimmten Artikel 不定冠词后的形容词词尾（课本原题）</div>
+        <p class="csub" style="margin-top:10px">课本原题（S. 67）：Ergänzen Sie die Sätze mit den Adjektiven aus 5a. 用 5a 广告里的形容词补全句子（注意词尾）。先自己填横线，再点开核对。</p>
+        <p class="otext" style="line-height:2.2">
+          1. Das ist ein <span class="uline"></span> Klassiker mit einem <span class="uline"></span> Thema. Das ist eine <span class="uline"></span> Sängerin. Das sind <span class="uline"></span> Trainer.<br>
+          2. Ich suche einen <span class="uline"></span> Abend in einem <span class="uline"></span> Restaurant. Ich möchte eine <span class="uline"></span> Sängerin hören. Ich möchte ein <span class="uline"></span> Thema diskutieren.<br>
+          3. Nach einem <span class="uline"></span> Abend möchte ich in einem <span class="uline"></span> Restaurant essen. Mit einer <span class="uline"></span> Sängerin wird der Abend toll. Das ist ein Studio mit <span class="uline"></span> Preisen.
+        </p>
+        <button class="detail-toggle">👀 看答案与解析（官方 Lösungen 5c）</button>
+        <div class="detail">
+          <p style="line-height:1.95">
+          <b>1.</b> ein <b>bekannter</b> Klassiker（阳性主格 -er）· einem <b>modernen</b> Studio（中性三格 -en）· eine <b>große</b> Sängerin（阴性主格 -e）· <b>professionelle</b> Trainer（复数主格 -e）<br>
+          <b>2.</b> einen <b>schönen</b> Abend（阳性四格 -en）· einem <b>eleganten</b> Restaurant（中性三格 -en）· eine <b>große</b> Sängerin（阴性四格 -e）· ein <b>aktuelles</b> Thema（中性四格 -es）<br>
+          <b>3.</b> einem <b>schönen</b> Abend（阳性三格 -en）· einem <b>aktuellen</b> Restaurant（中性三格 -en）· einer <b>tollen</b> Sängerin（阴性三格 -en）· <b>günstigen</b> Preisen（复数三格 -en）<br>
+          规律总结见下方 kurz und klar 板块的形容词变格表：主格看冠词定词尾，三格一律 -en。</p>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">elegant</td><td>形容词</td><td>优雅的</td><td>ein elegantes Restaurant</td></tr>
+          <tr><td class="de">genau richtig sein</td><td>短语</td><td>正合适、来对地方</td><td>Dann sind Sie bei uns genau richtig.</td></tr>
+          <tr><td class="de">der Tagesgast, -gäste</td><td>名词（阳性）</td><td>单日客人</td><td>Auch Tagesgäste sind willkommen.</td></tr>
+          <tr><td class="de">günstig</td><td>形容词</td><td>价格优惠的</td><td>mit günstigen Preisen</td></tr>
+          <tr><td class="de">die Ermäßigung, -en</td><td>名词（阴性）</td><td>优惠、折扣</td><td>Ermäßigung für Schüler und Studenten</td></tr>
+          <tr><td class="de">die Bühne, -n</td><td>名词（阴性）</td><td>舞台</td><td>kommt auf die Bühne</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式</h4>
+        <div class="pat"><div class="pde">Sie suchen ein/eine …? Dann sind Sie bei uns genau richtig.</div><div class="pzh">您在找……？那您来我们这儿就对了。（广告万能句式）</div></div>
+        <div class="pat"><div class="pde">… lädt zu einem schönen Abend ein.</div><div class="pzh">……邀您共度一个美好的夜晚。（einladen zu）</div></div>
+      </div>
+    </article>
+
+
+    <!-- Lesen 03 -->
+    <article class="card" id="lesen03">
+      <span class="badge">课本 S. 68 · 练习 7</span>
+      <h3 class="ctitle">Traumberuf? Beruflich noch mal neu anfangen 梦想职业？职业上重新开始</h3>
+      <p class="csub">系列报道 „Neuer Job, neues Glück?“ 的两个真实例子：翻译改行开无包装商店，心脏外科主任改行开长途卡车。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s68-marlies.jpg" alt="课本照片 · Marlies in ihrem Laden"><figcaption>Marlies Haunstein</figcaption></figure>
+        <figure><img src="assets/kb-s68-markus.jpg" alt="课本照片 · Markus mit seinem Lastwagen"><figcaption>Markus Studer</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 68 练习 7 两位主人公的照片。</p>
+      <p class="otext"><span class="who">Einleitung：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einen Jobwechsel nach einigen Jahren in einer Firma kennt fast jeder.<span class="zh">在一家公司工作几年后换工作，几乎人人都经历过。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber einige entscheiden sich für einen kompletten Neuanfang.<span class="zh">但有些人决定彻底重新开始。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zu Beginn unserer Serie „Neuer Job, neues Glück?“ stellen wir Ihnen heute zwei Beispiele vor.<span class="zh">在我们系列报道《新工作，新幸运？》的开篇，今天向您介绍两个例子。</span></span>
+      </p>
+      <p class="otext"><span class="who">Vom Büro zum eigenen Laden · Marlies Haunstein：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nach ihrem Englisch-Studium hat Marlies Haunstein fast 20 Jahre lang als Übersetzerin bei einer Firma gearbeitet.<span class="zh">Marlies Haunstein 英语专业毕业后，在一家公司当了近 20 年翻译。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann wurde sie arbeitslos und musste eine neue Arbeit finden.<span class="zh">后来她失业了，必须找一份新工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wollte schon lange etwas für die Umwelt machen und hat die Chance genutzt.<span class="zh">她早就想为环保做点事，于是抓住了这个机会。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mit einem Laden wird ihr Traum wahr.<span class="zh">有了一家自己的店，她的梦想成真了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dort verkauft sie nun Lebensmittel ohne Plastik, also ohne Verpackung.<span class="zh">她在店里卖无塑料、也就是无包装的食品。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie ist selbstständig und hat keinen Chef mehr, aber das finanzielle Risiko ist größer als früher.<span class="zh">她现在自己创业，没有老板了，但财务风险比以前大。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hat sie ihre Idee bereut?<span class="zh">她后悔过这个想法吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>„Nein, auf keinen Fall.<span class="zh">“不，一点也不。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich werde jetzt 45 und habe mein eigenes Geschäft mit vielen netten Kunden.<span class="zh">我快 45 岁了，有自己的店，还有很多很好的顾客。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das will ich bis zur Rente machen!“<span class="zh">这件事我想一直做到退休！”</span></span>
+      </p>
+      <p class="otext"><span class="who">Vom Operationssaal in den Lkw · Markus Studer：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Markus Studer hat in Zürich Medizin studiert und in der Schweiz und in den USA seine Ausbildung zum Herzchirurgen gemacht.<span class="zh">Markus Studer 在苏黎世学医，并在瑞士和美国完成了心脏外科医生的培训。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Später ist er Oberarzt und Leiter eines Herzzentrums geworden.<span class="zh">后来他成了主任医师，还担任一家心脏中心的负责人。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er wollte schon immer als Mediziner dann aufhören, wenn er am erfolgreichsten ist.<span class="zh">他一直想在自己作为医生最成功的时候停下来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Also hat Dr. Studer nach 25 Jahren als erfolgreicher Herzchirurg die weiße Arztkleidung gegen bequeme Klamotten getauscht.<span class="zh">于是，在做了 25 年成功的心脏外科医生后，Studer 博士脱下白大褂，换上了舒适的便装。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er ist Fernfahrer geworden, das wollte er schon als Kind.<span class="zh">他成了长途货车司机，这是他小时候就想做的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er bekommt in diesem Beruf wenig Gehalt, aber es war die richtige Entscheidung für ihn.<span class="zh">这份工作工资不高，但对他来说这是正确的决定。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er liebt die Freiheit auf der Straße und kommt mit seinem Lastwagen an sehr viele Orte.<span class="zh">他热爱公路上的自由，开着卡车能去到很多地方。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen03_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Später will Markus Studer noch Busfahrer werden.<span class="zh">以后 Markus Studer 还想当公交车司机。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。Marlies 的自述部分用女声。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 7a · Notieren Sie Informationen zu den beiden Personen. 把两人的信息记进表格（课本原题）</div>
+        <p class="csub" style="margin-top:10px">课本原题（S. 68）：Lesen Sie noch einmal und notieren Sie. 重读课文，把 Ausbildung（受过的教育/培训）和 Beruf früher / heute（以前 / 现在的职业）记下来，再点开核对。</p>
+        <p class="otext" style="line-height:2.2">
+          <b>Marlies Haunstein:</b> Ausbildung: <span class="uline"></span> · Beruf früher: <span class="uline"></span> · Beruf heute: <span class="uline"></span><br>
+          <b>Markus Studer:</b> Ausbildung: <span class="uline"></span> · Beruf früher: <span class="uline"></span> · Beruf heute: <span class="uline"></span>
+        </p>
+        <button class="detail-toggle">👀 看答案与解析（官方 Lösungen 7a）</button>
+        <div class="detail">
+          <p style="line-height:1.95">
+          <b>Marlies Haunstein:</b> Ausbildung: Englisch-Studium（英语专业）· Beruf früher: 20 Jahre Übersetzerin bei einer Firma（在一家公司当了 20 年翻译）· Beruf heute: selbständig, eigener Laden für Lebensmittel ohne Verpackung（自主创业，开无包装食品店）· 补充：Sie wurde arbeitslos. Sie wollte etwas für die Umwelt tun.（她失业了；她想为环保做点事。）<br>
+          <b>Markus Studer:</b> Ausbildung: Medizinstudium, Ausbildung zum Herzchirurgen（医学专业，心脏外科培训）· Beruf früher: 25 Jahre Oberarzt und Leiter eines Herzzentrums（25 年心脏中心主任医师兼负责人）· Beruf heute: Fernfahrer（长途货车司机）· 补充：Er wollte aufhören, wenn er am erfolgreichsten ist.（他想在最成功的时候停下来。）</p>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 理解自测 · Richtig oder falsch? 判断对错</div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">1. Marlies arbeitet heute in einem Büro bei einer Firma. Marlies 现在在一家公司的办公室工作。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Dann wurde sie arbeitslos … Sie ist selbstständig und hat keinen Chef mehr.“</span> 解析：她以前在 Firma 工作，现在失业后自己开店（selbstständig），不再在公司上班。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">2. Marlies verkauft in ihrem Laden Lebensmittel ohne Verpackung. Marlies 在店里卖无包装食品。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Dort verkauft sie nun Lebensmittel ohne Plastik, also ohne Verpackung.“</span> 解析：ohne Plastik = ohne Verpackung，原文同义复述。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">3. Marlies findet das finanzielle Risiko heute kleiner als früher. Marlies 觉得现在的财务风险比以前小。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„… aber das finanzielle Risiko ist größer als früher.“</span> 解析：原文是 größer（更大），题干说 kleiner，正好相反——比较级方向是高频陷阱。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">4. Markus war früher Oberarzt in einem Herzzentrum. Markus 以前是一家心脏中心的主任医师。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Später ist er Oberarzt und Leiter eines Herzzentrums geworden.“</span> 解析：Oberarzt（主任医师）+ Leiter（负责人），与题干一致。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">5. Markus verdient als Fernfahrer mehr als früher. Markus 当长途司机后挣得比以前多。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Er bekommt in diesem Beruf wenig Gehalt, aber es war die richtige Entscheidung für ihn.“</span> 解析：wenig Gehalt（工资少）——他图的不是钱，是 Freiheit（自由）。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">6. Markus möchte später noch Busfahrer werden. Markus 以后还想当公交车司机。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Später will Markus Studer noch Busfahrer werden.“</span> 解析：原文末句原话；注意 werden 的用法——„wird + 职业/状态“，见 kurz und klar 的 werden 语法。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">der Jobwechsel, –</td><td>名词（阳性）</td><td>换工作</td><td>Einen Jobwechsel … kennt fast jeder.</td></tr>
+          <tr><td class="de">arbeitslos werden</td><td>短语</td><td>失业</td><td>Dann wurde sie arbeitslos.</td></tr>
+          <tr><td class="de">die Verpackung, -en</td><td>名词（阴性）</td><td>包装</td><td>Lebensmittel ohne Verpackung</td></tr>
+          <tr><td class="de">selbstständig sein</td><td>短语</td><td>自主创业、自雇</td><td>Sie ist selbstständig.</td></tr>
+          <tr><td class="de">der Oberarzt, -ärzte</td><td>名词（阳性）</td><td>主任医师</td><td>Oberarzt und Leiter eines Herzzentrums</td></tr>
+          <tr><td class="de">der Fernfahrer, –</td><td>名词（阳性）</td><td>长途货车司机</td><td>Er ist Fernfahrer geworden.</td></tr>
+          <tr><td class="de">das Gehalt, -hälter</td><td>名词（中性）</td><td>工资、薪水</td><td>wenig Gehalt bekommen</td></tr>
+          <tr><td class="de">die Rente, -n</td><td>名词（阴性）</td><td>退休金；退休</td><td>bis zur Rente machen</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式</h4>
+        <div class="pat"><div class="pde">Nach ihrem/seinem …-Studium hat sie/er … gearbeitet.</div><div class="pzh">……专业毕业后，她/他做了……工作。</div></div>
+        <div class="pat"><div class="pde">Er/Sie ist … geworden.</div><div class="pzh">她/他成了……（werden 的完成时：ist … geworden）　例句：Er ist Fernfahrer geworden.</div></div>
+        <div class="pat"><div class="pde">Das will ich bis zur Rente machen!</div><div class="pzh">这件事我想一直做到退休！</div></div>
+      </div>
+    </article>
+
+
+    <!-- Lesen 04 -->
+    <article class="card" id="lesen04">
+      <span class="badge">课本 S. 70 · 练习 11</span>
+      <h3 class="ctitle">Erfolgreich telefonieren 成功打电话</h3>
+      <p class="csub">打重要电话紧张？这篇短文给出全套准备清单：环境、纸笔、留言、语气，一样都不能少。</p>
+      <figure class="kbfig"><img src="assets/kb-s70-telefon.jpg" alt="课本照片 · Frau telefoniert am Schreibtisch"><figcaption>Am Telefon arbeiten</figcaption></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 70 练习 11 的配图。</p>
+      <p class="otext"><span class="who">Erfolgreich telefonieren：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie kennen das sicher: Sie müssen telefonieren und sind nervös.<span class="zh">您肯定有过这种感觉：必须打电话，心里很紧张。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bereiten Sie sich gut vor, dann wird das Gespräch leichter.<span class="zh">提前做好准备，通话就会轻松得多。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zuerst einmal ist es wichtig, dass niemand Sie stört.<span class="zh">首先很重要的一点是：不要让任何人打扰您。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Machen Sie also am besten die Musik aus und Tür oder Fenster zu.<span class="zh">所以最好关掉音乐，关上门或窗。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So können Sie sich besser konzentrieren.<span class="zh">这样您能更好地集中注意力。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Schreiben Sie vorher Ihre Fragen und Themen auf ein Blatt Papier, dann vergessen Sie nichts.<span class="zh">提前把问题和要谈的主题写在一张纸上，就不会忘事了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gut ist es auch, wenn Sie Stift und Papier bereitlegen.<span class="zh">把笔和纸准备好，也很有帮助。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann können Sie wichtige Informationen sofort notieren und müssen nicht erst hektisch einen Stift suchen.<span class="zh">这样重要信息能马上记下来，不用慌慌张张地找笔。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn Sie auf den Anrufbeantworter sprechen, nennen Sie langsam und deutlich Ihre Nummer und sagen Sie, warum Sie anrufen.<span class="zh">如果您是在答录机上留言，要慢慢地、清楚地说出您的号码，并说明来电原因。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und beim Telefonat selbst?<span class="zh">那通话本身呢？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sprechen Sie am Telefon klar und deutlich.<span class="zh">打电话时要吐字清楚、声音清晰。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kontrollieren Sie Ihre Notizen.<span class="zh">检查一下您的记录。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und sehr wichtig: Lächeln Sie!<span class="zh">还有非常重要的一点：微笑！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen04_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man kann das Lächeln „hören“.<span class="zh">微笑是能“听”出来的。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen04_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen04_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 理解自测 · 纯自拟题（课本练习 11b 的要点已收进下方折叠区）</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Was sollte man VOR einem wichtigen Telefonat machen? 重要电话之前应该做什么？</div>
+          <div class="opts"><button data-val="A">A Musik anmachen und Fenster öffnen</button><button data-val="B">B Fragen und Themen auf ein Blatt Papier schreiben</button><button data-val="C">C Zuerst einen Stift suchen</button><button data-val="D">D Den Anrufbeantworter anrufen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据：„Schreiben Sie vorher Ihre Fragen und Themen auf ein Blatt Papier, dann vergessen Sie nichts.“</span> 解析：A 正好相反（„Machen Sie die Musik aus und Tür oder Fenster zu.“）；C 是文中要避免的慌乱找笔；D 是留言场景，不是准备步骤。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Warum soll man Stift und Papier bereitlegen? 为什么要备好纸笔？</div>
+          <div class="opts"><button data-val="A">A Damit das Gespräch länger dauert</button><button data-val="B">B Damit niemand stört</button><button data-val="C">C Damit man wichtige Informationen sofort notieren kann</button><button data-val="D">D Damit man lächeln kann</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C。</b><span class="basis">原文依据：„Dann können Sie wichtige Informationen sofort notieren …“</span> 解析：B 是另一条建议（关门关窗防打扰）的原因；D 微笑是为了声音听起来友好，不是纸笔的用途。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">3. Was soll man auf dem Anrufbeantworter sagen? 在答录机留言时应该说什么？</div>
+          <div class="opts"><button data-val="A">A Die Fragen und Themen</button><button data-val="B">B Nur den Namen</button><button data-val="C">C Warum man später noch einmal anruft</button><button data-val="D">D Langsam und deutlich die Nummer und den Grund für den Anruf</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D。</b><span class="basis">原文依据：„… nennen Sie langsam und deutlich Ihre Nummer und sagen Sie, warum Sie anrufen.“</span> 解析：号码 + 来电原因，缺一不可；B 只说名字不够。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Was kann man am Telefon „hören“? 电话里能“听”出什么？</div>
+          <div class="opts"><button data-val="A">A Das Lächeln</button><button data-val="B">B Die Notizen</button><button data-val="C">C Die Musik</button><button data-val="D">D Das Blatt Papier</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A。</b><span class="basis">原文依据：„Und sehr wichtig: Lächeln Sie! Man kann das Lächeln „hören“.“</span> 解析：全文最后一句的点睛之笔——微笑会让声音变友好。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 11b · Die Tipps im Text 课文里的小贴士（官方 Lösungen 汇总）</button>
+      <div class="detail">
+        <p style="line-height:1.95">课文给出的打电话贴士（官方答案汇总）：<b>sich gut vorbereiten</b>（提前做好准备）· <b>niemand darf stören</b>（不让任何人打扰）· <b>Musik ausmachen</b>（关掉音乐）· <b>Türen und Fenster zumachen</b>（关上门窗）· <b>Fragen und Themen vorher auf ein Blatt Papier schreiben</b>（把问题和主题提前写在纸上）· <b>Stift und Papier bereitlegen</b>（备好纸笔）· 在答录机留言时<b>langsam und deutlich Nummer, Namen und Grund nennen</b>（慢慢清楚地说出号码、姓名和原因）· 通话时 <b>klar und deutlich sprechen</b>（吐字清晰）· <b>Notizen kontrollieren</b>（检查记录）· <b>lächeln</b>（微笑）。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">sich vorbereiten</td><td>反身动词</td><td>做准备</td><td>Bereiten Sie sich gut vor.</td></tr>
+          <tr><td class="de">stören</td><td>动词</td><td>打扰</td><td>dass niemand Sie stört</td></tr>
+          <tr><td class="de">sich konzentrieren</td><td>反身动词</td><td>集中注意力</td><td>sich besser konzentrieren</td></tr>
+          <tr><td class="de">bereitlegen</td><td>动词（可分）</td><td>预先备好</td><td>Stift und Papier bereitlegen</td></tr>
+          <tr><td class="de">notieren</td><td>动词</td><td>记下、记录</td><td>Informationen sofort notieren</td></tr>
+          <tr><td class="de">der Anrufbeantworter, –</td><td>名词（阳性）</td><td>电话答录机</td><td>auf den Anrufbeantworter sprechen</td></tr>
+          <tr><td class="de">deutlich</td><td>形容词/副词</td><td>清楚地</td><td>klar und deutlich sprechen</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式</h4>
+        <div class="pat"><div class="pde">Bereiten Sie sich gut vor, dann wird das Gespräch leichter.</div><div class="pzh">提前准备好，通话就会更轻松。（dann 引导结果）</div></div>
+        <div class="pat"><div class="pde">Es ist wichtig, dass …</div><div class="pzh">重要的是……（dass 从句，动词在句末）　例句：Es ist wichtig, dass niemand Sie stört.</div></div>
+      </div>
+    </article>
+
+
+    <!-- Lesen 05 -->
+    <article class="card" id="lesen05">
+      <span class="badge">课本 S. 71 · 练习 13</span>
+      <h3 class="ctitle">Die moderne Arbeitswelt 现代工作世界</h3>
+      <p class="csub">导读 + 六个小节（A–F），讲工作世界正在发生的六大变化。先读小节，再给每节配标题。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s71-roboter1.jpg" alt="课本照片 · Arbeiter und Roboter in der Fabrik"><figcaption>Roboter in der Fabrik</figcaption></figure>
+        <figure><img src="assets/kb-s71-roboter2.jpg" alt="课本照片 · Roboterarm beim Schweißen"><figcaption>Roboterarm</figcaption></figure>
+        <figure><img src="assets/kb-s71-roboter3.jpg" alt="课本漫画 · Roboter im Büro"><figcaption>Roboter im Büro</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 71 练习 13 的三张配图（工厂机器人 / 焊接机械臂 / 办公室机器人漫画）。</p>
+      <p class="otext"><span class="who">Einleitung：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Arbeitswelt verändert sich schnell.<span class="zh">工作世界变化很快。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Manche Berufe braucht man nicht mehr und neue kommen dazu.<span class="zh">有些职业不再被需要，新的职业不断出现。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wissen wird schnell alt und neue Kompetenzen werden wichtiger.<span class="zh">知识很快过时，新的能力变得更重要。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im 20. Jahrhundert hat man lang bei einer Firma gearbeitet, im 21. Jahrhundert muss man häufig den Job wechseln.<span class="zh">20 世纪，人们在一家公司工作很久；21 世纪，人们必须频繁换工作。</span></span>
+      </p>
+      <p class="otext"><span class="who">Abschnitt A：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ein festes Büro gibt es nicht mehr.<span class="zh">固定的办公室不复存在了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Schon heute arbeiten viele Leute mobil mit ihrem Laptop oder Smartphone.<span class="zh">如今很多人已经用笔记本电脑或智能手机移动办公。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So sind sie für die Firmen immer erreichbar, auch am Wochenende und im Urlaub.<span class="zh">这样公司随时都能联系上他们，周末和假期也不例外。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da ist es wichtig, dass man nicht zu viel arbeitet und die Freizeit nicht vergisst.<span class="zh">因此很重要的一点是：不要工作过度，不要忘记休闲时间。</span></span>
+      </p>
+      <p class="otext"><span class="who">Abschnitt B：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Arbeit wird virtuell, das Team wird international.<span class="zh">工作变得虚拟化，团队变得国际化。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ohne Zusammenarbeit und Vernetzung funktioniert nichts mehr im Job.<span class="zh">没有协作和联网，工作中什么都运转不起来。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Video- und Telefonkonferenzen, Austausch von Dateien? Alles kein Problem mit dem Internet.<span class="zh">视频会议、电话会议、交换文件？有了互联网，一切都不是问题。</span></span>
+      </p>
+      <p class="otext"><span class="who">Abschnitt C：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Digitalisierung nimmt überall zu.<span class="zh">数字化无处不在地推进。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Viele Arbeitsplätze werden unnötig, weil Computer besser und schneller arbeiten.<span class="zh">很多岗位变得多余，因为电脑工作得更好、更快。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auch Roboter helfen den Menschen und werden immer wichtiger.<span class="zh">机器人也在帮助人类，而且越来越重要。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie arbeiten in Fabriken oder machen leichte Hausarbeit.<span class="zh">它们在工厂里工作，或者做些简单的家务。</span></span>
+      </p>
+      <p class="otext"><span class="who">Abschnitt D：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Betriebe machen oft nur befristete Verträge für Projekte und nicht für viele Jahre.<span class="zh">企业常常只为项目签定期合同，而不是签很多年。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Feste Arbeitsplätze werden selten.<span class="zh">固定岗位越来越少。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vielleicht bekommt in der Zukunft jeder ein Grundeinkommen, auch ohne Job.<span class="zh">也许将来每个人都能有一份基本收入，即使没有工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da bleibt mehr Zeit für kreative Tätigkeiten und für Familie, Freunde und die Freizeit.<span class="zh">这样就有更多时间从事创造性活动，陪伴家人、朋友，享受闲暇。</span></span>
+      </p>
+      <p class="otext"><span class="who">Abschnitt E：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Menschen werden älter, bleiben länger gesund und arbeiten länger.<span class="zh">人们寿命更长，健康的时间更久，工作年限也更长。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Arbeitsplätze und Arbeitszeiten müssen auch für ältere Menschen passen.<span class="zh">工作岗位和工作时间也必须适合年长者。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lebenslanges Lernen ist besonders wichtig, wenn man im Job erfolgreich bleiben will.<span class="zh">如果想在职场保持成功，终身学习尤为重要。</span></span>
+      </p>
+      <p class="otext"><span class="who">Abschnitt F：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Natürlich möchten viele eine Familie und Kinder haben und genauso arbeiten wie die Kollegen und Kolleginnen ohne Kinder.<span class="zh">当然，很多人想有家庭和孩子，同时想和没有孩子的同事一样工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen05_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Passende Arbeitszeiten und Kindergärten sind wichtig, weil dann auch Eltern problemlos arbeiten können.<span class="zh">合适的工作时间和幼儿园很重要，因为这样父母也能毫无问题地工作。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen05_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen05_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 13b · Welche Überschrift passt zu welchem Abschnitt? 哪条标题配哪个小节？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Abschnitt A —— 哪条标题最合适？</div>
+          <div class="opts"><button data-val="A">A Wann habe ich wirklich frei?</button><button data-val="B">B Internationale Zusammenarbeit</button><button data-val="C">C Das Arbeitsleben mit Maschinen</button><button data-val="D">D Geld mit und ohne Arbeit</button><button data-val="E">E Arbeiten im Alter</button><button data-val="F">F Arbeit und Familie</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A „Wann habe ich wirklich frei?“</b><span class="basis">原文依据：„So sind sie für die Firmen immer erreichbar, auch am Wochenende und im Urlaub. Da ist es wichtig, dass man … die Freizeit nicht vergisst.“</span> 解析：移动办公让人全天候待命——核心问题正是「什么时候才算真正下班」。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Abschnitt B —— 哪条标题最合适？</div>
+          <div class="opts"><button data-val="A">A Wann habe ich wirklich frei?</button><button data-val="B">B Internationale Zusammenarbeit</button><button data-val="C">C Das Arbeitsleben mit Maschinen</button><button data-val="D">D Geld mit und ohne Arbeit</button><button data-val="E">E Arbeiten im Alter</button><button data-val="F">F Arbeit und Familie</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B „Internationale Zusammenarbeit“。</b><span class="basis">原文依据：„Die Arbeit wird virtuell, das Team wird international.“</span> 解析：virtuell（虚拟）+ international（国际化团队）是本段的两个关键词。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Abschnitt C —— 哪条标题最合适？</div>
+          <div class="opts"><button data-val="A">A Wann habe ich wirklich frei?</button><button data-val="B">B Internationale Zusammenarbeit</button><button data-val="C">C Das Arbeitsleben mit Maschinen</button><button data-val="D">D Geld mit und ohne Arbeit</button><button data-val="E">E Arbeiten im Alter</button><button data-val="F">F Arbeit und Familie</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C „Das Arbeitsleben mit Maschinen“。</b><span class="basis">原文依据：„Auch Roboter helfen den Menschen … Sie arbeiten in Fabriken …“</span> 解析：Computer 和 Roboter 都是「机器」——本段讲数字化与机器人。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">4. Abschnitt D —— 哪条标题最合适？</div>
+          <div class="opts"><button data-val="A">A Wann habe ich wirklich frei?</button><button data-val="B">B Internationale Zusammenarbeit</button><button data-val="C">C Das Arbeitsleben mit Maschinen</button><button data-val="D">D Geld mit und ohne Arbeit</button><button data-val="E">E Arbeiten im Alter</button><button data-val="F">F Arbeit und Familie</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D „Geld mit und ohne Arbeit“。</b><span class="basis">原文依据：„Vielleicht bekommt in der Zukunft jeder ein Grundeinkommen, auch ohne Job.“</span> 解析：Grundeinkommen（基本收入）= 没有工作也有钱，正是标题的意思。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">5. Abschnitt E —— 哪条标题最合适？</div>
+          <div class="opts"><button data-val="A">A Wann habe ich wirklich frei?</button><button data-val="B">B Internationale Zusammenarbeit</button><button data-val="C">C Das Arbeitsleben mit Maschinen</button><button data-val="D">D Geld mit und ohne Arbeit</button><button data-val="E">E Arbeiten im Alter</button><button data-val="F">F Arbeit und Familie</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E „Arbeiten im Alter“。</b><span class="basis">原文依据：„Die Menschen werden älter … und arbeiten länger. … auch für ältere Menschen passen.“</span> 解析：älter / ältere Menschen 反复出现——老年与工作。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">6. Abschnitt F —— 哪条标题最合适？</div>
+          <div class="opts"><button data-val="A">A Wann habe ich wirklich frei?</button><button data-val="B">B Internationale Zusammenarbeit</button><button data-val="C">C Das Arbeitsleben mit Maschinen</button><button data-val="D">D Geld mit und ohne Arbeit</button><button data-val="E">E Arbeiten im Alter</button><button data-val="F">F Arbeit und Familie</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：F „Arbeit und Familie“。</b><span class="basis">原文依据：„… viele eine Familie und Kinder haben … Passende Arbeitszeiten und Kindergärten sind wichtig …“</span> 解析：Familie、Kinder、Kindergärten——工作与家庭的平衡。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">sich verändern</td><td>反身动词</td><td>发生变化</td><td>Die Arbeitswelt verändert sich schnell.</td></tr>
+          <tr><td class="de">erreichbar</td><td>形容词</td><td>能联系上的</td><td>immer erreichbar</td></tr>
+          <tr><td class="de">die Zusammenarbeit</td><td>名词（阴性）</td><td>协作、合作</td><td>Ohne Zusammenarbeit …</td></tr>
+          <tr><td class="de">die Vernetzung, -en</td><td>名词（阴性）</td><td>联网、互联</td><td>Zusammenarbeit und Vernetzung</td></tr>
+          <tr><td class="de">befristet</td><td>形容词</td><td>有期限的（合同）</td><td>befristete Verträge</td></tr>
+          <tr><td class="de">das Grundeinkommen, –</td><td>名词（中性）</td><td>基本收入</td><td>jeder ein Grundeinkommen</td></tr>
+          <tr><td class="de">lebenslanges Lernen</td><td>短语</td><td>终身学习</td><td>Lebenslanges Lernen ist besonders wichtig.</td></tr>
+          <tr><td class="de">der Kindergarten, -gärten</td><td>名词（阳性）</td><td>幼儿园</td><td>Arbeitszeiten und Kindergärten</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式</h4>
+        <div class="pat"><div class="pde">Ohne … funktioniert nichts mehr.</div><div class="pzh">没有……，什么都运转不起来。　例句：Ohne Zusammenarbeit und Vernetzung funktioniert nichts mehr im Job.</div></div>
+        <div class="pat"><div class="pde">Es ist wichtig, dass man …</div><div class="pzh">重要的是，人们要……（dass 从句）　例句：Da ist es wichtig, dass man nicht zu viel arbeitet.</div></div>
+      </div>
+    </article>
+
+
+    <!-- Lesen 06 -->
+    <article class="card" id="lesen06">
+      <span class="badge">课本 S. 78–79 · Plattform 练习 6</span>
+      <h3 class="ctitle">Feste in D-A-CH 德奥瑞的节日</h3>
+      <p class="csub">四个节日：圣诞节（邮件）、跨年夜（两段聊天）、巴塞尔狂欢节、复活节。先读懂每个节日怎么过，再做配对与判断。</p>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s78-weihnachten.jpg" alt="课本照片 · Weihnachtsessen mit der Familie"><figcaption>Weihnachten</figcaption></figure>
+        <figure><img src="assets/kb-s78-silvester.jpg" alt="课本照片 · Silvester mit Wunderkerzen"><figcaption>Silvester</figcaption></figure>
+        <figure><img src="assets/kb-s79-fasnacht.jpg" alt="课本照片 · Basler Fasnacht"><figcaption>Basler Fasnacht</figcaption></figure>
+        <figure><img src="assets/kb-s79-ostern.jpg" alt="课本照片 · Mädchen mit Osterkorb"><figcaption>Ostern</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 78–79 四个节日的配图。</p>
+      <p class="otext"><span class="who">Weihnachten · Corinna schreibt an Thorsten：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Lieber Thorsten,<span class="zh">亲爱的 Thorsten：</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Weihnachten ist vorbei und es war toll!<span class="zh">圣诞节过完了，特别棒！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich feiere immer mit meiner Familie (Eltern, Geschwister, Cousins …).<span class="zh">我总是和家人一起过（父母、兄弟姐妹、表亲……）。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am 24.12. schmücken wir morgens den Baum, am Abend essen wir zusammen und singen Weihnachtslieder.<span class="zh">12 月 24 日早上我们装饰圣诞树，晚上一起吃饭、唱圣诞歌。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann gibt es die Geschenke.<span class="zh">然后就是送礼物环节。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das haben wir auch dieses Jahr gemacht.<span class="zh">今年我们也是这样过的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>ABER dieses Jahr haben wir nicht stundenlang gekocht, wir haben einfach leckeren Kartoffelsalat gekauft und Würstchen dazu gegessen.<span class="zh">不过今年我们没有花几个小时做饭，而是简单地买了好吃的土豆沙拉，配香肠吃。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zum Nachtisch hatten wir Eis.<span class="zh">甜点我们吃了冰淇淋。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Abend war total entspannt.<span class="zh">那个晚上特别轻松惬意。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie war es denn bei dir?<span class="zh">你那边过得怎么样？</span></span>
+      </p>
+      <p class="otext"><span class="who">Silvester · Chat von Eva：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Stehe mit Freunden im Stadtpark.<span class="zh">我和朋友们在城市公园。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles bereit: Feuerwerk, Sekt, gute Laune.<span class="zh">一切就绪：烟花、起泡酒、好心情。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danach feiern wir bei Doro weiter – bis zum Morgen.<span class="zh">之后我们去 Doro 家继续庆祝——一直到天亮。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Prost Neujahr!<span class="zh">新年干杯！</span></span>
+      </p>
+      <p class="otext"><span class="who">Silvester · Chat von Annika：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gutes neues Jahr!<span class="zh">新年好！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wo seid ihr denn genau?<span class="zh">你们到底在哪儿？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir feiern gerade auf der Brücke.<span class="zh">我们正在桥上庆祝。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wollt ihr nicht noch kommen?<span class="zh">你们不过来吗？</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich liebe Silvester!<span class="zh">我太爱跨年夜了！</span></span>
+      </p>
+      <p class="otext"><span class="who">Basler Fasnacht：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Circa fünf Wochen vor Ostern beginnt die Fasnacht in Basel.<span class="zh">复活节前大约五周，巴塞尔狂欢节开始。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>An einem Montag um 4:00 Uhr morgens geht es los.<span class="zh">某个周一凌晨 4 点，活动拉开帷幕。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und am Donnerstag, auch um 4:00 Uhr morgens, ist alles vorbei.<span class="zh">到周四同样是凌晨 4 点，一切结束。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am besten finde ich den Anfang: Es ist noch ganz dunkel, alle Lichter in der Stadt gehen aus.<span class="zh">我最喜欢开头：天还全黑着，全城的灯都熄灭。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nur über 200 Laternen leuchten.<span class="zh">只有 200 多盏灯笼亮着。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist wunderschön!<span class="zh">那景象美极了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann beginnt der Fasnachtszug und die Menschen – alle verkleidet – tragen die Laternen durch die Stadt.<span class="zh">然后狂欢游行开始，人们——全都盛装打扮——提着灯笼穿过城市。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie spielen Musik mit Trommeln und Flöten.<span class="zh">他们用鼓和笛子演奏音乐。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist ein Fest! 🙂<span class="zh">这真是一个节日盛会！</span></span>
+      </p>
+      <p class="otext"><span class="who">Info · Fasnacht, Karneval oder Fasching?：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In der Schweiz, in Luxemburg und in den südlichen Teilen Deutschlands und Österreichs feiert man Fasnacht.<span class="zh">在瑞士、卢森堡以及德国和奥地利的南部地区，人们过 Fasnacht（狂欢节）。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Vor allem im Rheinland (in Köln oder Düsseldorf) feiert man Karneval.<span class="zh">尤其在莱茵兰地区（科隆、杜塞尔多夫）人们过 Karneval（狂欢节）。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>In Süddeutschland und Österreich feiert man Fasching.<span class="zh">在德国南部和奥地利，人们过 Fasching（狂欢节）。</span></span>
+      </p>
+      <p class="otext"><span class="who">Ostern：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ostern ist im Frühling, aber jedes Jahr an einem anderen Datum.<span class="zh">复活节在春天，但每年的日期不同。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Osterfest dauert vier Tage – von Karfreitag bis Ostermontag.<span class="zh">复活节假期持续四天——从耶稣受难日到复活节星期一。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man feiert Ostern am Ostersonntag, meistens mit der Familie.<span class="zh">人们在复活节星期日庆祝，大多和家人一起。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Viele gehen in die Kirche, man frühstückt lang und geht spazieren.<span class="zh">很多人去教堂，做一顿慢慢吃的早餐，然后去散步。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S36.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bei Kindern ist das Fest besonders beliebt.<span class="zh">这个节日特别受孩子欢迎。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_Lesen06_S37.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Osterhase kommt und versteckt (Schokoladen-)Eier und kleine Geschenke im Haus oder im Garten.<span class="zh">复活节兔子会来，把（巧克力）彩蛋和小礼物藏在房子里或花园里。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap06_Lesen06_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap06_Lesen06_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6d · Wie begrüßt man sich an diesen Tagen? 节日当天人们怎么问候？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Karneval 狂欢节 —— 人们怎么互相问候？</div>
+          <div class="opts"><button data-val="A">A Helau!</button><button data-val="B">B Frohe Ostern!</button><button data-val="C">C Frohe Weihnachten!</button><button data-val="D">D Guten Rutsch!</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A „Helau!“</b><span class="basis">原文依据：课本 S. 79 练习 6d 的官方配对：Karneval → Helau!</span> 解析：Helau 是莱茵兰狂欢节的经典欢呼口号。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Ostern 复活节 —— 人们怎么互相问候？</div>
+          <div class="opts"><button data-val="A">A Helau!</button><button data-val="B">B Frohe Ostern!</button><button data-val="C">C Frohe Weihnachten!</button><button data-val="D">D Guten Rutsch!</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B „Frohe Ostern!“</b><span class="basis">原文依据：练习 6d 官方配对：Ostern → Frohe Ostern!</span> 解析：froh（愉快的）+ 节日名（复数）是通用公式。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Weihnachten 圣诞节 —— 人们怎么互相问候？</div>
+          <div class="opts"><button data-val="A">A Helau!</button><button data-val="B">B Frohe Ostern!</button><button data-val="C">C Frohe Weihnachten!</button><button data-val="D">D Guten Rutsch!</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C „Frohe Weihnachten!“</b><span class="basis">原文依据：练习 6d 官方配对：Weihnachten → Frohe Weihnachten!</span> 解析：Weihnachten 本身就是复数形式，所以是 Frohe（不是 Frohes）。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">4. Silvester 跨年夜 —— 人们怎么互相问候？</div>
+          <div class="opts"><button data-val="A">A Helau!</button><button data-val="B">B Frohe Ostern!</button><button data-val="C">C Frohe Weihnachten!</button><button data-val="D">D Guten Rutsch!</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D „Guten Rutsch!“</b><span class="basis">原文依据：练习 6d 官方配对：Silvester → Guten Rutsch!（另有 Prost Neujahr! / Gutes neues Jahr!）</span> 解析：Guten Rutsch 字面是「滑得顺利」——祝对方顺利滑进新年。</div>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 理解自测 · Richtig oder falsch? 判断对错</div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">1. Corinna hat an Weihnachten stundenlang mit ihrer Familie gekocht. Corinna 圣诞节和家人一起做了几个小时的饭。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„ABER dieses Jahr haben wir nicht stundenlang gekocht, wir haben einfach leckeren Kartoffelsalat gekauft …“</span> 解析：大写 ABER 是转折信号——今年恰恰没做饭，买了土豆沙拉。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">2. Die Basler Fasnacht dauert von Montag 4 Uhr bis Donnerstag 4 Uhr. 巴塞尔狂欢节从周一凌晨 4 点持续到周四凌晨 4 点。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„An einem Montag um 4:00 Uhr morgens geht es los. Und am Donnerstag, auch um 4:00 Uhr morgens, ist alles vorbei.“</span> 解析：整整三天，起止都是凌晨 4 点。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">3. Am Anfang der Fasnacht leuchten alle Lichter in der Stadt. 狂欢节开始时全城灯火通明。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据：„Es ist noch ganz dunkel, alle Lichter in der Stadt gehen aus. Nur über 200 Laternen leuchten.“</span> 解析：恰恰相反——全城熄灯（Morgestraich 传统），只有 200 多盏灯笼亮着。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">4. Ostern ist jedes Jahr an einem anderen Datum. 复活节每年的日期都不同。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Ostern ist im Frühling, aber jedes Jahr an einem anderen Datum.“</span> 解析：原文原话；假期从 Karfreitag 到 Ostermontag 共四天。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">5. Der Osterhase versteckt Eier und kleine Geschenke für die Kinder. 复活节兔子为孩子们藏彩蛋和小礼物。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：„Der Osterhase kommt und versteckt (Schokoladen-)Eier und kleine Geschenke im Haus oder im Garten.“</span> 解析：藏在 Haus（房子）或 Garten（花园）里。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 6b · Informationen zu den Festen 节日信息卡（官方 Lösungen 汇总）</button>
+      <div class="detail">
+        <p style="line-height:1.95">
+        <b>Weihnachten（圣诞节）：</b>am 24.12. · Baum schmücken, zusammen essen, Weihnachtslieder singen, Geschenke machen · mit der Familie<br>
+        <b>Silvester（跨年夜）：</b>am 31.12. · in den Stadtpark / auf die Brücke gehen und das Feuerwerk anschauen, Sekt trinken, feiern bis zum Morgen · mit Freunden<br>
+        <b>Basler Fasnacht（巴塞尔狂欢节）：</b>ca. 5 Wochen vor Ostern, Montag 4 Uhr morgens bis Donnerstag 4 Uhr morgens · nur 200 Laternen leuchten, sonst alles dunkel · Fasnachtszug mit Verkleidung, Laternen und Musik<br>
+        <b>Ostern（复活节）：</b>im Frühling, jedes Jahr anderes Datum, Karfreitag bis Ostermontag · in die Kirche gehen, lange frühstücken, spazieren gehen · für Kinder Süßigkeiten, Eier und kleine Geschenke in Haus und Garten verstecken · mit der Familie</p>
+        <p style="margin-top:10px">说明：S. 74 的 Plattform 棋盘游戏（练习 1–2）与 S. 76 的文字游戏（练习 3–4）是课堂结对活动，没有阅读或听力文本，本页不收录；练习 5 的歌曲 „Alles, was zählt“ 在下方听力部分（音频 1.61）。S. 72 的 Netzwerk-WG（练习 14–16）按惯例整段不收录。</p>
+      </div>
+      <button class="detail-toggle">重点词汇 · 核心句式</button>
+      <div class="detail">
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">schmücken</td><td>动词</td><td>装饰</td><td>den Baum schmücken</td></tr>
+          <tr><td class="de">der Nachtisch, -e</td><td>名词（阳性）</td><td>饭后甜点</td><td>Zum Nachtisch hatten wir Eis.</td></tr>
+          <tr><td class="de">entspannt</td><td>形容词</td><td>轻松惬意的</td><td>Der Abend war total entspannt.</td></tr>
+          <tr><td class="de">das Feuerwerk, -e</td><td>名词（中性）</td><td>烟花</td><td>Feuerwerk, Sekt, gute Laune</td></tr>
+          <tr><td class="de">der Sekt, -e</td><td>名词（阳性）</td><td>起泡酒、香槟</td><td>Sekt trinken</td></tr>
+          <tr><td class="de">die Laterne, -n</td><td>名词（阴性）</td><td>灯笼</td><td>Nur über 200 Laternen leuchten.</td></tr>
+          <tr><td class="de">sich verkleiden</td><td>反身动词</td><td>盛装打扮、变装</td><td>alle verkleidet</td></tr>
+          <tr><td class="de">verstecken</td><td>动词</td><td>藏、躲藏</td><td>versteckt Eier und kleine Geschenke</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式</h4>
+        <div class="pat"><div class="pde">Ich feiere immer mit meiner Familie.</div><div class="pzh">我总是和家人一起过节。（feiern mit）</div></div>
+        <div class="pat"><div class="pde">Wie war es denn bei dir?</div><div class="pzh">你那边（过得）怎么样？（写信/聊天结尾问候句）</div></div>
+        <div class="pat"><div class="pde">Guten Rutsch! / Frohe Weihnachten! / Frohe Ostern!</div><div class="pzh">节日问候三件套：跨年夜说 Guten Rutsch，圣诞和复活节说 Frohe + 节日名。</div></div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+
+  <!-- ===== KURZ UND KLAR ===== -->
+  <section class="module" id="kurzundklar">
+    <div class="mod-head">
+      <h2>kurz und klar · 重点句式与语法总结</h2>
+      <p class="meta">课本 <b>S. 73</b> 的全章总结页 „kurz und klar: Redemittel und Grammatik“ —— 本章要会说的句式和三大语法点都在这里，内容逐项录自原页。带 🔊 的句子点开就能听、能跟读；含 „/“ 的句式有可替换变体，录音读第一个变体；纯片段（如 „… Euro.“）不配录音。本节朗读为<b>合成音频</b>（AI 配音，非原版录音）。</p>
+    </div>
+    <div class="cards">
+    <article class="card" id="kk">
+      <span class="badge">课本 S. 73 · kurz und klar</span>
+      <h3 class="ctitle">Redemittel und Grammatik 句式与语法</h3>
+
+      <h4><span class="dot"></span>Redemittel · Am Fahrkartenschalter 在售票窗口（Fahrgast 乘客）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wann fährt der nächste Zug nach …?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Eine Fahrkarte nach …, bitte.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt. / Morgen Mittag. / Am 12. vormittags.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einfach, bitte. / Hin und zurück.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Muss ich umsteigen?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wann komme ich in … an?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Zweite. / Zweite Klasse.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, am Gang/Fenster, bitte. / Bitte zwei Plätze nebeneinander.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, hier ist sie. / Nein.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was kostet die Fahrkarte nach …?</span>
+      </p>
+      <h4><span class="dot"></span>Redemittel · Am Fahrkartenschalter（Bahn-Mitarbeiter/in 铁路工作人员）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der nächste Zug fährt um … von Gleis …</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wann möchten Sie fahren?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Einfach oder hin und zurück?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ja, Sie müssen in … umsteigen. / Nein, der Zug fährt direkt nach …</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie kommen um … an. / Ankunft ist um …</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Möchten Sie erste oder zweite Klasse fahren?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Möchten Sie einen Platz reservieren? / Wo möchten Sie sitzen: Gang oder Fenster?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Haben Sie eine BahnCard?</span><br>
+          … Euro. / Das macht … Euro.
+      </p>
+      <h4><span class="dot"></span>Redemittel · Telefonieren 打电话（Anrufer/in 来电者）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann ich bitte mit Herrn/Frau … sprechen?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können Sie mich bitte mit Herrn/Frau … verbinden?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann ich eine Nachricht für Herrn/Frau … hinterlassen?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können Sie mir bitte die Durchwahl geben?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mit wem kann ich denn sprechen?</span>
+      </p>
+      <h4><span class="dot"></span>Redemittel · Telefonieren（Person in der Firma 公司接听者）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Herr/Frau … ist gerade nicht am Platz.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Herr/Frau … ist unterwegs / außer Haus.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Möchten Sie eine Nachricht hinterlassen?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können Sie später noch einmal anrufen?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kann Herr/Frau … Sie zurückrufen?</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Durchwahl ist …</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich gebe Ihnen die Nummer von …</span>
+      </p>
+
+      <h4><span class="dot"></span>Grammatik · Adjektive nach dem unbestimmten Artikel（不定冠词后的形容词变格）</h4>
+      <table class="vocab">
+        <tr><th></th><th>maskulin</th><th>neutral</th><th>feminin</th><th>Plural</th></tr>
+        <tr><td class="de">Nominativ</td><td>ein <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>schön<b>er</b> Abend</span></td><td>ein <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>aktuell<b>es</b> Thema</span></td><td>eine <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>groß<b>e</b> Sängerin</span></td><td><span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>günstig<b>e</b> Preise</span></td></tr>
+        <tr><td class="de">Akkusativ</td><td>einen <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S36.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>schön<b>en</b> Abend</span></td><td>ein aktuell<b>es</b> Thema</td><td>eine groß<b>e</b> Sängerin</td><td>günstig<b>e</b> Preise</td></tr>
+        <tr><td class="de">Dativ</td><td>einem <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S37.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>schön<b>en</b> Abend</span></td><td>einem <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S38.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>aktuell<b>en</b> Thema</span></td><td>einer <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S39.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>groß<b>en</b> Sängerin</span></td><td><span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S40.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>günstig<b>en</b> Preisen</span></td></tr>
+      </table>
+      <p>记忆口诀：主格阳性 -er、中性 -es、阴性与复数 -e；四格只有阳性变 -en，其余同主格；<b>三格一律 -en</b>。练习 5c（阅读 02）就是这张表的实战。</p>
+
+      <h4><span class="dot"></span>Grammatik · Adjektive nach mein-, kein- 等（物主/否定冠词后同理）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S41.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist ein/kein/sein schönes Restaurant.</span><br>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S42.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das sind die/keine/unsere günstigen Preise.</span>
+      </p>
+      <p>kein-、mein-、sein- 等 „ein 类词“ 后的形容词词尾与上表完全相同；定冠词 die 后的复数形容词用 -en（如 die günstigen Preise）。</p>
+
+      <h4><span class="dot"></span>Grammatik · werden 变格（现在时 / 过去时 / 完成时）</h4>
+      <table class="vocab">
+        <tr><th></th><th>Präsens</th><th>Präteritum</th><th>Perfekt</th></tr>
+        <tr><td class="de">ich</td><td>werde</td><td>wurde</td><td rowspan="6">ist … geworden<br><span style="font-size:13px;color:var(--sub)">（Sie ist selbstständig geworden.）</span></td></tr>
+        <tr><td class="de">du</td><td>wirst</td><td>wurdest</td></tr>
+        <tr><td class="de">er/sie/es</td><td>wird</td><td>wurde</td></tr>
+        <tr><td class="de">wir</td><td>werden</td><td>wurden</td></tr>
+        <tr><td class="de">ihr</td><td>werdet</td><td>wurdet</td></tr>
+        <tr><td class="de">sie/Sie</td><td>werden</td><td>wurden</td></tr>
+      </table>
+      <h4><span class="dot"></span>Grammatik · werden 的用法（Verwendung）</h4>
+      <p class="otext">
+          Berufe, Nationalität, Eigenschaften werden: <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S43.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er wird Fernfahrer.</span><br>
+          Zustandsänderung 状态变化: <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S44.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wird arbeitslos.</span><br>
+          Alter 年龄: <span class="sent"><button class="sentplay" data-src="audio/sent/Kap06_KuK_S45.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie wird 45 (Jahre alt).</span>
+      </p>
+      <p>werden + 名词/形容词 = 「成为、变得」：职业、国籍、性质、状态变化和年龄都用它。阅读 03 里 Marlies „wurde arbeitslos“（过去时）、Markus „ist Fernfahrer geworden“（完成时）都是活例子；练习 8 的原题答案收在紧接下方的折叠区。</p>
+      <button class="detail-toggle">练习 8 答案 · werden 变格与用法（官方 Lösungen，S. 69）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>8a 找规律：</b>Ich <b>werde</b> 45 Jahre alt. / Sie <b>wurde</b> arbeitslos. / Er ist Oberarzt <b>geworden</b>.<br>
+        <b>8b 补全：</b>2 Sie <b>werden</b> Ärzte. · 3 …, er <b>wird</b> krank. · 4 Ihr <b>werdet</b> immer besser. · 5 Er <b>wird</b> Onkel. · 6 Ich <b>werde</b> 30 Jahre alt.（第 1 句 „Es wird kälter.“ 是课本给出的示例。）</p>
+      </div>
+      <p class="audio-note">🔊 本节朗读为<b>合成音频</b>（AI 配音，非原版录音），标准女声；点句首 🔊 逐句点读。</p>
+    </article>
+    </div>
+  </section>
+
+
+  <!-- ===== HÖREN ===== -->
+  <section class="module" id="hoeren">
+    <div class="mod-head">
+      <h2>Hören · 听力精讲</h2>
+      <p class="meta">第 6 章共 <b>12 段听力（音频 1.52–1.63）</b>，全部使用<b>出版社原版 MP3</b>，不是合成音。做法：先听原版录音做题 → 再展开听力原文逐句核对。觉得快可用卡片里的 <b>0.75× 慢速</b>（仍是原版录音，只是放慢）。S. 72 的 Netzwerk-WG 是视频/听力练习（14–16），按惯例本页不收录 WG 部分。</p>
+    </div>
+    <div class="cards">
+
+
+    <!-- Hören 1 · 1.52 -->
+    <article class="card" id="hoeren01">
+      <span class="badge orig">🎧 原版音频 1.52 · 课本 S. 64–65 · 练习 2</span>
+      <h3 class="ctitle">Ella und Samuel erzählen von der Arbeit 两人聊工作</h3>
+      <p class="csub">Samuel 刚带班去科隆旅行回来，Ella 追问他；两人顺势聊起各自工作中喜欢和不喜欢的部分。</p>
+      <div class="task"><b>课本任务：</b>2a Hören Sie und ordnen Sie zu. Wer ist das, Ella oder Samuel?（听录音配对：每项是 Ella 还是 Samuel？）2b Was machen sie gern, was nicht gern?（他们喜欢 / 不喜欢做什么？答案见每题解析中的官方评价。）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-52_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 2a · Wer ist das: Ella oder Samuel? 这是谁？</div>
+        <div class="qitem" data-answer="S">
+          <div class="qstem">1. „Ich bin gern mit den Schülern unterwegs und mache am liebsten Projekte mit ihnen.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：S Samuel。</b><span class="basis">原文依据：„Ich bin ja gern mit den Schülern unterwegs … Am liebsten mache ich mit den Schülern Projekte.“</span> 解析：Schüler（学生）、Projekte 是老师 Samuel 的世界。练习 2b 官方评价：Projekte machen 是他喜欢做的事（+）。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">2. „Ich muss auf der Baustelle die Termine einhalten.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E Ella。</b><span class="basis">原文依据：„Ich muss da die Termine einhalten.“</span> 解析：Baustelle（工地）+ Termine einhalten（守工期）——建筑师 Ella。练习 2b：Termine einhalten 是她不喜欢做的事（−）。</div>
+        </div>
+        <div class="qitem" data-answer="S">
+          <div class="qstem">3. „Die Schule beginnt viel zu früh am Morgen.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：S Samuel。</b><span class="basis">原文依据：„Die Schule beginnt viel zu früh am Morgen. Um 8:00 Uhr sind die Schüler noch nicht wach.“</span> 解析：练习 2b：morgens früh beginnen 是 Samuel 不喜欢的事（−）。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">4. „Ich arbeite manchmal auch am Wochenende, das finde ich nicht schlimm.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E Ella。</b><span class="basis">原文依据：„Das passiert nicht oft, das finde ich überhaupt nicht schlimm.“（指周六加班）</span> 解析：练习 2b：viel am Wochenende arbeiten 是 Ella 喜欢/不介意的事（+）——她可以改天补休。</div>
+        </div>
+        <div class="qitem" data-answer="S">
+          <div class="qstem">5. „Dinge organisieren mache ich nicht gern.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：S Samuel。</b><span class="basis">原文依据：„Aber vorher muss man alles organisieren …“ — Ella 接话：„Ich weiß, das machst du nicht gern.“</span> 解析：练习 2b：Dinge organisieren 是 Samuel 不喜欢的事（−）。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">6. „Zu Behörden gehen und verhandeln macht mir Spaß.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E Ella。</b><span class="basis">原文依据：„Zu den Behörden gehen und verhandeln, das braucht Zeit und Geduld. Das macht mir eigentlich Spaß.“</span> 解析：练习 2b：zu Behörden gehen 是 Ella 喜欢的事（+）。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">7. „Andere kontrollieren mag ich nicht.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E Ella。</b><span class="basis">原文依据：„… ich mag es einfach nicht, wenn ich auf einer Baustelle die Arbeit von anderen kontrollieren muss.“</span> 解析：练习 2b：andere kontrollieren 是 Ella 不喜欢的事（−）。注意：这句出自 Ella 之口，别被 „Lehrer kontrollieren Schüler“ 的刻板印象带偏。</div>
+        </div>
+        <div class="qitem" data-answer="S">
+          <div class="qstem">8. „Die Schüler beraten macht mir Spaß.“</div>
+          <div class="opts"><button data-val="E">E Ella</button><button data-val="S">S Samuel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：S Samuel。</b><span class="basis">原文依据：„… sie arbeiten selbst und ich kann sie beraten.“</span> 解析：练习 2b：andere beraten 是 Samuel 喜欢的事（+）。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.52）· 逐句对照 · 重点表达</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">Ella：</span>
+          <span class="sent">Du hast ja noch gar nichts von der Fahrt nach Köln erzählt. Wie war's mit deiner Klasse?<span class="zh">你还没跟我讲去科隆那趟怎么样呢。你班上怎么样？</span></span>
+        </p>
+        <p class="otext"><span class="who">Samuel：</span>
+          <span class="sent">Es war anstrengend, aber gut.<span class="zh">挺累的，但挺好。</span></span>
+          <span class="sent">Ich bin ja gern mit den Schülern unterwegs, es ist so anders als in der Schule.<span class="zh">我喜欢带学生出门，和在学校里完全不一样。</span></span>
+          <span class="sent">Aber vorher muss man alles organisieren …<span class="zh">但事先得把一切都组织好……</span></span>
+        </p>
+        <p class="otext"><span class="who">Ella：</span>
+          <span class="sent">Ich weiß, das machst du nicht gern.<span class="zh">我知道，你不喜欢做这个。</span></span>
+          <span class="sent">Du bist lieber in der Klasse.<span class="zh">你更喜欢待在教室里。</span></span>
+        </p>
+        <p class="otext"><span class="who">Samuel：</span>
+          <span class="sent">In der Klasse und draußen.<span class="zh">在教室里和在户外都行。</span></span>
+          <span class="sent">Am liebsten mache ich mit den Schülern Projekte.<span class="zh">我最喜欢和学生一起做项目。</span></span>
+          <span class="sent">Das macht ihnen Spaß, sie arbeiten selbst und ich kann sie beraten.<span class="zh">他们觉得有意思，自己动手做，我可以给他们指导。</span></span>
+          <span class="sent">Da lernen sie auch am meisten.<span class="zh">那样他们学到的也最多。</span></span>
+          <span class="sent">Aber …<span class="zh">但是……</span></span>
+        </p>
+        <p class="otext"><span class="who">Ella：</span>
+          <span class="sent">Aber was?<span class="zh">但是什么？</span></span>
+        </p>
+        <p class="otext"><span class="who">Samuel：</span>
+          <span class="sent">Die Schule beginnt viel zu früh am Morgen.<span class="zh">学校早上开始得太早了。</span></span>
+          <span class="sent">Um 8:00 Uhr sind die Schüler noch nicht wach.<span class="zh">8 点的时候学生还没醒呢。</span></span>
+          <span class="sent">Das ist einfach blöd, für die Schüler und die Lehrer.<span class="zh">这真是糟糕，对学生和老师都一样。</span></span>
+          <span class="sent">Aber wenigstens muss ich meistens nicht am Wochenende arbeiten wie du.<span class="zh">但至少我通常不用像你一样周末加班。</span></span>
+        </p>
+        <p class="otext"><span class="who">Ella：</span>
+          <span class="sent">Na ja, der letzte Monat war schon stressig.<span class="zh">唉，上个月确实很忙乱。</span></span>
+          <span class="sent">Diese Baustelle ist einfach schwierig, aber das Haus muss in drei Monaten fertig sein.<span class="zh">这个工地确实很难搞，但房子必须三个月内完工。</span></span>
+          <span class="sent">Ich muss da die Termine einhalten.<span class="zh">我必须守住工期。</span></span>
+          <span class="sent">Das nervt manchmal, klar, aber es ist einfach so.<span class="zh">有时候确实烦，没错，但事情就是这样。</span></span>
+        </p>
+        <p class="otext"><span class="who">Samuel：</span>
+          <span class="sent">Letzten Samstag hast du den ganzen Tag gearbeitet.<span class="zh">上周六你工作了一整天。</span></span>
+          <span class="sent">Das finde ich immer schade.<span class="zh">我总觉得这很可惜。</span></span>
+        </p>
+        <p class="otext"><span class="who">Ella：</span>
+          <span class="sent">Das passiert nicht oft, das finde ich überhaupt nicht schlimm.<span class="zh">这种情况不常发生，我觉得完全没什么。</span></span>
+          <span class="sent">Ich kann ja dann an einem anderen Tag später beginnen oder ganz frei machen.<span class="zh">我可以在另一天晚点开始，或者干脆休一天。</span></span>
+        </p>
+        <p class="otext"><span class="who">Samuel：</span>
+          <span class="sent">Du schon, aber ich nicht.<span class="zh">你可以，我可不行。</span></span>
+          <span class="sent">Wir haben so wenig Zeit zusammen.<span class="zh">我们在一起的时间太少了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Ella：</span>
+          <span class="sent">Wenn dieses Haus fertig ist, dann wird es wieder besser.<span class="zh">等这栋房子完工，情况就会好起来。</span></span>
+          <span class="sent">Und wir haben den Urlaub.<span class="zh">而且我们还有假期。</span></span>
+          <span class="sent">Ich kann dieses Jahr drei Wochen am Stück freimachen und habe dann immer noch zwei Wochen in diesem Jahr.<span class="zh">我今年可以连休三周，之后今年还剩两周假。</span></span>
+          <span class="sent">Na ja, deine Ferien sind natürlich länger.<span class="zh">不过你的假期当然更长。</span></span>
+        </p>
+        <p class="otext"><span class="who">Samuel：</span>
+          <span class="sent">Ist ja schon gut.<span class="zh">好啦好啦。</span></span>
+          <span class="sent">Ich weiß ja, dass alle denken, wir Lehrer haben zu viel Urlaub und Ferien.<span class="zh">我知道大家都觉得我们老师假期太多。</span></span>
+        </p>
+        <p class="otext"><span class="who">Ella：</span>
+          <span class="sent">Egal, ich wollte dich nur ein bisschen ärgern.<span class="zh">算了，我只是想逗逗你。</span></span>
+          <span class="sent">Und ich mag meinen Job ja, aber ich mag es einfach nicht, wenn ich auf einer Baustelle die Arbeit von anderen kontrollieren muss.<span class="zh">我其实喜欢我的工作，但我就是不喜欢在工地上检查别人的工作。</span></span>
+          <span class="sent">Das ist mega stressig, da gibt es oft Probleme.<span class="zh">那压力特别大，经常出问题。</span></span>
+          <span class="sent">Zu den Behörden gehen und verhandeln, das braucht Zeit und Geduld.<span class="zh">去政府部门办事、谈判，这需要时间和耐心。</span></span>
+          <span class="sent">Das macht mir eigentlich Spaß.<span class="zh">这件事其实挺合我胃口的。</span></span>
+        </p>
+        <p class="otext"><span class="who">Samuel：</span>
+          <span class="sent">Du, sag mal, wann …<span class="zh">哎，我说，什么时候……（录音到此，转入下一段）</span></span>
+        </p>
+        <h4><span class="dot"></span>听力重点表达</h4><p>· <b>anstrengend</b> 累人的　· <b>beraten</b> 给……出主意、指导　· <b>Termine einhalten</b> 遵守期限/工期　· <b>die Behörde, -n</b> 政府机关　· <b>verhandeln</b> 谈判　· <b>Geduld</b> 耐心　· <b>am Stück</b> 连续地（drei Wochen am Stück 连休三周）　· <b>ärgern</b> 逗、惹（这里是开玩笑）</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 2 · 1.53 + 1.54 -->
+    <article class="card" id="hoeren02">
+      <span class="badge orig">🎧 原版音频 1.53 / 1.54 · 课本 S. 66 · 练习 3</span>
+      <h3 class="ctitle">Am Bahnhof 在火车站</h3>
+      <p class="csub">Andreas 忘了买票、手机又没电，两人临时改去窗口买票（1.53 商量 + 1.54 窗口对话）。</p>
+      <figure class="kbfig"><img src="assets/kb-s66-schalter.jpg" alt="课本照片 · Zwei Männer am Fahrkartenautomaten"><figcaption>Am Fahrkartenautomaten</figcaption></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 66 练习 3 的配图。</p>
+      <div class="task"><b>课本任务：</b>3a Wo sind David und Andreas und was machen sie?（两人在哪儿、做什么？答案在下方折叠区）3b Andreas schreibt eine Nachricht an Isa. Was fehlt?（Andreas 给 Isa 的短信缺哪些词？）3c Hören Sie noch einmal. Richtig oder falsch?（再听一遍，判断对错）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-53_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ 第一段（1.53）：两人在车站商量买票。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-54_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ 第二段（1.54）：在售票窗口买票。</p>
+      <button class="detail-toggle">练习 3a 答案 · 两人在哪儿、做什么？（官方 Lösungen）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Wo?</b> Am Bahnhof（在火车站）。<b>Was machen sie?</b> Eine Fahrkarte nach Wiesbaden kaufen und Sitzplätze reservieren（买去威斯巴登的车票并订座位）。解析：1.53 开头 David 就说 „Wir dürfen den Zug nach Wiesbaden nicht verpassen“；最后在窗口完成了买票 + 订座。</p>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 3b · Andreas schreibt eine Nachricht an Isa 给 Isa 的短信（课本原题）</div>
+        <p class="csub" style="margin-top:10px">课本原题（S. 66）：Ergänzen Sie die Nachricht. 听 1.53，把短信缺的词补上，再点开核对。</p>
+        <p class="otext" style="line-height:2.2">Isa, ich kann (1) <span class="uline"></span> leider nicht kommen. Ich muss mit David nach Wiesbaden (2) <span class="uline"></span>. Wichtige (3) <span class="uline"></span>! Ich komme (4) <span class="uline"></span> zurück und rufe dich an. Tut mir leid, Andreas</p>
+        <button class="detail-toggle">👀 看答案与解析（官方 Lösungen 3b）</button>
+        <div class="detail">
+          <p style="line-height:1.95"><b>(1) heute Abend</b>（今晚）· <b>(2) fahren</b>（去、前往）· <b>(3) Präsentation / Kunden / Firma</b>（演示报告 / 客户 / 公司——官方答案给的三个词，语境是出差见客户）· <b>(4) morgen</b>（明天）。录音依据：Andreas 自己说 „… dass ich heute Abend nicht da bin und erst morgen wieder nach Hause komme.“</p>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 3c · Richtig oder falsch? 判断对错</div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">1. Der nächste Zug fährt um 9:37 Uhr von Gleis 5. 下一班火车 9:37 从 5 站台发车。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据（1.54）：„Der nächste Zug fährt um 9:37 Uhr auf Gleis 5.“</span> 解析：时间和站台都对。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">2. Der Zug fährt direkt nach Wiesbaden, sie müssen nicht umsteigen. 火车直达威斯巴登，不用换乘。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据（1.54）：„Sie müssen in Mannheim umsteigen …“</span> 解析：官方订正：在 Mannheim（曼海姆）换乘。回程则在 Frankfurt（法兰克福）换乘，别混。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">3. Sie kommen um 11:33 Uhr in Wiesbaden an. 他们 11:33 到达威斯巴登。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据（1.54）：„… um 11:33 Uhr kommen Sie in Wiesbaden an.“</span> 解析：ankommen in + 地名 = 到达。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">4. Andreas hat eine BahnCard. Andreas 有铁路折扣卡。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据（1.54）：David: „Ich habe keine. Und du, Andreas?“ — Andreas: „Ich auch nicht.“</span> 解析：官方订正：两人都没有 BahnCard，所以票價是全价 204 欧元。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">5. David bezahlt die Fahrkarten. David 付车票钱。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据（1.54）：售票员问 „Zahlen Sie mit Kreditkarte?“，David 回答 „Ja, bitte.“ 并接过两人的票。</span> 解析：官方答案明确标注第 5 项为「David bezahlt」。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.53）· 逐句对照</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Wir dürfen den Zug nach Wiesbaden nicht verpassen, die Firma Berg ist ein wichtiger Kunde.<span class="zh">我们不能错过去威斯巴登的火车，Berg 公司是个重要客户。</span></span>
+          <span class="sent">Hast du die Fahrkarten gekauft?<span class="zh">你买火车票了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Puh, das habe ich komplett vergessen.<span class="zh">唉，我完全忘了。</span></span>
+          <span class="sent">Ich habe gestern nur an der Präsentation gearbeitet und nicht mehr an die Fahrkarten gedacht.<span class="zh">我昨天只顾着做演示报告，没想起来车票的事。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Du hast doch die App.<span class="zh">你不是有那个 App 吗。</span></span>
+          <span class="sent">Kauf schnell die Karten und reservier uns zwei Sitzplätze.<span class="zh">快买票，再给我们订两个座位。</span></span>
+          <span class="sent">Die Züge sind immer sehr voll.<span class="zh">火车总是很满。</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Mist, mein Akku ist fast leer.<span class="zh">糟糕，我手机快没电了。</span></span>
+          <span class="sent">Komm, wir kaufen sie am Automaten.<span class="zh">走吧，我们去售票机买。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Oje, bei den Automaten stehen aber viele Leute.<span class="zh">哎呀，自动售票机那儿排了好多人。</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Schau, am Schalter ist nichts los.<span class="zh">看，窗口那儿没人。</span></span>
+          <span class="sent">Und ich schreibe noch schnell Isa, dass ich heute Abend nicht da bin und erst morgen wieder nach Hause komme.<span class="zh">我再赶紧给 Isa 发条消息，说我今晚不在，明天才回家。</span></span>
+          <span class="sent">Ich habe es ihr heute Morgen nicht gesagt.<span class="zh">我今天早上没告诉她。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Hast du auch vergessen, wohin wir heute fahren?<span class="zh">你不会连我们今天去哪儿都忘了吧？</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Ich glaube, zur Firma Wiesbaden in Berg.<span class="zh">我觉得，是去威斯巴登的 Berg 公司。（注：他把公司名和地名说反了——公司叫 Berg，在 Wiesbaden。）</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Haha.<span class="zh">哈哈。</span></span>
+          <span class="sent">Oh, wir sind ja schon dran.<span class="zh">哦，已经轮到我们了。</span></span>
+        </p>
+        
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.54）· 逐句对照 · 重点表达</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Guten Morgen.<span class="zh">早上好。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Guten Morgen, zwei Fahrkarten nach Wiesbaden, bitte.<span class="zh">早上好，两张去威斯巴登的票。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Gerne. Wann möchten Sie fahren?<span class="zh">好的。您想什么时候出发？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Jetzt gleich, um halb 10.<span class="zh">马上，9 点半那班。（halb 10 = 9:30）</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Der nächste Zug fährt um 9:37 Uhr auf Gleis 5.<span class="zh">下一班火车 9:37 从 5 站台发车。</span></span>
+          <span class="sent">Einfach oder hin und zurück?<span class="zh">单程还是往返？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Hin und zurück, bitte.<span class="zh">往返，谢谢。</span></span>
+          <span class="sent">Fährt der Zug direkt oder müssen wir umsteigen?<span class="zh">这趟车直达吗，还是要换乘？</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Sie müssen in Mannheim umsteigen, um 11:33 Uhr kommen Sie in Wiesbaden an.<span class="zh">您需要在曼海姆换乘，11:33 到达威斯巴登。</span></span>
+          <span class="sent">Und wann möchten Sie zurückfahren?<span class="zh">您想什么时候返回？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Morgen, am besten so um neun.<span class="zh">明天，最好 9 点左右。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">9:02 Uhr? Ankunft in Stuttgart 11:08 Uhr, umsteigen in Frankfurt.<span class="zh">9:02？11:08 到达斯图加特，在法兰克福换乘。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Ja, das ist gut.<span class="zh">好，就这个。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Möchten Sie auch Plätze reservieren?<span class="zh">您要订座位吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Ja, bitte.<span class="zh">好的，麻烦了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Fahren Sie erste oder zweite Klasse?<span class="zh">您坐一等座还是二等座？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Zweite Klasse.<span class="zh">二等座。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Wo möchten Sie sitzen? Gang oder Fenster?<span class="zh">您想坐哪儿？过道还是靠窗？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Zwei Plätze nebeneinander, bitte.<span class="zh">两个挨着的座位。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Gut. Haben Sie beide eine BahnCard?<span class="zh">好的。你们两位有铁路折扣卡吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Ich habe keine. Und du, Andreas?<span class="zh">我没有。你呢，Andreas？</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Ich auch nicht.<span class="zh">我也没有。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Das macht dann 204 Euro für beide. Zahlen Sie mit Kreditkarte?<span class="zh">两人一共 204 欧元。您用信用卡付吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Ja, bitte.<span class="zh">是的。</span></span>
+        </p>
+        <p class="otext"><span class="who">Mitarbeiterin：</span>
+          <span class="sent">Hier sind Ihre Tickets … und der Beleg. Vielen Dank und eine gute Reise.<span class="zh">这是您的车票……还有小票。谢谢，祝您旅途愉快。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Danke. Auf Wiedersehen.<span class="zh">谢谢。再见。</span></span>
+          <span class="sent">Jetzt aber schnell zum Zug.<span class="zh">现在赶紧去赶火车。</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Kein Stress. Wir haben noch drei Minuten.<span class="zh">别慌。还有三分钟呢。</span></span>
+        </p>
+        <h4><span class="dot"></span>听力重点表达</h4><p>· <b>verpassen</b> 错过（车）　· <b>der Schalter, –</b> （售票）窗口　· <b>das Gleis, -e</b> 站台　· <b>umsteigen</b> 换乘　· <b>der Beleg, -e</b> 小票、凭证　· <b>halb 10</b> = 9:30（德语「半十」是九点半！）　· <b>Das macht … Euro.</b> 一共……欧元。</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 3 · 1.55 -->
+    <article class="card" id="hoeren03">
+      <span class="badge orig">🎧 原版音频 1.55 · 课本 S. 67 · 练习 5b</span>
+      <h3 class="ctitle">Was machen wir heute Abend? 今晚干什么？</h3>
+      <p class="csub">工作谈完了，David 和 Andreas 对着阅读 02 的四则广告商量晚上的节目——各有所好，争执不下。</p>
+      <div class="task"><b>课本任务：</b>5b Hören Sie das Gespräch. Zu welchen Angeboten aus 5a möchten David und Andreas gehen? Wofür entscheiden sie sich?（听对话：两人各想去 5a 里的哪个活动？最后决定去哪儿？）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-55_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5b · Wer möchte wohin? 谁想去哪儿？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Was möchte David am Abend lieber machen? David 晚上更想做什么？</div>
+          <div class="opts"><button data-val="A">A Sport machen</button><button data-val="B">B Ins Theater oder in eine Ausstellung gehen</button><button data-val="C">C Ins Konzert gehen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据：„Hier, r(h)eintheater Wiesbaden, Der Besuch der alten Dame.“ / „Wir können doch mal in eine Ausstellung gehen …“</span> 解析：戏剧和展览都是 David 提的；健身（A）和音乐会（C）是 Andreas 的提议，都被 David 否了（„Ich bin wirklich zu müde für Sport.“ / „Namika? Nee, die mag ich nicht.“）。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Was möchte Andreas lieber machen? Andreas 更想做什么？</div>
+          <div class="opts"><button data-val="A">A Ins Theater gehen</button><button data-val="B">B Sport machen oder ins Konzert gehen</button><button data-val="C">C Nur im Hotel bleiben</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据：„Wir können doch ein bisschen Sport machen.“ / „Hm, dann eher ein Konzert.“</span> 解析：Andreas 对戏剧明确拒绝：„Aber heute Abend ins Theater? Nee, David, also wirklich nicht.“</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Was entscheiden sie am Ende zuerst? 两人最后先决定做什么？</div>
+          <div class="opts"><button data-val="A">A Sie gehen in einen Club.</button><button data-val="B">B Sie gehen erst mal essen.</button><button data-val="C">C Sie gehen ins Fitness-Studio.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据：„Na gut, gehen wir erst mal essen. … Und dann gehen wir in einen Club.“</span> 解析：顺序是先吃饭、再去夜店；健身房（C）始终没谈拢。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.55）· 逐句对照 · 重点表达</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">So, endlich Feierabend.<span class="zh">好了，终于下班了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Das ist doch gut gelaufen heute, oder?<span class="zh">今天进行得不错，对吧？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Ja, ich bin ziemlich zufrieden.<span class="zh">嗯，我挺满意的。</span></span>
+          <span class="sent">Und jetzt gehen wir erst mal zum Hotel.<span class="zh">现在我们先去酒店。</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Ja, find' ich gut.<span class="zh">好，我觉得行。</span></span>
+          <span class="sent">Aber schauen wir doch mal, was hier heute Abend so los ist.<span class="zh">不过我们先看看这儿今晚有什么活动吧。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Also, was ist los in Wiesbaden … Hier, r(h)eintheater Wiesbaden, Der Besuch der alten Dame.<span class="zh">看看威斯巴登有什么……这儿，莱茵剧院，《老妇还乡》。</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Hä? Was ist das?<span class="zh">啊？那是什么？</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Wie? Das kennst du nicht?<span class="zh">什么？你不知道？</span></span>
+          <span class="sent">Ein Theaterstück von Friedrich Dürrenmatt.<span class="zh">是 Friedrich Dürrenmatt 的一出戏。</span></span>
+          <span class="sent">Kennst du den etwa auch nicht?<span class="zh">你不会连他也不知道吧？</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Doch, den Namen hab' ich schon mal gehört.<span class="zh">不，名字我倒是听说过。</span></span>
+          <span class="sent">Aber heute Abend ins Theater? Nee, David, also wirklich nicht.<span class="zh">但今晚去看戏？不，David，真的不要。</span></span>
+          <span class="sent">Wir können doch ein bisschen Sport machen.<span class="zh">我们可以做点运动嘛。</span></span>
+          <span class="sent">Ich such' mal ein Fitness-Studio.<span class="zh">我找找健身房。</span></span>
+          <span class="sent">Hier, das sieht doch nicht schlecht aus: Fit plus, auch für Tagesgäste, und hier schreiben sie „professionelle Trainer“.<span class="zh">这儿，看着不错：Fit plus，也接待单日客人，上面写着“专业教练”。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Aber das sagen doch alle Studios.<span class="zh">可所有健身房都这么说。</span></span>
+          <span class="sent">Ich bin wirklich zu müde für Sport.<span class="zh">我真的太累了，不想运动。</span></span>
+          <span class="sent">Da mache ich lieber noch ein bisschen Kultur.<span class="zh">我宁愿搞点文化活动。</span></span>
+          <span class="sent">Wir können doch mal in eine Ausstellung gehen, Deutsche Malerei von Max Ernst bis Gerhard Richter.<span class="zh">我们可以去看个展览，德国绘画，从 Max Ernst 到 Gerhard Richter。</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Geöffnet von 10 bis 17 Uhr! Die haben schon geschlossen.<span class="zh">开放时间 10 点到 17 点！人家已经关门了。</span></span>
+          <span class="sent">Hm, dann eher ein Konzert.<span class="zh">嗯，那就去听音乐会吧。</span></span>
+          <span class="sent">Ah, hier, schau mal, Konzerte, Musik, Namika und ihre Band.<span class="zh">啊，这儿，看，音乐会，Namika 和她的乐队。</span></span>
+          <span class="sent">Das klingt gar nicht schlecht.<span class="zh">听起来不错。</span></span>
+          <span class="sent">Vielleicht gibt es noch Tickets.<span class="zh">也许还有票。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Namika? Nee, die mag ich nicht.<span class="zh">Namika？不，我不喜欢她。</span></span>
+          <span class="sent">Wollen wir nicht einfach nur was essen gehen?<span class="zh">我们干脆就去吃点东西吧？</span></span>
+        </p>
+        <p class="otext"><span class="who">Andreas：</span>
+          <span class="sent">Na gut, gehen wir erst mal essen.<span class="zh">好吧，先去吃饭。</span></span>
+          <span class="sent">Restaurants gibt's ja genug.<span class="zh">餐厅有的是。</span></span>
+          <span class="sent">Und dann gehen wir in einen Club.<span class="zh">然后我们去夜店。</span></span>
+        </p>
+        <p class="otext"><span class="who">David：</span>
+          <span class="sent">Ja, das machen wir.<span class="zh">行，就这么办。</span></span>
+          <span class="sent">Ich hab' auch schon eine Idee.<span class="zh">我已经有个主意了。</span></span>
+        </p>
+        <h4><span class="dot"></span>听力重点表达</h4><p>· <b>Feierabend</b> 下班　· <b>ziemlich zufrieden</b> 挺满意的　· <b>los sein</b>（was ist los = 有什么活动/发生什么事）　· <b>eher</b> 更倾向于、宁愿　· <b>Das klingt gar nicht schlecht.</b> 听起来不错。　· <b>erst mal</b> 先……（口语 erst einmal）</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 4 · 1.56 + 1.57 -->
+    <article class="card" id="hoeren04">
+      <span class="badge orig">🎧 原版音频 1.56 / 1.57 · 课本 S. 69 · 练习 10</span>
+      <h3 class="ctitle">Aussprache: m oder n? 发音：-m 还是 -n？</h3>
+      <p class="csub">德语词尾的 -m 和 -n 听感接近，却决定格的对错：三格多用 -m，四格多用 -n。先听 1.56 辨音，再跟读 1.57 的句子。</p>
+      <div class="task"><b>课本任务：</b>10a Hören Sie die Wörter. Enden sie auf m oder n?（听单词：词尾是 m 还是 n？）10b Hören Sie und sprechen Sie nach.（听并跟读）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-56_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ 1.56：七个单词，逐个辨尾音（做下面的题）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 10a · m oder n? 词尾辨音</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Wort 1 – Hör genau hin: Endet das Wort auf -m oder auf -n? 仔细听：这个词以 -m 还是 -n 结尾？</div>
+          <div class="opts"><button data-val="A">A mit -m</button><button data-val="B">B mit -n</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：-m。</b><span class="basis">原文依据：录音里的词是 „einem“。</span> 解析：-m 是双唇闭合音，声音「闷」在嘴里；-n 是舌尖抵上齿龈。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Wort 2 – Endet das Wort auf -m oder auf -n?</div>
+          <div class="opts"><button data-val="A">A mit -m</button><button data-val="B">B mit -n</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：-n。</b><span class="basis">原文依据：录音里的词是 „ihren“。</span> 解析：物主代词词尾 -en 读 -n，不要被前面的元音带偏。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Wort 3 – Endet das Wort auf -m oder auf -n?</div>
+          <div class="opts"><button data-val="A">A mit -m</button><button data-val="B">B mit -n</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：-m。</b><span class="basis">原文依据：录音里的词是 „dem“。</span> 解析：dem 是三格定冠词，词尾 -m 是三格的标志之一。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Wort 4 – Endet das Wort auf -m oder auf -n?</div>
+          <div class="opts"><button data-val="A">A mit -m</button><button data-val="B">B mit -n</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：-n。</b><span class="basis">原文依据：录音里的词是 „einen“。</span> 解析：einen 是阳性四格，词尾 -n。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. Wort 5 – Endet das Wort auf -m oder auf -n?</div>
+          <div class="opts"><button data-val="A">A mit -m</button><button data-val="B">B mit -n</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：-n。</b><span class="basis">原文依据：录音里的词是 „unseren“。</span> 解析：unseren 词尾 -en → -n。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Wort 6 – Endet das Wort auf -m oder auf -n?</div>
+          <div class="opts"><button data-val="A">A mit -m</button><button data-val="B">B mit -n</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：-m。</b><span class="basis">原文依据：录音里的词是 „im“（in + dem 的缩合）。</span> 解析：im 虽然短，词尾仍是闭合的 -m。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">7. Wort 7 – Endet das Wort auf -m oder auf -n?</div>
+          <div class="opts"><button data-val="A">A mit -m</button><button data-val="B">B mit -n</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：-m。</b><span class="basis">原文依据：录音里的词是 „deinem“。</span> 解析：deinem 是三格，-m 收尾——和第 1 个 einem 一组记忆：三格多 -m，四格多 -n。</div>
+        </div>
+      </div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-57_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ 1.57：跟读句子。课本印出的 4 句是：1. Der Mann von Marlies hilft im Geschäft mit. · 2. Manchmal fährt Marlies mit dem Auto nach Memmingen. · 3. Mit seinem neuen Lastwagen fährt Markus in andere Länder. · 4. Seinen schönen Lastwagen möchte er nicht mehr gegen den alten Job tauschen. 录音里还有第 5 句（课本未印，见官方 Transkript）：„Seinen schönen Lastwagen fährt Markus in andere Länder.“ 注意每句里加粗词尾的 <b>-m / -n</b> 对照：im / dem / seinem 是 -m，seinen / schönen 是 -n。</p>
+    </article>
+
+
+    <!-- Hören 5 · 1.58 + 1.59 -->
+    <article class="card" id="hoeren05">
+      <span class="badge orig">🎧 原版音频 1.58 / 1.59 · 课本 S. 70 · 练习 12</span>
+      <h3 class="ctitle">Zwei Telefongespräche 两通电话：反面与正面</h3>
+      <p class="csub">同一家公司、同一位接线员、同一个问题（Weis 先生病了）：Lars 的电话打得一团糟，Sascha 的堪称模范——正好对照阅读 04 的贴士清单。</p>
+      <div class="task"><b>课本任务：</b>12a Hören Sie die Gespräche. Welches Gespräch ist negativ, welches positiv? Notieren Sie Stichpunkte.（听两段对话：哪段是负面例子、哪段是正面例子？记关键词。清单在下方折叠区）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-58_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ Gespräch 1（1.58）：Lars Lindner 来电。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-59_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ Gespräch 2（1.59）：Sascha Klein 来电。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 12 自测 · Richtig oder falsch? 判断对错</div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">1. Lars sagt am Anfang des Gesprächs sofort seinen Namen. Lars 在通话一开始就报了姓名。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据（1.58）：Christina muss fragen: „Wie ist denn Ihr Name, bitte?“</span> 解析：这是官方 12a 清单里 Lars 的第一个负面点：sagt seinen Namen nicht (am Anfang)。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">2. Bei Lars hört man Radiomusik im Hintergrund. Lars 那边能听到背景里的收音机音乐。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：官方 12a 清单（Gespräch 1 · negativ）：„Radiomusik im Hintergrund“。</span> 解析：对照阅读 04 的贴士：Musik ausmachen——他一条都没做到。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">3. Lars hat etwas zum Schreiben vorbereitet. Lars 提前准备好了纸笔。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：falsch。</b><span class="basis">原文依据（1.58）：„Haben Sie etwas zu schreiben?“ — „Äh, Moment, gleich. So, jetzt.“</span> 解析：他是被问到才临时去找，官方清单：nichts zum Schreiben vorbereitet。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">4. Sascha wiederholt die Telefonnummer von Herrn Petri. Sascha 复述了 Petri 先生的电话号码。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据（1.59）：„Ich wiederhole noch mal die Nummer: 0162 – 901 301 492.“</span> 解析：复述号码确认无误，是官方清单里的正面点。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">5. Sascha bedankt sich und verabschiedet sich höflich. Sascha 道了谢并礼貌告别。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据（1.59）：„Super, vielen Dank.“ … „Auf Wiederhören.“</span> 解析：而 Lars 是打断对方后一句 „Also, tschüs.“ 就挂了——正反对照鲜明。</div>
+        </div>
+        <div class="qitem" data-answer="R">
+          <div class="qstem">6. Herr Weis ist in beiden Gesprächen krank. 两段通话里 Weis 先生都病了。</div>
+          <div class="opts"><button data-val="R">richtig</button><button data-val="F">falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：richtig。</b><span class="basis">原文依据：1.58 与 1.59 中 Christina 都说 „Herr Weis ist heute krank.“</span> 解析：所以两通电话都转给了外勤同事 Petri 先生。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">练习 12a 清单 · Negativ / Positiv 对照（官方 Lösungen）</button>
+      <div class="detail">
+        <p style="line-height:1.95"><b>Gespräch 1（1.58 · Lars Lindner）= negativ（负面）：</b>sagt seinen Namen nicht (am Anfang)（一开始不报姓名）· unfreundlich（不友好）· Radiomusik im Hintergrund（背景有收音机音乐）· spricht gleichzeitig mit anderer Person（同时跟别人说话）· Thema nicht vorbereitet（话题没准备）· nichts zum Schreiben vorbereitet（没备纸笔）· unterbricht（打断对方）。<br>
+        <b>Gespräch 2（1.59 · Sascha Klein）= positiv（正面）：</b>nennt Namen（报姓名）· spricht klar und deutlich（吐字清晰）· keine Hintergrundgeräusche（无背景噪音）· freundlich（友好）· vorbereitet（有准备）· hat etwas zum Schreiben（备了纸笔）· lässt Frau Mönch ausreden（让对方把话说完）· wiederholt die Telefonnummer（复述号码：0162 901 301 492）· bedankt sich（道谢）· verabschiedet sich höflich（礼貌告别）。</p>
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.58）· 逐句对照</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Firma IT Perfekt, mein Name ist Christina Mönch. Was kann ich für Sie tun?<span class="zh">IT Perfekt 公司，我是 Christina Mönch。请问有什么可以帮您？</span></span>
+        </p>
+        <p class="otext"><span class="who">Lars Lindner：</span>
+          <span class="sent">Äh ja, hallo, kann ich Herrn Weis sprechen?<span class="zh">呃，嗯，你好，我能找 Weis 先生吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Wie ist denn Ihr Name, bitte?<span class="zh">请问您贵姓？</span></span>
+        </p>
+        <p class="otext"><span class="who">Lars Lindner：</span>
+          <span class="sent">Lindner, Lars Lindner.<span class="zh">Lindner，Lars Lindner。</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Einen Moment, bitte. Ich verbinde.<span class="zh">请稍等，我帮您转接。</span></span>
+          <span class="sent">Tut mir leid, Herr Lindner, Herr Weis ist heute krank.<span class="zh">很抱歉，Lindner 先生，Weis 先生今天病了。</span></span>
+          <span class="sent">Kann ich Ihnen vielleicht weiterhelfen?<span class="zh">也许我能帮您？</span></span>
+        </p>
+        <p class="otext"><span class="who">Lars Lindner：</span>
+          <span class="sent">Ach so.<span class="zh">哦，这样啊。</span></span>
+          <span class="sent">Ah ja, also, wir haben hier ein Computerproblem im Laden.<span class="zh">啊，对，我们店里电脑出了点问题。</span></span>
+          <span class="sent">Du, Manni, sag mal, was ist noch mal mit den Computern los?<span class="zh">哎，Manni，你说，电脑到底怎么了来着？（他同时在跟旁边的人说话）</span></span>
+        </p>
+        <p class="otext"><span class="who">Manni：</span>
+          <span class="sent">Das Rechnungsprogramm läuft nicht auf den neuen Computern.<span class="zh">开票程序在新电脑上运行不了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Lars Lindner：</span>
+          <span class="sent">Ja, also, das Rechnungsprogramm läuft nicht auf den neuen Computern.<span class="zh">对，就是开票程序在新电脑上运行不了。</span></span>
+          <span class="sent">Herr Weis hat gesagt, er kommt vorbei, wenn es Probleme gibt.<span class="zh">Weis 先生说过，有问题他会过来。</span></span>
+          <span class="sent">Aber jetzt ist er ja nicht da!<span class="zh">可他现在不在！</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Gut, dann gebe ich Ihnen jetzt mal die Telefonnummer von einem anderen Kollegen im Außendienst.<span class="zh">好，那我给您另一位外勤同事的电话号码。</span></span>
+        </p>
+        <p class="otext"><span class="who">Lars Lindner：</span>
+          <span class="sent">Ja, in Ordnung.<span class="zh">好，行。</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Haben Sie etwas zu schreiben?<span class="zh">您有东西记吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Lars Lindner：</span>
+          <span class="sent">Äh, Moment, gleich. So, jetzt.<span class="zh">呃，等一下，马上。好了，现在可以了。（临时找纸笔）</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Also, die Nummer von Herrn Petri ist 0162 – 901 301 492.<span class="zh">Petri 先生的号码是 0162 – 901 301 492。</span></span>
+          <span class="sent">Er kann sicher auch …<span class="zh">他肯定也能……（话被打断）</span></span>
+        </p>
+        <p class="otext"><span class="who">Lars Lindner：</span>
+          <span class="sent">Ja, ja, hab' ich notiert. Also, tschüs.<span class="zh">嗯嗯，记下了。那，拜拜。（打断对方，匆匆挂断）</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Wiederhören.<span class="zh">再见。</span></span>
+        </p>
+        
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.59）· 逐句对照 · 重点表达</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Firma IT Perfekt, mein Name ist Christina Mönch. Was kann ich für Sie tun?<span class="zh">IT Perfekt 公司，我是 Christina Mönch。请问有什么可以帮您？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sascha Klein：</span>
+          <span class="sent">Ja, guten Tag. Mein Name ist Sascha Klein.<span class="zh">您好。我叫 Sascha Klein。（先报姓名）</span></span>
+          <span class="sent">Kann ich bitte mit Herrn Weis sprechen?<span class="zh">我能找 Weis 先生吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Einen Moment, ich verbinde.<span class="zh">请稍等，我帮您转接。</span></span>
+          <span class="sent">Tut mir leid, Herr Klein, Herr Weis ist heute krank.<span class="zh">很抱歉，Klein 先生，Weis 先生今天病了。</span></span>
+          <span class="sent">Kann ich Ihnen vielleicht weiterhelfen?<span class="zh">也许我能帮您？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sascha Klein：</span>
+          <span class="sent">Ja, also gut.<span class="zh">好，那就这样。</span></span>
+          <span class="sent">Wir haben hier bei uns im Laden ein Problem mit der neuen Computeranlage.<span class="zh">我们店里的新电脑系统出了点问题。</span></span>
+          <span class="sent">Herr Weis hat gesagt, er kann vorbeikommen, wenn es Probleme gibt.<span class="zh">Weis 先生说过，有问题他可以过来。</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Gut, dann gebe ich Ihnen jetzt mal die Telefonnummer von einem anderen Kollegen im Außendienst.<span class="zh">好，那我给您另一位外勤同事的电话号码。</span></span>
+          <span class="sent">Haben Sie etwas zu schreiben?<span class="zh">您有东西记吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sascha Klein：</span>
+          <span class="sent">Äh, ja.<span class="zh">呃，有的。</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Also, die Nummer von Herrn Petri ist 0162 – 901 301 492.<span class="zh">Petri 先生的号码是 0162 – 901 301 492。</span></span>
+          <span class="sent">Er kann sicher auch noch heute bei Ihnen vorbeikommen und das Problem dann hoffentlich lösen.<span class="zh">他今天肯定还能去您那儿一趟，希望能把问题解决。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sascha Klein：</span>
+          <span class="sent">Sehr gut. Ich wiederhole noch mal die Nummer: 0162 – 901 301 492.<span class="zh">很好。我再重复一遍号码：0162 – 901 301 492。</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Ja, genau.<span class="zh">对，没错。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sascha Klein：</span>
+          <span class="sent">Super, vielen Dank.<span class="zh">太好了，非常感谢。</span></span>
+        </p>
+        <p class="otext"><span class="who">Christina Mönch：</span>
+          <span class="sent">Gerne. Auf Wiederhören.<span class="zh">不客气。再见。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sascha Klein：</span>
+          <span class="sent">Auf Wiederhören.<span class="zh">再见。</span></span>
+        </p>
+        <h4><span class="dot"></span>听力重点表达</h4><p>· <b>Was kann ich für Sie tun?</b> 有什么可以帮您？（公司接电话标准句）　· <b>Ich verbinde.</b> 我帮您转接。　· <b>der Außendienst</b> 外勤（上门服务）　· <b>vorbeikommen</b> 顺路过来、上门　· <b>etwas zum Schreiben</b> 用来记东西的（纸笔）　· <b>Auf Wiederhören.</b> 再见（电话专用告别语）</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 6 · 1.60 -->
+    <article class="card" id="hoeren06">
+      <span class="badge orig">🎧 原版音频 1.60 · 课本 S. 70 · Gut gesagt</span>
+      <h3 class="ctitle">Gut gesagt: Rückmeldung geben 漂亮话：回应对方</h3>
+      <p class="csub">打电话时别只会沉默——这四个小短语是德语电话里的「回应润滑剂」，听 1.60 感受它们的语调。</p>
+      <div class="task"><b>课本栏目：</b>„Gut gesagt“（S. 70）：Rückmeldung geben —— 在对方说话时给出回应，表示你在听、你同意。</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-60_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="otext" style="margin-top:14px">
+        <span class="sent">Ach so!<span class="zh">哦，原来如此！（表示听懂了）</span></span>
+        <span class="sent">Ja, in Ordnung.<span class="zh">好的，没问题。（表示同意）</span></span>
+        <span class="sent">Ah, ja.<span class="zh">啊，对。（表示在听、附和）</span></span>
+        <span class="sent">Also gut.<span class="zh">那好吧。（表示接受）</span></span>
+      </p>
+      <p class="audio-note">💡 这四个短语在 1.58 里 Lars 也用了（„Ach so.“ / „Ja, in Ordnung.“），但配上他其他的失礼行为，效果就完全不同了——回应只是礼貌的一部分。</p>
+    </article>
+
+
+    <!-- Hören 7 · 1.61 -->
+    <article class="card" id="hoeren07">
+      <span class="badge orig">🎧 原版音频 1.61 · 课本 S. 77 · Plattform 练习 5</span>
+      <h3 class="ctitle">Lied: „Alles, was zählt“ 歌曲《一切要紧的》</h3>
+      <p class="csub">Namika 的一首歌：人的一生被统计成一串数字——81 年、212 块骨头、1.5 个孩子……但真正要紧的东西，能数得出来吗？</p>
+      <figure class="kbfig"><img src="assets/kb-s77-namika.jpg" alt="课本照片 · Sängerin Namika"><figcaption>Namika</figcaption></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 77 的歌手照片。</p>
+      <div class="task"><b>课本任务：</b>5a Lesen Sie die Sätze. Hören Sie das Lied. Welcher Satz passt?（读句子，听歌，哪句最贴合？）5b Markieren Sie: Welche Informationen aus „Frauen-Leben in Zahlen“ kommen im Lied vor?（标出：下面八项「数字人生」里，哪些真的在歌里出现了？）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-61_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <div class="kbrow">
+        <figure><img src="assets/kb-s77-zahl-torte.jpg" alt="课本图 · Geburtstagstorte"><figcaption>81 Jahre</figcaption></figure>
+        <figure><img src="assets/kb-s77-zahl-skelett.jpg" alt="课本图 · Skelett"><figcaption>212 Knochen</figcaption></figure>
+        <figure><img src="assets/kb-s77-zahl-worte.jpg" alt="课本图 · Wörter am Tag"><figcaption>23.000 Wörter / Tag</figcaption></figure>
+        <figure><img src="assets/kb-s77-zahl-laecheln.jpg" alt="课本图 · Lächeln"><figcaption>13 Min. Lächeln / Tag</figcaption></figure>
+        <figure><img src="assets/kb-s77-zahl-essen.jpg" alt="课本图 · Essen"><figcaption>1,41 Stunden Essen / Tag</figcaption></figure>
+        <figure><img src="assets/kb-s77-zahl-geld.jpg" alt="课本图 · Geld"><figcaption>45.000 € / Jahr</figcaption></figure>
+        <figure><img src="assets/kb-s77-zahl-bett.jpg" alt="课本图 · Schlafen"><figcaption>8,3 Stunden Schlaf</figcaption></figure>
+        <figure><img src="assets/kb-s77-zahl-baby.jpg" alt="课本图 · Baby"><figcaption>1,5 Kinder</figcaption></figure>
+      </div>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 77 „Frauen-Leben in Zahlen“ 八项数字图卡（数字以图注为准）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 5a · Welcher Satz passt zum Lied? 哪句最贴合这首歌？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Welche Aussage passt zum Lied? 哪句说法最贴合这首歌？</div>
+          <div class="opts"><button data-val="A">A Im Leben sind nur Zahlen wichtig.</button><button data-val="B">B Alles, was zählt, kann man nicht zählen.</button><button data-val="C">C Man muss im Leben gut rechnen können.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据（副歌）：„ich glaub', alles, was zählt, das kann man nicht zählen.“</span> 解析：A 是歌里质疑的观点（„Ist das alles, was zählt?“ 是反问）；C 恰恰相反——歌手唱 „Mit Zahlen konnt' ich noch nie“（我从来不擅长数字）。</div>
+        </div>
+      </div>
+      <div class="qmulti" data-correct="1,2,4,6,8">
+        <div class="qhead" style="font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px">✏️ 练习 5b · Welche Informationen kommen im Lied vor? 哪些数字信息真的出现在歌里？（多选，勾选后点「检查」）</div>
+        <ul class="mlist">
+          <li><label><input type="checkbox" value="1"> 81 Jahre (Geburtstagstorte) 81 年寿命</label></li>
+          <li><label><input type="checkbox" value="2"> 212 Knochen (Skelett) 212 块骨头</label></li>
+          <li><label><input type="checkbox" value="3"> 23.000 Wörter am Tag 每天说 23,000 个词</label></li>
+          <li><label><input type="checkbox" value="4"> 13 Minuten Lächeln am Tag 每天微笑 13 分钟</label></li>
+          <li><label><input type="checkbox" value="5"> 1,41 Stunden Essen am Tag 每天吃饭 1.41 小时</label></li>
+          <li><label><input type="checkbox" value="6"> 45.000 Euro im Jahr 年收入 45,000 欧元</label></li>
+          <li><label><input type="checkbox" value="7"> 8,3 Stunden Schlaf 每天睡 8.3 小时</label></li>
+          <li><label><input type="checkbox" value="8"> 1,5 Kinder 1.5 个孩子</label></li>
+        </ul>
+        <button class="check-btn">检查</button>
+        <div class="score"></div>
+        <div class="analysis"><b>正确答案：1、2、4、6、8 共五项。</b><span class="basis">原文依据：„Man gibt mir 81 Jahre hier“ · „212 Knochen“ · „ich lächle so dreizehn Minuten pro Tag“ · „fünfundvierzig-tausend brutto im Jahr“ · „krieg' 1,5 Kinder im Schnitt“。</span> 解析：没出现的三项（23.000 Wörter、1,41 Stunden Essen、8,3 Stunden Schlaf）是课本图卡里有、但歌里没唱的——这正是本题的考点：图卡 ≠ 歌词。</div>
+      </div>
+      <button class="detail-toggle">歌曲原文 Liedtext（1.61）· 逐句对照 · 注释</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">Strophe 1：</span>
+          <span class="sent">Man gibt mir 81 Jahre hier,<span class="zh">（统计）给了我 81 年寿命，</span></span>
+          <span class="sent">Fünfzig-Stunden-Wochen, Arbeitstier¹,<span class="zh">每周工作 50 小时，工作狂¹，</span></span>
+          <span class="sent">ich lächle so dreizehn Minuten pro Tag.<span class="zh">我每天微笑大约 13 分钟。</span></span>
+          <span class="sent">Nehm' jeden zweiten Sommer Urlaub mit,<span class="zh">每隔一个夏天休一次假，</span></span>
+          <span class="sent">krieg' 1,5 Kinder im Schnitt²<span class="zh">平均²生 1.5 个孩子，</span></span>
+          <span class="sent">und fünfundvierzig-tausend brutto im Jahr.<span class="zh">年薪毛收入四万五。</span></span>
+        </p>
+        <p class="otext"><span class="who">Refrain：</span>
+          <span class="sent">Ist das alles, was zählt?³<span class="zh">这就是一切要紧的东西吗？³</span></span>
+          <span class="sent">Irgendwie kann ich's nicht fühlen.<span class="zh">可我怎么也感觉不到。</span></span>
+          <span class="sent">Alles, was zählt?<span class="zh">一切要紧的东西？</span></span>
+          <span class="sent">Mit Zahlen konnt' ich noch nie⁴, yeah.<span class="zh">我从来就不擅长数字⁴，耶。</span></span>
+          <span class="sent">Und immer wenn der Tag an mir vorbeirennt,<span class="zh">每当日子从我身边飞奔而过，</span></span>
+          <span class="sent">merk' ich, wie sehr du mir fehlst,<span class="zh">我就发觉我是多么想你，</span></span>
+          <span class="sent">ich glaub', alles, was zählt,<span class="zh">我相信，一切真正要紧的，</span></span>
+          <span class="sent">das kann man nicht zählen.<span class="zh">是数不出来的。</span></span>
+        </p>
+        <p class="otext"><span class="who">Strophe 2：</span>
+          <span class="sent">Die Armbanduhr hat jeden Schritt gezählt,<span class="zh">手表数着我的每一步，</span></span>
+          <span class="sent">sagt, ich soll schneller gehen, sonst wird's zu spät<span class="zh">说我该走快点，不然就来不及了，</span></span>
+          <span class="sent">und erinnert mich dran, einen Schluck Wasser zu nehmen.<span class="zh">还提醒我喝一口水。</span></span>
+          <span class="sent">Hab' siebenmal nach dem Wort „Sinn“ gesucht<span class="zh">我七次搜索过“意义”这个词，</span></span>
+          <span class="sent">und Amazon empfiehlt mir dieses Buch,<span class="zh">亚马逊给我推荐了这本书，</span></span>
+          <span class="sent">doch wo liegt der Sinn, wenn wir zwei uns nicht sehen?<span class="zh">可如果我们两个见不到面，意义又在哪里？</span></span>
+        </p>
+        <p class="otext"><span class="who">Refrain (kurz)：</span>
+          <span class="sent">Ist das alles, was zählt?<span class="zh">这就是一切要紧的东西吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Strophe 3：</span>
+          <span class="sent">Sie haben mich runtergebrochen⁵ auf<span class="zh">他们把我拆解⁵成</span></span>
+          <span class="sent">sechs Sinne und 212 Knochen.<span class="zh">六种感官和 212 块骨头。</span></span>
+          <span class="sent">Sag, wenn das Herz nicht mehr schlägt,<span class="zh">你说，如果心脏不再跳动，</span></span>
+          <span class="sent">wer berechnet den Wert?<span class="zh">谁来计算（人的）价值？</span></span>
+          <span class="sent">Sie haben mich runtergebrochen<span class="zh">他们把我拆解成</span></span>
+          <span class="sent">auf dreißig Billionen Zellen und 212 Knochen,<span class="zh">三十万亿个细胞和 212 块骨头，</span></span>
+          <span class="sent">doch das eine Herz schlägt und sehnt sich nach mehr.<span class="zh">可那一颗心还在跳动，还在渴望更多。</span></span>
+        </p>
+        <p class="otext"><span class="who">Schluss：</span>
+          <span class="sent">Ist das alles, was zählt?<span class="zh">这就是一切要紧的东西吗？</span></span>
+        </p>
+        <h4><span class="dot"></span>课本注释（S. 77）</h4><p>¹ <b>Arbeitstier</b> = eine Person, die sehr viel arbeitet（工作狂）　² <b>im Schnitt</b> = ungefähr, durchschnittlich（平均、大约）　³ <b>zählt</b> = Ist das alles, was wichtig ist?（这就是一切要紧的吗？）　⁴ <b>Mit Zahlen konnt' ich noch nie</b> = Ich konnte noch nie gut rechnen / mir Zahlen merken.（我从来不擅长算数、记数字）　⁵ <b>runtergebrochen</b> = Sie reduzieren mich（他们把我简化、拆解成数字）</p>
+      </div>
+    </article>
+
+
+    <!-- Hören 8 · 1.62 + 1.63 -->
+    <article class="card" id="hoeren08">
+      <span class="badge orig">🎧 原版音频 1.62 / 1.63 · 课本 S. 78–79 · Plattform 练习 7 Sprachmittlung</span>
+      <h3 class="ctitle">Sprachmittlung 语言中介：听懂大意，抓住信息</h3>
+      <p class="csub">A 段（1.62）：一个人绘声绘色讲他去年圣诞节前一天丢书又找回的乌龙。B 段（1.63）：四个人七嘴八舌商量野餐。题目为自拟理解题（官方练习 7 是口头中介任务，无书面答案）。</p>
+      <div class="task"><b>课本任务：</b>7 Sprachmittlung: Hören Sie und beantworten Sie die Fragen auf Chinesisch / Deutsch.（听录音，用中文/德语回答问题——本题型训练「听懂后转述」，本页改作选择题自测，答案全部有原文依据。）</div>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-62_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ A（1.62）：Die Geschichte mit dem Buch 丢书的故事。</p>
+      <audio class="orig" controls preload="metadata" src="audio/Kap06_Audio_1-63_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note" style="margin-top:12px">⬆️ B（1.63）：Das Picknick 商量野餐。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 理解自测 · 先听 A 段答 1–4 题，再听 B 段答 5–7 题</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Wann hat der Erzähler die Weihnachtsgeschenke gekauft? 讲述者什么时候买的圣诞礼物？</div>
+          <div class="opts"><button data-val="A">A Am 24. Dezember</button><button data-val="B">B Einen Tag vor Weihnachten</button><button data-val="C">C Drei Wochen vor Weihnachten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据（1.62）：„Einen Tag vor Weihnachten noch schnell in die Stadt.“</span> 解析：C 是朋友的话（„Wir haben doch noch drei Wochen Zeit.“）——朋友们不急，他是最后一刻型选手。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Was hat er für seine Mutter gekauft? 他给妈妈买了什么？</div>
+          <div class="opts"><button data-val="A">A Ein T-Shirt</button><button data-val="B">B Ein Buch über die Berge</button><button data-val="C">C Etwas zu essen in einer Pizzeria</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据（1.62）：„… habe dann am Schluss ein tolles Buch gefunden. Eines über die Berge mit schönen Fotos …“</span> 解析：T 恤是给哥哥/弟弟的；披萨是他自己吃的。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Wo war das Buch am Ende? 那本书最后在哪儿？</div>
+          <div class="opts"><button data-val="A">A In der Pizzeria</button><button data-val="B">B In einem Geschäft</button><button data-val="C">C Vor seiner Haustür</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C。</b><span class="basis">原文依据（1.62）：„Ich habe die Tüte einfach vor der Haustür vergessen. Ich habe sie wohl auf den Boden gestellt, weil ich den Haustürschlüssel gesucht habe.“</span> 解析：他先怀疑披萨店、商店，全错——书就在自家门口，是邻居送回来的。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Für wen war das T-Shirt? T 恤是给谁的？</div>
+          <div class="opts"><button data-val="A">A Für seinen Bruder</button><button data-val="B">B Für seine Mutter</button><button data-val="C">C Für die Nachbarin</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A。</b><span class="basis">原文依据（1.62）：„… dass ich auch noch kein Geschenk für meinen Bruder habe. … habe ihm am Ende ein T-Shirt gekauft.“</span> 解析：邻居是送书回来的人，不是收礼物的人。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. Wann machen sie das Picknick? 他们什么时候去野餐？（1.63）</div>
+          <div class="opts"><button data-val="A">A Am Samstag um 11:00 Uhr</button><button data-val="B">B Am Sonntag um 11:00 Uhr</button><button data-val="C">C Am Samstagabend</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据（1.63）：„Wollen wir uns nicht lieber am Sonntag um 11:00 Uhr treffen?“ — „Ja, da hast du recht. Sonntag finde ich auch gut.“</span> 解析：周六是最初提议，因「很多人还要购物」被否掉了。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">6. Was bringt jeder zum Picknick mit? 每人带什么去野餐？（1.63）</div>
+          <div class="opts"><button data-val="A">A Nur Nudelsalat</button><button data-val="B">B Etwas zu trinken für sich selbst und etwas zu essen zum Teilen</button><button data-val="C">C Nur Käse</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B。</b><span class="basis">原文依据（1.63）：„… jeder bringt etwas zu trinken für sich selbst mit und das Essen teilen wir auf.“ / „Jeder bringt einfach irgendetwas mit …“</span> 解析：奶酪只是其中一人的单项；「五份意面沙拉」是另一人的担心，不是决定。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">7. Wo treffen sie sich? 他们在哪儿集合？（1.63）</div>
+          <div class="opts"><button data-val="A">A Am Kiosk im Park</button><button data-val="B">B Auf einer Brücke</button><button data-val="C">C In einem Café</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A。</b><span class="basis">原文依据（1.63）：„Am Kiosk im Park? Den kennt doch jeder.“ — „Ja, das ist eine gute Idee.“</span> 解析：桥是阅读 06 里跨年夜的地点，别串场。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.62）· 逐句对照</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">Erzähler：</span>
+          <span class="sent">Und, habt ihr schon alle Geschenke für Weihnachten?<span class="zh">怎么样，你们圣诞礼物都买好了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Freund 1：</span>
+          <span class="sent">Was, jetzt schon? Nein! Wir haben doch noch drei Wochen Zeit.<span class="zh">什么，现在就买？不！我们还有三周时间呢。</span></span>
+        </p>
+        <p class="otext"><span class="who">Erzähler：</span>
+          <span class="sent">Ach ja, aber die Zeit ist schnell vorbei … Letztes Jahr ist mir ja was passiert, das glaubt ihr nicht.<span class="zh">唉，时间过得快着呢……去年我遇到一件事，你们肯定不信。</span></span>
+        </p>
+        <p class="otext"><span class="who">Freund 2：</span>
+          <span class="sent">Echt? Was denn? Erzähl doch mal.<span class="zh">真的？什么事？快讲讲。</span></span>
+        </p>
+        <p class="otext"><span class="who">Erzähler：</span>
+          <span class="sent">Ja, also, das war so. Ich war – wie immer – viel zu spät dran mit den Geschenken.<span class="zh">是这样的：我——像往常一样——礼物买得太晚了。</span></span>
+          <span class="sent">Das Wetter war ganz schlecht, kalt und es hat geschneit, aber ich musste los.<span class="zh">天气特别差，又冷又下雪，但我必须出门。</span></span>
+          <span class="sent">Einen Tag vor Weihnachten noch schnell in die Stadt.<span class="zh">圣诞节前一天，赶紧进城。</span></span>
+          <span class="sent">Mann, ich sag euch, da war was los! Ich war wirklich nicht der Einzige!<span class="zh">天哪，我跟你们说，那场面！真不是只有我一个人那样！</span></span>
+          <span class="sent">Da waren so viele Leute und alle haben auch noch ein Geschenk gesucht …<span class="zh">人山人海，所有人也都在找礼物……</span></span>
+          <span class="sent">Das Schlimme war, dass ich gar keine Idee hatte, was ich meiner Mutter schenken soll.<span class="zh">最糟的是，我完全不知道该送妈妈什么。</span></span>
+          <span class="sent">Ich bin also hierhin und dorthin gegangen und habe dann am Schluss ein tolles Buch gefunden.<span class="zh">我就这儿逛逛那儿逛逛，最后找到了一本好书。</span></span>
+          <span class="sent">Eines über die Berge mit schönen Fotos und interessanten Texten und so.<span class="zh">一本关于山的书，有漂亮照片和有趣的文字什么的。</span></span>
+          <span class="sent">Das war ein super Geschenk für meine Mutter!<span class="zh">这可是送妈妈的绝佳礼物！</span></span>
+          <span class="sent">Also bin ich an die Kasse gegangen und habe es bezahlt.<span class="zh">我就去收银台付了钱。</span></span>
+          <span class="sent">Das Buch war echt schwer und nach der langen Suche hatte ich Hunger und Durst.<span class="zh">书真的很重，找了那么久，我又饿又渴。</span></span>
+          <span class="sent">Ich habe in einer Pizzeria schnell etwas gegessen und getrunken.<span class="zh">我在一家披萨店快速吃了点喝了点。</span></span>
+          <span class="sent">Dann ist mir eingefallen, dass ich auch noch kein Geschenk für meinen Bruder habe.<span class="zh">然后我想起来，我还没给哥哥/弟弟买礼物。</span></span>
+          <span class="sent">Also bin ich noch mal los, war in vielen Geschäften und habe ihm am Ende ein T-Shirt gekauft.<span class="zh">我就又出门了，逛了很多店，最后给他买了一件 T 恤。</span></span>
+          <span class="sent">Dann bin ich nach Hause gefahren.<span class="zh">然后我就回家了。</span></span>
+          <span class="sent">Tja, und zu Hause habe ich gemerkt, dass ich das Buch irgendwo vergessen habe.<span class="zh">结果，到家我才发现，我把那本书忘在哪儿了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Freund 1：</span>
+          <span class="sent">Oh nein! So was Blödes!<span class="zh">哦不！太倒霉了！</span></span>
+        </p>
+        <p class="otext"><span class="who">Freund 2：</span>
+          <span class="sent">Das darf doch nicht wahr sein! Und, hast du es zurückbekommen?<span class="zh">不会吧！那，你找回来了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Erzähler：</span>
+          <span class="sent">Tja, die Geschäfte hatten alle schon zu, da konnte ich nicht mehr anrufen.<span class="zh">唉，商店都关门了，我没法打电话问。</span></span>
+          <span class="sent">Dann habe ich bei der Pizzeria angerufen – aber auch da war keiner mehr!<span class="zh">然后我给披萨店打电话——那儿也没人了！</span></span>
+          <span class="sent">Und es war ein Tag vor Weihnachten!!!<span class="zh">而这可是圣诞节前一天啊！！！</span></span>
+        </p>
+        <p class="otext"><span class="who">Freund 1：</span>
+          <span class="sent">Und dann?<span class="zh">然后呢？</span></span>
+        </p>
+        <p class="otext"><span class="who">Erzähler：</span>
+          <span class="sent">Dann hat es plötzlich an der Tür geklingelt.<span class="zh">然后门铃突然响了。</span></span>
+          <span class="sent">Ich mache auf und da steht meine Nachbarin mit einer Tüte in der Hand und sagt: „Ist das Ihr Buch?“<span class="zh">我开门一看，邻居站在那儿，手里提着一个袋子，说：“这是您的书吗？”</span></span>
+          <span class="sent">Ja, lustig, oder? Ich habe die Tüte einfach vor der Haustür vergessen.<span class="zh">是吧，太好笑了？我就是把袋子忘在家门口了。</span></span>
+          <span class="sent">Ich habe sie wohl auf den Boden gestellt, weil ich den Haustürschlüssel gesucht habe.<span class="zh">我大概是找家门钥匙的时候把它放地上了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Freund 1：</span>
+          <span class="sent">Wow, so ein Glück!<span class="zh">哇，太幸运了！</span></span>
+        </p>
+        
+      </div>
+      <button class="detail-toggle">听力原文 Transkript（1.63）· 逐句对照 · 重点表达</button>
+      <div class="detail">
+        <h4><span class="dot"></span>听力原文（点句子看中文）</h4>
+        <p class="otext"><span class="who">Sprecher 1：</span>
+          <span class="sent">Also, wie ist das jetzt mit dem Picknick? Wann können wir das denn machen?<span class="zh">那，野餐的事怎么样了？我们什么时候去？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 2：</span>
+          <span class="sent">Also, ich finde am Samstag um 11:00 Uhr ist eine gute Zeit. Da können wir einen Brunch machen.<span class="zh">我觉得周六 11 点挺好。可以吃个早午餐。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 3：</span>
+          <span class="sent">Ich weiß nicht, am Samstag müssen bestimmt viele noch einkaufen und so. Wollen wir uns nicht lieber am Sonntag um 11:00 Uhr treffen?<span class="zh">不好说，周六肯定很多人还要购物什么的。我们周日 11 点见不好吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 1：</span>
+          <span class="sent">Ja, da hast du recht. Sonntag finde ich auch gut.<span class="zh">对，你说得有道理。周日我也觉得好。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 3：</span>
+          <span class="sent">Okay, und wer bringt was mit?<span class="zh">好，那谁带什么？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 2：</span>
+          <span class="sent">Also, ich denke, jeder bringt etwas zu trinken für sich selbst mit und das Essen teilen wir auf.<span class="zh">我觉得，每人带自己喝的，吃的大家分着带。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 4：</span>
+          <span class="sent">Ja, das finde ich gut.<span class="zh">嗯，我觉得挺好。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 1：</span>
+          <span class="sent">Okay, dann kaufe ich Käse.<span class="zh">好，那我买奶酪。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 2：</span>
+          <span class="sent">Mh, lecker! Aber ich denke, wir müssen das nicht genau festlegen. Jeder bringt einfach irgendetwas mit und alle dürfen davon essen.<span class="zh">嗯，好吃！不过我觉得不用定得太死。每人随便带点什么，大家都能吃。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 3：</span>
+          <span class="sent">Aber dann haben wir am Ende fünf Mal Nudelsalat!<span class="zh">可那样最后会有五份意面沙拉！</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 2：</span>
+          <span class="sent">Nein, das glaube ich nicht. Es bringt doch immer jeder was anderes mit.<span class="zh">不会的，我不信。每次每人带的都不一样。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 3：</span>
+          <span class="sent">Ja, okay, wenn du meinst. Wie machen wir das mit Tellern, Gläsern oder Bechern? Soll das auch jeder für sich selbst mitbringen?<span class="zh">好吧，你这么说的话。那盘子、杯子怎么办？也每人自己带吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 1：</span>
+          <span class="sent">Ja, das find' ich gut. Und Decken oder Kissen.<span class="zh">好，我觉得行。还有毯子或垫子。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 4：</span>
+          <span class="sent">Super, dann haben wir alles. Ich freue mich schon! Ach, wo treffen wir uns eigentlich?<span class="zh">太好了，那就齐了。我都等不及了！哎，我们到底在哪儿集合？</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 3：</span>
+          <span class="sent">Ach so, ja. Hm … Am Kiosk im Park? Den kennt doch jeder.<span class="zh">哦，对。嗯……公园里的小卖部？那儿大家都认识。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 2：</span>
+          <span class="sent">Ja, das ist eine gute Idee.<span class="zh">好主意。</span></span>
+        </p>
+        <p class="otext"><span class="who">Sprecher 4：</span>
+          <span class="sent">Ja, so machen wir's.<span class="zh">就这么定了。</span></span>
+        </p>
+        <h4><span class="dot"></span>听力重点表达</h4><p>· <b>der Brunch</b> 早午餐　· <b>aufteilen</b> 分工、分摊　· <b>festlegen</b> 定死、确定　· <b>der Nudelsalat</b> 意面沙拉　· <b>die Decke, -n</b> 毯子　· <b>das Kissen, –</b> 垫子、枕头　· <b>der Kiosk, -e</b> 小卖部、售货亭</p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <div class="end-card">
+    <h3>第 6 章 Lesen &amp; Hören 到此完成 🎉</h3>
+    <p>学完自检：六篇阅读能不看翻译读下来吗？十二段听力能不看原文听懂大意吗？S. 73 的句式与语法，能自己说出几个？<br>下一章（Kapitel 7 „Ganz schön mobil“）</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="l1">Netzwerk neu A2 · 第 6 章 Lesen &amp; Hören 精讲</div>
+  <div class="l2">教材原文与官方答案 © Ernst Klett Sprachen GmbH；本页为课堂教学辅助材料，听力为出版社原版音频，阅读朗读为合成音频（已逐处标注）。<br>Margitta专研 · 你好德语</div>
+</footer>
+
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
