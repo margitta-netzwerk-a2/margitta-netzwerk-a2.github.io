@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netzwerk neu A2 · 第 5 章 Leben in der Stadt · Lesen &amp; Hören 互动精讲</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand-pill">Netzwerk neu <span class="a2">A2</span></span>
+    <span class="tag">第 5 章 · Lesen &amp; Hören 精讲</span>
+    <span class="spacer"></span>
+    <span class="margitta"><img src="assets/margitta-avatar.jpg" alt="Margitta"><span class="pill">Margitta专研</span></span>
+  </div>
+</header>
+<main>
+  <section class="unit-head">
+    <div class="no">KAPITEL 5 · LESEN &amp; HÖREN</div>
+    <h1>Leben in der Stadt</h1>
+    <div class="zh">在城市里生活 —— 在银行、政府部门和警察局办事 · 礼貌地请求 · 描述一座城市</div>
+    <p>紧贴《Netzwerk neu A2》课本第 5 章（书 S. 54–61 与总结页 S. 63）：阅读原文逐字录自课本，逐句点译；听力使用<b>出版社原版音频</b>（音频 1.40–1.51），原文默认折叠、做完题再看。阅读朗读为合成音频（已标注）：整篇朗读分常速、慢速两档，每句可点 🔊 逐句点读。每道题的答案都对照官方 Lösungen，并给出原文依据。本章 S. 62 的 Netzwerk-WG 视频部分（练习 10–11）按惯例不收录。</p>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>组阅读原文</span></div>
+      <div class="stat"><b>12</b><span>段原版听力</span></div>
+      <div class="stat"><b>52</b><span>道互动小题</span></div>
+      <div class="stat"><b>3</b><span>档朗读语速</span></div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">本章精讲设计</h2>
+  <p class="sec-sub">从读懂、听懂，到自己开口读出来</p>
+  <section class="five">
+    <div class="f"><div class="thumb"><img src="assets/five-1.jpg" alt=""></div><div class="fbody"><h3><span class="num">01</span>原文精读</h3><p>阅读原文与课本逐字一致，保留页码、练习号；点任意一句，中文翻译立刻展开，读不懂的地方不跳过。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-2.jpg" alt=""></div><div class="fbody"><h3><span class="num">02</span>逐句对照</h3><p>每篇阅读、每段听力原文都做成「一句德语 + 一句中文」，先自己读、自己听，再点开核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-3.jpg" alt=""></div><div class="fbody"><h3><span class="num">03</span>整篇朗读 · 逐句点读</h3><p>阅读配合成朗读：整篇常速 / 慢速当听力材料练，每句可点 🔊 只听这一句。听力是原版录音，可用 0.75× 慢速播放。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-4.jpg" alt=""></div><div class="fbody"><h3><span class="num">04</span>原版听力</h3><p>第 5 章 12 段听力全部使用出版社原版 MP3（音频 1.40–1.51），不是合成音冒充原版。音频与课本编号的对应按文件顺序与时长核对。</p></div></div>
+    <div class="f"><div class="thumb"><img src="assets/five-5.jpg" alt=""></div><div class="fbody"><h3><span class="num">05</span>互动做题 · 答案解析</h3><p>点选即判对错；每题展开「正确答案 + 原文依据 + 中文解析」，干扰项为什么错也讲清楚。</p></div></div>
+  </section>
+
+  <nav class="modnav" id="modnav">
+    <button class="on" data-go="lesen">📖 阅读精讲 Lesen</button>
+    <button data-go="kurzundklar">🧾 句式与语法 kurz und klar</button>
+    <button data-go="hoeren">🎧 听力精讲 Hören</button>
+  </nav>
+
+<section class="module" id="lesen">
+    <div class="mod-head">
+      <h2>Lesen · 阅读精讲</h2>
+      <p class="meta">共 <b>3 组</b>阅读原文（课本 S. 56、S. 57 与 S. 60）。用法：先自己读一遍 → 点句子看中文 → 听整篇朗读（常速 / 慢速）或逐句点读跟读 → 做互动题 → 展开下方看重点词汇与句式。课本 S. 63 的全章句式与语法总结在阅读之后单独成节。三篇课文已逐篇与本章听力原文比对：博客、消息与 Ring 短文在原版录音中没有整篇对应的音轨（面试对话 1.43 是博客的后续情境，不是博客朗读），整篇朗读用合成音频并逐处标注。</p>
+    </div>
+    <div class="cards">
+<article class="card" id="lesen01">
+      <span class="badge">课本 S. 56 · 练习 2</span>
+      <h3 class="ctitle">Hallo Wien! 你好，维也纳！</h3>
+      <p class="csub">Valentina 刚搬到维也纳，在博客里写下头两天的见闻：房东、房间、圣斯蒂芬大教堂，还有她为找工作做的事。课本练习 2a 问：她到维也纳多久了、想在那里做什么？2b 是补全句子的原题，照原样放在课文后面。</p>
+      <div class="task"><b>练习 2a · Lesen Sie Valentinas Blog. Seit wann ist sie in Wien und was will sie dort machen?</b>（读 Valentina 的博客：她到维也纳多久了？她想在那里做什么？）</div>
+      <figure><img src="assets/kb-s56-blog.jpg" alt="维也纳街道与黄色老房子" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 56 博客页配图（维也纳街景）</p>
+      <p class="otext"><span class="who">Valentinas Blog · „Hallo Wien!“：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Seit vorgestern bin ich in Wien und alles ist ganz super!<span class="zh">我前天到的维也纳，一切都特别棒！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Meine Vermieterin ist sehr nett.<span class="zh">我的房东太太人很好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie hat mir schon ganz viel über Wien erzählt.<span class="zh">她已经给我讲了很多关于维也纳的事。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mein Zimmer ist klein, aber sehr hell und schön.<span class="zh">我的房间小，但很明亮、很漂亮。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gestern habe ich mir gleich den Stephansdom angesehen und einen Spaziergang im Zentrum gemacht.<span class="zh">昨天我马上去参观了圣斯蒂芬大教堂，还在市中心散了步。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da habe ich auch in ein paar Restaurants und Cafés nach einem Job als Aushilfe gefragt.<span class="zh">在那里我还向几家餐馆和咖啡馆打听了帮工的工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich möchte ja noch vor dem ersten Tag an der Uni mit der Arbeit anfangen.<span class="zh">我想在大学开学第一天之前就开始工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und stellt euch vor: Ich habe einen Termin für ein Vorstellungsgespräch in einem Restaurant.<span class="zh">你们猜怎么着：我约到了一家餐馆的面试。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Restaurant ist ganz modern und die Speisekarte hat mir auch gut gefallen.<span class="zh">这家餐馆很现代，菜单我也很喜欢。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Leute waren freundlich und ich hoffe sehr, dass ich dort arbeiten kann.<span class="zh">那里的人很友好，我非常希望能在那里工作。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Drückt mir die Daumen, morgen Vormittag um halb zehn!<span class="zh">为我祈祷吧，明天上午九点半！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und danach muss ich dringend ein paar Dinge erledigen, zum Beispiel in der Bank ein Konto für meinen Lohn eröffnen.<span class="zh">之后我还得赶紧办几件事，比如去银行开一个工资账户。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen01_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich will ja nicht gleich alles ausgeben.<span class="zh">我可不想把钱一下子全花光。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap05_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap05_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 自拟理解题 · Valentinas Blog 博客内容理解（题干双语，选项德语）</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Seit wann ist Valentina in Wien? Valentina 到维也纳多久了？</div>
+          <div class="opts"><button data-val="A">A seit vorgestern</button><button data-val="B">B seit gestern</button><button data-val="C">C seit einer Woche</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A seit vorgestern。</b><span class='basis'>原文依据：„Seit vorgestern bin ich in Wien und alles ist ganz super!“</span> 解析：vorgestern 是「前天」；gestern 是昨天，不对。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Wie ist Valentinas Zimmer? 她的房间怎么样？</div>
+          <div class="opts"><button data-val="A">A klein, aber sehr hell und schön</button><button data-val="B">B groß, aber dunkel</button><button data-val="C">C klein und dunkel</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A klein, aber sehr hell und schön。</b><span class='basis'>原文依据：„Mein Zimmer ist klein, aber sehr hell und schön.“</span> 解析：房间小，但明亮漂亮。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Was hat sich Valentina gestern angesehen? 她昨天参观了什么？</div>
+          <div class="opts"><button data-val="A">A den Stephansdom</button><button data-val="B">B das Rathaus</button><button data-val="C">C das Museumsquartier</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A den Stephansdom。</b><span class='basis'>原文依据：„Gestern habe ich mir gleich den Stephansdom angesehen und einen Spaziergang im Zentrum gemacht.“</span> 解析：她参观的是圣斯蒂芬大教堂，还在市中心散了步。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Wo hat Valentina nach einem Job als Aushilfe gefragt? 她去哪里问了帮工的工作？</div>
+          <div class="opts"><button data-val="A">A in Hotels und Bars</button><button data-val="B">B in Restaurants und Cafés</button><button data-val="C">C an der Universität</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B in Restaurants und Cafés。</b><span class='basis'>原文依据：„Da habe ich auch in ein paar Restaurants und Cafés nach einem Job als Aushilfe gefragt.“</span> 解析：问工作的地方是几家餐馆和咖啡馆。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">5. Was muss Valentina nach dem Vorstellungsgespräch dringend erledigen? 面试之后她急着要办什么事？</div>
+          <div class="opts"><button data-val="A">A einen neuen Pass beantragen</button><button data-val="B">B einen Rock kaufen</button><button data-val="C">C in der Bank ein Konto für ihren Lohn eröffnen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C in der Bank ein Konto für ihren Lohn eröffnen。</b><span class='basis'>原文依据：„Und danach muss ich dringend ein paar Dinge erledigen, zum Beispiel in der Bank ein Konto für meinen Lohn eröffnen.“</span> 解析：她要去银行开一个工资账户；买裙子是练习 4 里的事，不在这里。</div>
+        </div>
+      </div>
+      <div class="task"><b>练习 2b · Ergänzen Sie die Sätze.</b>（补全句子。照课本原题呈现，不出选项；先自己补，再点开看官方答案。）<br>1. Valentina gefällt es in Wien …<br>2. In Wien ist sie seit …<br>3. Das Zimmer von Valentina ist …<br>4. Gestern hat sie …<br>5. Sie will in Wien studieren und sucht …<br>6. Morgen hat sie um halb zehn einen Termin in …<br>7. Danach geht sie …</div>
+      <button class="detail-toggle" type="button">👀 练习 2b 参考答案（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>1. … sehr gut.（第 1 条是课本上给出的示例）<br>2. … vorgestern.<br>3. … klein, aber sehr hell und schön.<br>4. … sich den Stephansdom angesehen und einen Spaziergang im Zentrum gemacht (und in ein paar Restaurants und Cafés nach einem Job als Aushilfe gefragt).<br>5. … einen Job als Aushilfe.<br>6. … einem Restaurant.<br>7. … zur Bank und eröffnet ein Konto.</p><p>练习 2a 参考：Sie ist seit vorgestern in Wien. Sie möchte studieren und in einem Café oder Restaurant jobben.（官方 Lösungen 2a）</p></div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">die Vermieterin, -nen</td><td>名词（阴性）</td><td>女房东</td><td>Meine Vermieterin ist sehr nett.</td></tr><tr><td class="de">vorgestern</td><td>副词</td><td>前天</td><td>Seit vorgestern bin ich in Wien.</td></tr><tr><td class="de">der Stephansdom</td><td>名词（阳性）</td><td>圣斯蒂芬大教堂（维也纳）</td><td>den Stephansdom angesehen</td></tr><tr><td class="de">der Spaziergang, -¨e</td><td>名词（阳性）</td><td>散步</td><td>einen Spaziergang gemacht</td></tr><tr><td class="de">die Aushilfe, -n</td><td>名词（阴性）</td><td>帮工、临时工</td><td>ein Job als Aushilfe</td></tr><tr><td class="de">das Vorstellungsgespräch, -e</td><td>名词（中性）</td><td>求职面试</td><td>ein Termin für ein Vorstellungsgespräch</td></tr><tr><td class="de">die Speisekarte, -n</td><td>名词（阴性）</td><td>菜单</td><td>die Speisekarte hat mir gut gefallen</td></tr><tr><td class="de">die Daumen drücken</td><td>固定搭配</td><td>祈祷好运、加油</td><td>Drückt mir die Daumen!</td></tr><tr><td class="de">dringend</td><td>副词</td><td>急切地、务必</td><td>dringend ein paar Dinge erledigen</td></tr><tr><td class="de">erledigen</td><td>动词</td><td>办妥、处理（事情）</td><td>Dinge erledigen</td></tr><tr><td class="de">der Lohn, -¨e</td><td>名词（阳性）</td><td>工资、报酬</td><td>ein Konto für meinen Lohn</td></tr><tr><td class="de">ausgeben</td><td>动词（可分）</td><td>花（钱）</td><td>nicht gleich alles ausgeben</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">Seit vorgestern bin ich in Wien.</div><div class="pzh">我从前天起就在维也纳了（seit + 时间点/段时间 + 现在时，表示持续到现在）　例句：Seit Montag lerne ich Deutsch.</div></div><div class="pat"><div class="pde">Gestern habe ich mir den Stephansdom angesehen.</div><div class="pzh">昨天我参观了圣斯蒂芬大教堂（sich ansehen 的完成时：habe … angesehen）　例句：Ich habe mir den Film angesehen.</div></div><div class="pat"><div class="pde">Ich hoffe sehr, dass ich dort arbeiten kann.</div><div class="pzh">我非常希望能在那里工作（dass 从句，情态动词放句尾）　例句：Ich hoffe, dass er bald kommt.</div></div><div class="pat"><div class="pde">Drückt mir die Daumen!</div><div class="pzh">为我祈祷好运吧！（祈使句）　例句：Drück mir die Daumen für die Prüfung!</div></div></div>
+    </article>
+<article class="card" id="lesen02">
+      <span class="badge">课本 S. 57 · 练习 4</span>
+      <h3 class="ctitle">Valentinas Liste und Nachricht 清单、想法和消息</h3>
+      <p class="csub">面试之后，Valentina 为周四的试工做准备：清单上五样东西（Für Donnerstag），她在心里逐样盘点（Gedanken）。试工结束，她又写了一条消息（Nachricht）报告结果。练习 4a：哪几样已经 erledigt（办妥）？练习 4c 是填形容词词尾的原题。</p>
+      <div class="task"><b>练习 4a · Lesen Sie Valentinas Liste und ihre Gedanken. Was hat sie schon erledigt? Kreuzen Sie an.</b>（读清单和她的想法：她已经办妥了哪几样？勾选。）清单照课本原样：<b>Notizen · Für Donnerstag:</b> Bluse (weiß) | Rock (schwarz) | Schuhe (bequem) | T-Shirt (weiß) | Speisekarte (aktuell)</div>
+      <figure><img src="assets/kb-s57-valentina.jpg" alt="Valentina 在街上看手机" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 57 Valentina（练习 4a 配图）</p>
+      <p class="otext"><span class="who">Valentinas Gedanken（她的想法）：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich muss noch das weiße T-Shirt waschen.<span class="zh">我还得洗那件白 T 恤。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die aktuelle Speisekarte ist in meiner Tasche.<span class="zh">最新菜单在我包里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die weiße Bluse habe ich, aber ich muss noch den schwarzen Rock kaufen.<span class="zh">白上衣我有，但还得买那条黑裙子。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dann ziehe ich die weiße Bluse mit dem schwarzen Rock an.<span class="zh">然后我就穿白上衣配黑裙子。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die bequemen Schuhe stehen im Schrank, die sind okay.<span class="zh">那双舒服的鞋在柜子里，没问题。</span></span>
+      </p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 4a · Was hat Valentina schon erledigt? 她已经办妥了哪几样？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Die weiße Bluse 白上衣</div>
+          <div class="opts"><button data-val="A">A schon erledigt</button><button data-val="B">B noch nicht erledigt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A schon erledigt。</b><span class='basis'>原文依据：„Die weiße Bluse habe ich, aber ich muss noch den schwarzen Rock kaufen.“</span> 解析：白上衣她已经有了。官方答案 4a：erledigt — Bluse (weiß)。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Der schwarze Rock 黑裙子</div>
+          <div class="opts"><button data-val="A">A schon erledigt</button><button data-val="B">B noch nicht erledigt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B noch nicht erledigt。</b><span class='basis'>原文依据：„… aber ich muss noch den schwarzen Rock kaufen.“</span> 解析：黑裙子还要去买。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Die bequemen Schuhe 舒服的鞋</div>
+          <div class="opts"><button data-val="A">A schon erledigt</button><button data-val="B">B noch nicht erledigt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A schon erledigt。</b><span class='basis'>原文依据：„Die bequemen Schuhe stehen im Schrank, die sind okay.“</span> 解析：鞋在柜子里，没问题。官方答案 4a：erledigt — Schuhe (bequem)。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Das weiße T-Shirt 白 T 恤</div>
+          <div class="opts"><button data-val="A">A schon erledigt</button><button data-val="B">B noch nicht erledigt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B noch nicht erledigt。</b><span class='basis'>原文依据：„Ich muss noch das weiße T-Shirt waschen.“</span> 解析：白 T 恤还要洗。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Die aktuelle Speisekarte 最新菜单</div>
+          <div class="opts"><button data-val="A">A schon erledigt</button><button data-val="B">B noch nicht erledigt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A schon erledigt。</b><span class='basis'>原文依据：„Die aktuelle Speisekarte ist in meiner Tasche.“</span> 解析：菜单已经在她包里了。官方答案 4a：erledigt — Speisekarte (aktuell)。</div>
+        </div>
+      </div>
+      <p class="otext"><span class="who">Valentinas Nachricht（试工后的消息，4c 完整版）：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gestern war mein Probetag.<span class="zh">昨天是我试工的日子。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles war gut: Die neuen Kollegen haben mir sehr geholfen und mir alles erklärt.<span class="zh">一切都很好：新同事们很帮我，把一切都给我讲清楚了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Gäste waren auch alle freundlich.<span class="zh">客人们也都很友好。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kein Wunder, bei der tollen Speisekarte.<span class="zh">难怪，有那么棒的菜单。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das leckere Essen ist wirklich eine Sensation!<span class="zh">美味的食物真是一绝！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der junge Koch ist ein Künstler!<span class="zh">那位年轻厨师是个艺术家！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Er macht aus den frischen Zutaten Delikatessen.<span class="zh">他用新鲜食材做出美味佳肴。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Nach der Arbeit durfte ich auch etwas essen!<span class="zh">下班后我还能吃点东西！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und das Beste ist: Ich habe den neuen Job!<span class="zh">最棒的是：我拿到这份新工作了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Der Chef hat mir heute Bescheid gegeben.<span class="zh">老板今天通知我了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen02_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Bis bald – Fortsetzung folgt …<span class="zh">回头见——未完待续……</span></span>
+      </p>
+      <figure><img src="assets/kb-s57-nachricht.jpg" alt="维也纳炸肉排配土豆沙拉" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· S. 57 练习 4c 配图（Schnitzel）</p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap05_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap05_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="task"><b>练习 4c · Ergänzen Sie die Nachricht von Valentina.</b>（补全 Valentina 的消息：在空格处填上形容词词尾。照课本原题呈现，不出选项；先自己填，再点开看答案。）<br>Gestern war mein Probetag. Alles war gut: (1) Die neu___ Kollegen haben mir sehr geholfen und mir alles erklärt. Die Gäste waren auch alle freundlich. Kein Wunder, (2) bei der toll___ Speisekarte. (3) Das lecker___ Essen ist wirklich eine Sensation! (4) Der jung___ Koch ist ein Künstler! Er macht (5) aus den frisch___ Zutaten Delikatessen. Nach der Arbeit durfte ich auch etwas essen! Und das Beste ist: Ich habe (6) den neu___ Job! Der Chef hat mir heute Bescheid gegeben. Bis bald – Fortsetzung folgt …</div>
+      <button class="detail-toggle" type="button">👀 练习 4c 参考答案（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>1 <b>-en</b>（die neuen Kollegen）· 2 <b>-en</b>（bei der tollen Speisekarte）· 3 <b>-e</b>（das leckere Essen）· 4 <b>-e</b>（der junge Koch）· 5 <b>-en</b>（aus den frischen Zutaten）· 6 <b>-en</b>（den neuen Job）</p><p>规律（见本章 kurz und klar 的 S. 63 表格）：定冠词后面，阳性/中性主格和阴性主格/宾格用 -e，其余大多用 -en。</p></div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">der Probetag, -e</td><td>名词（阳性）</td><td>试工日</td><td>Gestern war mein Probetag.</td></tr><tr><td class="de">der Kollege, -n / die Kollegin, -nen</td><td>名词</td><td>同事</td><td>Die neuen Kollegen</td></tr><tr><td class="de">der Gast, -¨e</td><td>名词（阳性）</td><td>客人</td><td>Die Gäste waren freundlich.</td></tr><tr><td class="de">lecker</td><td>形容词</td><td>美味的</td><td>Das leckere Essen</td></tr><tr><td class="de">die Sensation, -en</td><td>名词（阴性）</td><td>轰动之作、绝妙之物</td><td>eine Sensation</td></tr><tr><td class="de">der Koch, -¨e</td><td>名词（阳性）</td><td>厨师</td><td>Der junge Koch</td></tr><tr><td class="de">die Zutat, -en</td><td>名词（阴性）</td><td>食材、配料</td><td>aus den frischen Zutaten</td></tr><tr><td class="de">die Delikatesse, -n</td><td>名词（阴性）</td><td>美味佳肴</td><td>Delikatessen machen</td></tr><tr><td class="de">Bescheid geben</td><td>固定搭配</td><td>通知、告知结果</td><td>Der Chef hat mir Bescheid gegeben.</td></tr><tr><td class="de">aktuell</td><td>形容词</td><td>最新的、当前的</td><td>Die aktuelle Speisekarte</td></tr><tr><td class="de">bequem</td><td>形容词</td><td>舒服的</td><td>Die bequemen Schuhe</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">die weiße Bluse / der schwarze Rock / das weiße T-Shirt</div><div class="pzh">定冠词后形容词词尾：主格 der/das → -e，die → -e，复数 → -en（die bequemen Schuhe）　例句：Ich kaufe den schwarzen Rock.</div></div><div class="pat"><div class="pde">Ich muss noch den schwarzen Rock kaufen.</div><div class="pzh">我还得买那条黑裙子（müssen + 原形动词放句尾；den schwarzen Rock 是宾格）　例句：Ich muss noch das Formular ausfüllen.</div></div><div class="pat"><div class="pde">Dann ziehe ich die weiße Bluse mit dem schwarzen Rock an.</div><div class="pzh">然后我穿上白上衣配黑裙子（anziehen 可分动词拆开；mit + 第三格）　例句：Sie zieht den roten Mantel an.</div></div><div class="pat"><div class="pde">Kein Wunder, bei der tollen Speisekarte.</div><div class="pzh">难怪，有这么棒的菜单（口语省略句；bei + 第三格，der tollen）　例句：Kein Wunder, bei dem Wetter!</div></div></div>
+    </article>
+<article class="card" id="lesen03">
+      <span class="badge">课本 S. 60 · 练习 8b</span>
+      <h3 class="ctitle">Rund um den Ring 环城大道一周</h3>
+      <p class="csub">课本 S. 60 是一整页维也纳 Ringstraße 地图，配 A–D 四段短文和四张照片：城堡剧院、议会大厦、人民公园、博物馆区。练习 8b 在 S. 61：五个人想去不同的地方，把人和地点配对（互动题在下面）。</p>
+      <div class="task"><b>练习 8b · Sehen Sie die Fotos an und lesen Sie die Texte. Welcher Ort ist für welche Person interessant? Notieren Sie die Orte.</b>（看照片、读短文：哪个地点适合哪个人？记下地点。）</div>
+      <figure><img src="assets/kb-s60-ort-a.jpg" alt="Foto A 城堡剧院" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto A · S. 60 Burgtheater</p>
+      <p class="otext"><span class="who">Text A · Burgtheater：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Burgtheater ist das wichtigste Theater in Österreich.<span class="zh">城堡剧院是奥地利最重要的剧院。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Über 100 Schauspielerinnen und Schauspieler arbeiten hier, dazu kommen noch ungefähr 300 Angestellte in der Verwaltung und der Technik.<span class="zh">有 100 多位演员在这里工作，此外还有约 300 名行政和技术人员。</span></span>
+      </p>
+      <figure><img src="assets/kb-s60-ort-b.jpg" alt="Foto B 议会大厦" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto B · S. 60 Parlament</p>
+      <p class="otext"><span class="who">Text B · Parlament：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>An der Ringstraße gibt es nicht nur Kunst und Kultur, hier macht man auch Politik.<span class="zh">环城大道旁不只有艺术和文化，这里也搞政治。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Rathaus von Wien steht direkt neben dem Parlament.<span class="zh">维也纳市政厅就在议会大厦旁边。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hier machen die Politiker neue Gesetze.<span class="zh">政治家们在这里制定新法律。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Gebäude von Theophil Hansen ist 160 Jahre alt.<span class="zh">Theophil Hansen 设计的这座建筑已有 160 年历史。</span></span>
+      </p>
+      <figure><img src="assets/kb-s60-ort-c.jpg" alt="Foto C 人民公园咖啡馆" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto C · S. 60 Volksgarten</p>
+      <p class="otext"><span class="who">Text C · Volksgarten：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ruhe und Entspannung finden Wiener und Touristen im Volksgarten.<span class="zh">维也纳人和游客在人民公园找到宁静与放松。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Sommer kann man in zwei Lokalen Pause machen.<span class="zh">夏天可以在两家餐馆休息。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Fans von Kaiserin Sisi sind hier genauso gerne wie Freunde von Partys.<span class="zh">茜茜皇后的粉丝和喜欢派对的人一样喜欢来这里。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie feiern nachts in der Volksgarten Clubdisco.<span class="zh">他们晚上在人民公园俱乐部迪斯科庆祝。</span></span>
+      </p>
+      <figure><img src="assets/kb-s60-ort-d.jpg" alt="Foto D 博物馆区" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto D · S. 60 Museumsquartier</p>
+      <p class="otext"><span class="who">Text D · Museumsquartier：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hinter den großen, alten Museen an der Ringstraße ist das Museumsquartier.<span class="zh">环城大道旁那些宏大古老的博物馆后面，就是博物馆区。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Moderne Kunst finden die Besucher in zwei Gebäuden: dem mumok und dem Museum Leopold.<span class="zh">游客在两座建筑里能看到现代艺术：mumok 现代艺术馆和利奥波德博物馆。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_Lesen03_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Dort gibt es auch viele Bilder von Egon Schiele und anderen österreichischen Malern.<span class="zh">那里还有埃贡·席勒和其他奥地利画家的许多画作。</span></span>
+      </p>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap05_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap05_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8b · Welcher Ort ist für welche Person interessant? 哪个地点适合哪个人？</div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">1. Nadja geht am Ring spazieren und braucht eine Pause. Nadja 想休息一下，她去哪里？</div>
+          <div class="opts"><button data-val="A">A das Burgtheater</button><button data-val="B">B das Parlament</button><button data-val="C">C der Volksgarten</button><button data-val="D">D das Museumsquartier</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C der Volksgarten。</b><span class='basis'>原文依据（Text C）：„Ruhe und Entspannung finden Wiener und Touristen im Volksgarten. Im Sommer kann man in zwei Lokalen Pause machen.“</span> 解析：想休息、找安静的地方，去人民公园。官方答案 8b：1 C。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">2. Francisco möchte mehr über österreichische Künstler wissen. Francisco 想了解奥地利艺术家，他去哪里？</div>
+          <div class="opts"><button data-val="A">A das Burgtheater</button><button data-val="B">B das Parlament</button><button data-val="C">C der Volksgarten</button><button data-val="D">D das Museumsquartier</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D das Museumsquartier。</b><span class='basis'>原文依据（Text D）：„Dort gibt es auch viele Bilder von Egon Schiele und anderen österreichischen Malern.“</span> 解析：博物馆区有席勒等奥地利画家的画作。官方答案 8b：2 D。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Aysu interessiert sich für Politik. Aysu 对政治感兴趣，她去哪里？</div>
+          <div class="opts"><button data-val="A">A das Burgtheater</button><button data-val="B">B das Parlament</button><button data-val="C">C der Volksgarten</button><button data-val="D">D das Museumsquartier</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B das Parlament。</b><span class='basis'>原文依据（Text B）：„An der Ringstraße gibt es nicht nur Kunst und Kultur, hier macht man auch Politik. … Hier machen die Politiker neue Gesetze.“</span> 解析：政治和法律在议会大厦。官方答案 8b：3 B。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">4. Steffi möchte nachts ausgehen. Steffi 晚上想出去玩，她去哪里？</div>
+          <div class="opts"><button data-val="A">A das Burgtheater</button><button data-val="B">B das Parlament</button><button data-val="C">C der Volksgarten</button><button data-val="D">D das Museumsquartier</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C der Volksgarten。</b><span class='basis'>原文依据（Text C）：„Sie feiern nachts in der Volksgarten Clubdisco.“</span> 解析：晚上去人民公园的俱乐部迪斯科。官方答案 8b：4 C (Volksgarten Clubdisco)。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Oscar und Claas sehen gerne Dramen und Komödien. 两人喜欢看戏剧和喜剧，他们去哪里？</div>
+          <div class="opts"><button data-val="A">A das Burgtheater</button><button data-val="B">B das Parlament</button><button data-val="C">C der Volksgarten</button><button data-val="D">D das Museumsquartier</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A das Burgtheater。</b><span class='basis'>原文依据（Text A）：„Das Burgtheater ist das wichtigste Theater in Österreich.“</span> 解析：戏剧和喜剧在剧院演出，城堡剧院是奥地利最重要的剧院。官方答案 8b：5 A。</div>
+        </div>
+      </div>
+      <button class="detail-toggle" type="button">📚 本篇重点词汇与核心句式（点开）</button>
+      <div class="detail"><h4><span class='dot'></span>重点词汇（只收原文真出现的词）</h4><table class="vocab"><tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr><tr><td class="de">die Ringstraße</td><td>名词（阴性）</td><td>环城大道（维也纳）</td><td>An der Ringstraße</td></tr><tr><td class="de">das Rathaus, -¨er</td><td>名词（中性）</td><td>市政厅</td><td>Das Rathaus von Wien</td></tr><tr><td class="de">das Parlament, -e</td><td>名词（中性）</td><td>议会（大厦）</td><td>neben dem Parlament</td></tr><tr><td class="de">das Gesetz, -e</td><td>名词（中性）</td><td>法律</td><td>neue Gesetze machen</td></tr><tr><td class="de">die Entspannung</td><td>名词（阴性）</td><td>放松</td><td>Ruhe und Entspannung</td></tr><tr><td class="de">das Lokal, -e</td><td>名词（中性）</td><td>餐馆、酒馆</td><td>in zwei Lokalen</td></tr><tr><td class="de">die Kaiserin, -nen</td><td>名词（阴性）</td><td>皇后、女皇</td><td>Kaiserin Sisi</td></tr><tr><td class="de">der Besucher, –</td><td>名词（阳性）</td><td>参观者、游客</td><td>die Besucher</td></tr><tr><td class="de">der Maler, –</td><td>名词（阳性）</td><td>画家</td><td>österreichischen Malern</td></tr><tr><td class="de">die Verwaltung</td><td>名词（阴性）</td><td>行政、管理部门</td><td>in der Verwaltung</td></tr></table><h4><span class='dot'></span>核心句式</h4><div class="pat"><div class="pde">An der Ringstraße gibt es nicht nur Kunst und Kultur, hier macht man auch Politik.</div><div class="pzh">环城大道旁不只有艺术文化，这里也搞政治（nicht nur …, auch … 不仅……也……）　例句：Es gibt nicht nur Kaffee, sondern auch Kuchen.</div></div><div class="pat"><div class="pde">Fans von Kaiserin Sisi sind hier genauso gerne wie Freunde von Partys.</div><div class="pzh">茜茜的粉丝和派对爱好者一样喜欢来这儿（genauso … wie 同级比较）　例句：Er ist genauso groß wie ich.</div></div><div class="pat"><div class="pde">Ruhe und Entspannung finden Wiener und Touristen im Volksgarten.</div><div class="pzh">宾语提前的语序：动词仍在第二位（Ruhe … finden 人们）　例句：Den Kaffee trinke ich morgens.</div></div></div>
+    </article>
+    </div>
+  </section>
+
+<section class="module" id="kurzundklar">
+    <div class="mod-head">
+      <h2>kurz und klar · 句式与语法总结</h2>
+      <p class="meta">照课本 <b>S. 63</b> 总结页 „kurz und klar: Redemittel und Grammatik“ 原样整理。能成句的句子都配了 🔊 合成朗读；带 „…“ 的框架句式照原页呈现、不配音；带 „/“ 的变体句式录第一个变体。</p>
+    </div>
+    <div class="cards">
+    <article class="card">
+      <span class="badge">课本 S. 63 · kurz und klar</span>
+      <h3 class="ctitle">Redemittel und Grammatik</h3>
+      <h4><span class="dot"></span>höflich um etwas bitten 礼貌地请求（照原页三档礼貌程度，例句配 🔊）</h4>
+      <p class="otext">🙂 直接（祈使句）：<br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Gib mir bitte die Nummer.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Holt mich bitte ab.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sperren Sie bitte meine Karte.</span><br>
+      🙂🙂 礼貌（können + bitte）：<br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Kannst du mir bitte die Nummer geben?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Könnt ihr mich bitte abholen?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Können Sie bitte meine Karte sperren?</span><br>
+      🙂🙂🙂 最礼貌（Konjunktiv II: könnte）：<br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Könntest du mir bitte die Nummer geben?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Könntet ihr mich bitte abholen?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Könnten Sie bitte meine Karte sperren?</span></p>
+      <h4><span class="dot"></span>eine Stadt beschreiben 描述一座城市（问题配 🔊，回答多为框架句式，照原页呈现）</h4>
+      <p class="otext">
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wie groß ist die Stadt?</span><br>
+      <span class="sent">Die Stadt ist groß / nicht so groß / klein.</span>（变体例句：<span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wo liegt die Stadt?</span>）<br>
+      <span class="sent">… Menschen leben in …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was ist Ihnen wichtig?</span><br>
+      <span class="sent">… liegt im Norden/Süden/Osten/Westen von …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was gefällt Ihnen?</span><br>
+      <span class="sent">Mir ist wichtig, dass …</span><br>
+      <span class="sent">Ich finde gut/wichtig, dass …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Was finden Sie schön?</span><br>
+      <span class="sent">Mir gefällt besonders / nicht so gut, dass …</span><br>
+      <span class="sent">Zum Beispiel gefällt mir (nicht), dass …</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Stadt ist groß.</span><br>
+      <span class="sent">Ich finde schön / weniger schön, dass …</span><br>
+      <span class="sent">… finde ich (nicht so) gut, weil …</span></p>
+      <h4><span class="dot"></span>Adjektive nach dem bestimmten Artikel 定冠词后的形容词词尾（照原页表格）</h4>
+      <table class="vocab">
+        <tr><th></th><th>der</th><th>das</th><th>die</th><th>die (Plural)</th></tr>
+        <tr><td class="de">Nominativ</td><td>der schwarze Rock</td><td>das weiße T-Shirt</td><td>die weiße Bluse</td><td>die bequemen Schuhe</td></tr>
+        <tr><td class="de">Akkusativ</td><td>den schwarzen Rock</td><td>das weiße T-Shirt</td><td>die weiße Bluse</td><td>die bequemen Schuhe</td></tr>
+        <tr><td class="de">Dativ</td><td>dem schwarzen Rock</td><td>dem weißen T-Shirt</td><td>der weißen Bluse</td><td>den bequemen Schuhen</td></tr>
+      </table>
+      <p>点睛：只有五个格是 -e（阳性主格、中性主格/宾格、阴性主格/宾格），其余全部 -e<b>n</b>；复数第三格名词还要加 -n（den bequemen Schuhen）。</p>
+      <h4><span class="dot"></span>Präpositionen 介词：ohne + Akkusativ，mit + Dativ（例句配 🔊）</h4>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ohne Ihren Pass können Sie nicht reisen.</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Mit einem Pass dürfen Sie über die Grenze fahren.</span></p>
+      <p>点睛：ohne（没有）后接第四格，mit（带着、用）后接第三格——练习 5d 的句子就是这两条规则的练习。</p>
+      <h4><span class="dot"></span>Konjunktiv II: könnte 第二虚拟式（照原页表格，例句配 🔊）</h4>
+      <table class="vocab">
+        <tr><th></th><th>Präteritum</th><th>Konjunktiv II</th></tr>
+        <tr><td class="de">ich</td><td>konnte</td><td>könnte</td></tr>
+        <tr><td class="de">du</td><td>konntest</td><td>könntest</td></tr>
+        <tr><td class="de">er/es/sie</td><td>konnte</td><td>könnte</td></tr>
+        <tr><td class="de">wir</td><td>konnten</td><td>könnten</td></tr>
+        <tr><td class="de">ihr</td><td>konntet</td><td>könntet</td></tr>
+        <tr><td class="de">sie/Sie</td><td>konnten</td><td>könnten</td></tr>
+      </table>
+      <p class="otext"><span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Könnte ich mal schnell telefonieren?</span><br>
+      <span class="sent"><button class="sentplay" data-src="audio/sent/Kap05_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Könnten Sie mir bitte kurz helfen?</span></p>
+      <p>原页句式说明：Könnte ich mal schnell telefonieren? / Könnten Sie mir bitte kurz helfen? —— könnte 放在句首提问，不定式（Infinitiv）放在句尾（Satzende: Infinitiv）。点睛：könnte 就是把 konnte 的 o 加上变音符号 ¨，专门用来把请求说得更礼貌。</p>
+      <p class="audio-note">🔊 本板块朗读为<b>合成音频</b>（AI 配音，非原版录音），共 19 句。</p>
+    </article>
+    </div>
+  </section>
+
+<section class="module" id="hoeren">
+    <div class="mod-head">
+      <h2>Hören · 听力精讲</h2>
+      <p class="meta">第 5 章共 <b>7 组、12 段听力（音频 1.40–1.51）</b>，全部使用 Reese 提供的<b>出版社原版 MP3</b>，不是合成音；音频与课本编号的对应按文件顺序与时长核对。做法：先听原版录音做题 → 再展开听力原文核对（原文默认折叠，点句可看中文）。</p>
+    </div>
+    <div class="cards">
+<article class="card">
+      <span class="badge">课本 S. 54–55 · 练习 1 · 音频 1.40–1.42</span>
+      <h3 class="ctitle">Was ist wichtig in einer Stadt? 城市里什么重要？</h3>
+      <p class="csub">练习 1a 先看六张照片（S. 54 的 A、B 与 S. 55 的 C–F），把照片配给六个地点；1b 是六个地点的词汇网（答案池在下面逐条折叠）；1c 听三个人谈自己的工作：他们在哪里工作、对工作怎么看？先听录音做笔记，再展开官方 Stichpunkte 核对。</p>
+      <div class="task"><b>练习 1a · Was ist wichtig in einer Stadt? Sehen Sie die Fotos an und ordnen Sie zu.（看照片并配对：das Krankenhaus | die Müllabfuhr und die Straßenreinigung | das Restaurant | die Behörde / das Amt | die öffentlichen Verkehrsmittel | die Polizei）</b></div>
+      <figure><img src="assets/kb-s54-foto-a.jpg" alt="Foto A 有轨电车" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto A · S. 54</p>
+      <figure><img src="assets/kb-s54-foto-b.jpg" alt="Foto B 餐馆服务员" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto B · S. 54</p>
+      <figure><img src="assets/kb-s55-foto-c.jpg" alt="Foto C GENEHMIGT 印章" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto C · S. 55（印章文字 „GENEHMIGT“ 与原图一致）</p>
+      <figure><img src="assets/kb-s55-foto-d.jpg" alt="Foto D 警车与警犬" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto D · S. 55</p>
+      <figure><img src="assets/kb-s55-foto-e.jpg" alt="Foto E 橙色垃圾桶" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto E · S. 55（桶身文字 „VOLLTTREFFER“ 与原图一致）</p>
+      <figure><img src="assets/kb-s55-foto-f.jpg" alt="Foto F 救护车" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Foto F · S. 55</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 1a · Ordnen Sie die Fotos zu. 把照片配给地点</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Foto A（S. 54）zeigt …</div>
+          <div class="opts"><button data-val="A">A die öffentlichen Verkehrsmittel</button><button data-val="B">B das Restaurant</button><button data-val="C">C die Behörde / das Amt</button><button data-val="D">D die Polizei</button><button data-val="E">E die Müllabfuhr und die Straßenreinigung</button><button data-val="F">F das Krankenhaus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A die öffentlichen Verkehrsmittel。</b><span class='basis'>原文依据：照片 A 是维也纳的有轨电车（Straßenbahn）。</span> 解析：官方答案 1a：A die öffentlichen Verkehrsmittel。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Foto B（S. 54）zeigt …</div>
+          <div class="opts"><button data-val="A">A die öffentlichen Verkehrsmittel</button><button data-val="B">B das Restaurant</button><button data-val="C">C die Behörde / das Amt</button><button data-val="D">D die Polizei</button><button data-val="E">E die Müllabfuhr und die Straßenreinigung</button><button data-val="F">F das Krankenhaus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B das Restaurant。</b><span class='basis'>原文依据：照片 B 是餐馆里的服务员在摆桌。</span> 解析：官方答案 1a：B das Restaurant。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">3. Foto C（S. 55）zeigt …</div>
+          <div class="opts"><button data-val="A">A die öffentlichen Verkehrsmittel</button><button data-val="B">B das Restaurant</button><button data-val="C">C die Behörde / das Amt</button><button data-val="D">D die Polizei</button><button data-val="E">E die Müllabfuhr und die Straßenreinigung</button><button data-val="F">F das Krankenhaus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C die Behörde / das Amt。</b><span class='basis'>原文依据：照片 C 是盖着 „GENEHMIGT“（已批准）印章的文件。</span> 解析：官方答案 1a：C die Behörde/das Amt。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">4. Foto D（S. 55）zeigt …</div>
+          <div class="opts"><button data-val="A">A die öffentlichen Verkehrsmittel</button><button data-val="B">B das Restaurant</button><button data-val="C">C die Behörde / das Amt</button><button data-val="D">D die Polizei</button><button data-val="E">E die Müllabfuhr und die Straßenreinigung</button><button data-val="F">F das Krankenhaus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：D die Polizei。</b><span class='basis'>原文依据：照片 D 是写着 „POLIZEI“ 的警车和一条警犬。</span> 解析：官方答案 1a：D die Polizei。</div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">5. Foto E（S. 55）zeigt …</div>
+          <div class="opts"><button data-val="A">A die öffentlichen Verkehrsmittel</button><button data-val="B">B das Restaurant</button><button data-val="C">C die Behörde / das Amt</button><button data-val="D">D die Polizei</button><button data-val="E">E die Müllabfuhr und die Straßenreinigung</button><button data-val="F">F das Krankenhaus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：E die Müllabfuhr und die Straßenreinigung。</b><span class='basis'>原文依据：照片 E 是橙色的垃圾桶（Mülltonne）。</span> 解析：官方答案 1a：E die Müllabfuhr und die Straßenreinigung。</div>
+        </div>
+        <div class="qitem" data-answer="F">
+          <div class="qstem">6. Foto F（S. 55）zeigt …</div>
+          <div class="opts"><button data-val="A">A die öffentlichen Verkehrsmittel</button><button data-val="B">B das Restaurant</button><button data-val="C">C die Behörde / das Amt</button><button data-val="D">D die Polizei</button><button data-val="E">E die Müllabfuhr und die Straßenreinigung</button><button data-val="F">F das Krankenhaus</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：F das Krankenhaus。</b><span class='basis'>原文依据：照片 F 是带红十字的救护车（Krankenwagen）。</span> 解析：官方答案 1a：F das Krankenhaus。</div>
+        </div>
+      </div>
+      <div class="task"><b>练习 1c · Hören Sie die Personen. Wo arbeiten sie und was sagen sie über ihre Arbeit? Machen Sie Notizen.</b>（听三个人说：他们在哪里工作？对工作怎么看？做笔记。）</div>
+      <p style='margin-top:10px'><b>1.40 · Person 1</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-40_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.41 · Person 2</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-41_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.42 · Person 3</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-42_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">👀 练习 1b 词汇网参考答案 · die öffentlichen Verkehrsmittel（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>transportieren, der Gast, die Straßenbahn, die Sicherheit, der Fahrer / die Fahrerin</p></div><button class="detail-toggle" type="button">👀 练习 1b 词汇网参考答案 · das Restaurant（点开看）</button>
+      <div class="detail"><p>sich kümmern, servieren, bestellen, die Spezialität probieren, sauber machen, bedienen, aufräumen, der Gast</p></div><button class="detail-toggle" type="button">👀 练习 1b 词汇网参考答案 · die Behörde / das Amt（点开看）</button>
+      <div class="detail"><p>Angaben prüfen, ausfüllen, genehmigen, der Antrag, das Dokument, die Ordnung, das Formular, der Pass, der Beamte / die Beamtin</p></div><button class="detail-toggle" type="button">👀 练习 1b 词汇网参考答案 · die Polizei（点开看）</button>
+      <div class="detail"><p>sich kümmern, beschützen, helfen, die Sicherheit, die Ordnung, der Pass, der Beamte / die Beamtin</p></div><button class="detail-toggle" type="button">👀 练习 1b 词汇网参考答案 · die Müllabfuhr und die Straßenreinigung（点开看）</button>
+      <div class="detail"><p>leeren, einsammeln, transportieren, sauber machen, der Müll, die Mülltonne</p></div><button class="detail-toggle" type="button">👀 练习 1b 词汇网参考答案 · das Krankenhaus（点开看）</button>
+      <div class="detail"><p>sich kümmern, helfen, sauber machen, krank sein, pflegen, die Operation, der/die Patient/-in, das Formular</p></div><button class="detail-toggle" type="button">👀 练习 1c 笔记参考答案（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p><b>Person 1</b> arbeitet im Krankenhaus als Krankenpfleger: unterschiedliche Arbeitszeiten, Spät- und Nachtdienste; anstrengend, aber auch toll; kann Menschen helfen, wichtiger Beruf</p><p><b>Person 2</b> arbeitet im Bürgeramt: nicht langweilig; viel Kontakt mit Menschen; erlebt jeden Tag Überraschungen; berät bei Dokumenten; stellt Formulare für Pass zusammen; hilft</p><p><b>Person 3</b> arbeitet bei der Müllabfuhr als Müllmann: Traumberuf von Kindern, aber nicht von Erwachsenen; Arbeit ist sehr wichtig; Leute haben Respekt vor der Arbeit; lustige und informative Kampagne über die Arbeit; kümmern sich um den Müll, machen alles sauber; nicht leicht; ist viel unterwegs und draußen; im Winter oder bei Regen nicht so schön</p></div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><h4><span class='dot'></span>1.40 · Person 1 (Krankenpfleger)</h4><p class='otext'><span class="sent">Ich arbeite hier schon seit vier Jahren und ich mag meine Arbeit.<span class="zh">我在这里工作已经四年了，我喜欢我的工作。</span></span><span class="sent">Aber der Job ist nicht einfach.<span class="zh">但这份工作不轻松。</span></span><span class="sent">Meine Arbeitszeiten sind immer unterschiedlich: Mal arbeite ich von sechs bis zwei Uhr, mal habe ich Nachtdienst von Viertel vor neun bis Viertel nach sechs – oder ich arbeite am Nachmittag von eins bis Viertel nach neun abends.<span class="zh">我的工作时间总是不一样：有时从六点上到两点，有时上夜班从八点三刻到六点一刻，或者下午从一点上到晚上九点一刻。</span></span><span class="sent">Das ist schon anstrengend, aber auch toll.<span class="zh">这确实很累，但也很棒。</span></span><span class="sent">Wenn ich Spätdienst hab', kann ich am Vormittag viel erledigen und die Geschäfte sind leer, weil alle anderen arbeiten.<span class="zh">上晚班时，我上午能办很多事，商店里也没人，因为其他人都在上班。</span></span><span class="sent">Das Schönste an meinem Beruf als Krankenpfleger ist, dass ich Leuten helfen kann.<span class="zh">作为一名护理员，我的职业最美好的一点是能帮助别人。</span></span><span class="sent">In einer Stadt wie Wien mit so vielen Menschen ist mein Beruf wichtig: Es werden immer Leute krank und natürlich gibt es auch jeden Tag Unfälle.<span class="zh">在维也纳这样人多的城市，我的职业很重要：总会有人生病，当然每天也会发生事故。</span></span></p><h4><span class='dot'></span>1.41 · Person 2 (Bürgeramt)</h4><p class='otext'><span class="sent">Also, viele Menschen denken, dass mein Beruf langweilig ist.<span class="zh">嗯，很多人觉得我的职业很无聊。</span></span><span class="sent">Das stimmt aber gar nicht.<span class="zh">但根本不是这样。</span></span><span class="sent">Mir gefällt mein Beruf hier im Bürgeramt: Ich habe viel Kontakt mit Menschen und erlebe jeden Tag Überraschungen.<span class="zh">我喜欢在市民服务中心的工作：我和很多人打交道，每天都有新鲜事。</span></span><span class="sent">Die Leute kommen zu mir, weil sie Dokumente brauchen, und ich berate sie und gebe Ihnen die Dokumente, wenn alles in Ordnung ist.<span class="zh">人们来找我是因为需要证件，我为他们咨询，一切无误时就把证件发给他们。</span></span><span class="sent">Da passiert jeden Tag etwas Neues.<span class="zh">每天都有新事情发生。</span></span><span class="sent">Letzte Woche zum Beispiel habe ich einer Frau geholfen, alle Formulare für Ihren Pass zusammenzustellen.<span class="zh">比如上周，我帮一位女士把她护照的全部表格都备齐了。</span></span><span class="sent">Sie war so froh, dass ich ihr geholfen habe.<span class="zh">她特别高兴，因为我帮了她。</span></span></p><h4><span class='dot'></span>1.42 · Person 3 (Müllmann)</h4><p class='otext'><span class="sent">Ich bin Müllmann, das ist ein Traumberuf von vielen Kindern.<span class="zh">我是垃圾清运工，这是很多孩子梦想的职业。</span></span><span class="sent">Erwachsene wählen diesen Beruf eher selten.<span class="zh">成年人却很少选择这个职业。</span></span><span class="sent">Aber: Besonders in einer großen Stadt ist unsere Arbeit sehr wichtig.<span class="zh">但是：尤其在大城市，我们的工作非常重要。</span></span><span class="sent">Ohne uns gäbe es riesengroße Probleme.<span class="zh">没有我们，会出现天大的问题。</span></span><span class="sent">Zum Glück haben die Leute inzwischen viel mehr Respekt vor unserer Arbeit.<span class="zh">幸好，如今人们对我们的工作多了许多尊重。</span></span><span class="sent">Ich glaube, das ist so, weil die Menschen viel mehr an die Natur denken.<span class="zh">我想，这是因为人们更加重视自然了。</span></span><span class="sent">Außerdem gibt es seit einiger Zeit eine Kampagne für unsere Arbeit.<span class="zh">此外，一段时间以来有一场为我们的工作做的宣传活动。</span></span><span class="sent">Die ist informativ und gleichzeitig sehr lustig.<span class="zh">它既有信息量，又非常有趣。</span></span><span class="sent">Die Leute grüßen mich und meine Kollegen jetzt oft freundlich.<span class="zh">人们现在常友好地向我和同事们打招呼。</span></span><span class="sent">Wir merken, dass sie froh sind, dass wir uns um den Müll kümmern und alles sauber machen.<span class="zh">我们能感受到，他们很高兴我们来处理垃圾、把一切打扫干净。</span></span><span class="sent">Mein Beruf ist nicht leicht, aber ich mag ihn.<span class="zh">我的职业不轻松，但我喜欢它。</span></span><span class="sent">Ich bin viel unterwegs und draußen und kenne mich in der Stadt gut aus.<span class="zh">我经常在外面跑，对这座城市很熟悉。</span></span><span class="sent">Nur im Winter oder wenn es regnet, träume ich manchmal von einem Bürojob.<span class="zh">只有冬天或下雨时，我有时才会梦想一份办公室工作。</span></span></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>der Krankenpfleger, –</b> 男护理员　· <b>der Nachtdienst, -e</b> 夜班　· <b>das Bürgeramt, -¨er</b> 市民服务中心　· <b>das Formular, -e</b> 表格　· <b>die Müllabfuhr</b> 垃圾清运　· <b>sich um den Müll kümmern</b> 处理垃圾　· <b>der Respekt</b> 尊重</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 56 · 练习 3 · 音频 1.43</span>
+      <h3 class="ctitle">Das Vorstellungsgespräch 求职面试</h3>
+      <p class="csub">Valentina Sanzin 到餐馆面试，经理 Kassian Badura 问了她的经验、工作时间和试工安排。练习 3a/3b 先想想面试会问什么（参考问题在下面折叠），3c 听完判断六个说法 richtig 还是 falsch。</p>
+      <div class="task"><b>练习 3c · Hören Sie noch einmal. Welche Aussagen sind richtig? Kreuzen Sie an.（再听一遍：哪些说法正确？勾选。）</b></div>
+      <p style='margin-top:10px'><b>1.43 · Vorstellungsgespräch Valentina Sanzin</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-43_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">👀 练习 3a/3b 参考 · 面试中听到的问题（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>Haben Sie Erfahrung (im Gastronomiebereich)? · Wie oft können Sie (denn bei uns) arbeiten? · Können Sie auch spontan arbeiten? · Können Sie am … um … zur Probe arbeiten? · Wie ist das mit der Kleidung? / Was soll ich anziehen? · Darf ich fragen, wie es mit der Bezahlung ist?</p><p>3a 还可以问（Lösungen 补充）：Wie sind die Arbeitszeiten? Wann kann ich bei Ihnen / können Sie bei uns anfangen? Kennen Sie sich mit … aus? Was muss ich bei der Arbeit / sonst noch beachten?</p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 3c · Welche Aussagen sind richtig? 哪些说法正确？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Valentina hat noch nie in einem Restaurant gearbeitet.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B falsch。</b><span class='basis'>原文依据：„ich habe in Argentinien schon in zwei Restaurants gearbeitet.“</span> 解析：她在阿根廷已经在两家餐馆工作过。官方答案 3c：1 f。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. An der Bar arbeiten zwei Personen.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B falsch。</b><span class='basis'>原文依据：„An der Bar ist auch immer eine Person …“</span> 解析：吧台只有一个人；两到三人是服务区（Service）。官方答案 3c：2 f。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Valentina kann auch spontan arbeiten.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A richtig。</b><span class='basis'>原文依据：„Können Sie also auch spontan arbeiten?“ – „Ja, natürlich. Das kann ich machen.“</span> 解析：她明确说可以临时顶班。官方答案 3c：3 r。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Valentina arbeitet nächsten Donnerstag im Restaurant.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A richtig。</b><span class='basis'>原文依据：„Können Sie denn nächsten Donnerstag um 17:00 Uhr kommen und zur Probe arbeiten?“ – „Ja, sehr gerne.“</span> 解析：下周四她来试工（Probearbeiten）。官方答案 3c：4 r。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">5. Valentina darf bunte Kleidung tragen.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B falsch。</b><span class='basis'>原文依据：„die Kellnerinnen und Kellner tragen hier alle immer ein Hemd oder eine Bluse in Weiß und eine Hose oder einen Rock in Schwarz.“</span> 解析：只能穿白上衣配黑裤子/黑裙子，不能穿彩色衣服。官方答案 3c：5 f。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Valentina findet die Bezahlung okay.</div>
+          <div class="opts"><button data-val="A">A richtig</button><button data-val="B">B falsch</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A richtig。</b><span class='basis'>原文依据：„wir zahlen pro Stunde 12,50 Euro und da kommt dann noch das Trinkgeld dazu.“ – „Alles klar, das ist in Ordnung.“</span> 解析：时薪 12.50 欧元加小费，她表示没问题。官方答案 3c：6 r。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">○ Valentina Sanzin：</span><span class="sent">Guten Tag, mein Name ist Valentina Sanzin. Ich habe einen Termin mit Herrn Badura.<span class="zh">您好，我叫 Valentina Sanzin。我和 Badura 先生约好了。</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Ach, hallo Frau Sanzin, ich bin Kassian Badura. Schön, dass Sie da sind. Setzen wir uns doch am besten hier hin.<span class="zh">啊，您好，Sanzin 女士，我就是 Kassian Badura。很高兴您来了。我们最好就坐这儿吧。</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Danke.<span class="zh">谢谢。</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Also, dann erzählen Sie doch mal: Haben Sie schon Erfahrung im Gastronomiebereich?<span class="zh">那么请您说说：您有餐饮业方面的工作经验吗？</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Ja, also, ich habe in Argentinien schon in zwei Restaurants gearbeitet. Im ersten habe ich drei Jahre gearbeitet, zwei bis drei Mal in der Woche abends. Im zweiten Restaurant habe ich ein Jahr lang gearbeitet, dann bin ich nach Wien gekommen. Die Arbeit im Restaurant macht mir viel Spaß und ich möchte auch hier gerne in einem Restaurant arbeiten.<span class="zh">有的，我在阿根廷已经在两家餐馆工作过。第一家干了三年，每周两到三个晚上。第二家干了一年，然后我来到维也纳。我很喜欢餐馆的工作，也想在这里的餐馆工作。</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Na, das hört sich doch gut an. Dann erzähle ich Ihnen ein bisschen über unser Restaurant. Also, unser Restaurant ist klein, aber fein. Die Leute kommen zu uns, weil sie gut essen möchten. Wir haben zwei Köche, die abwechselnd arbeiten, und immer zwei Helfer in der Küche. An der Bar ist auch immer eine Person und im Service arbeiten zwei bis drei Personen.<span class="zh">嗯，听起来不错。那我给您介绍一下我们的餐馆。我们餐馆小而精。客人来我们这儿，是因为想吃得好。我们有两位厨师轮班，厨房里总有两位帮工。吧台也总有一名员工，服务区有两到三人。</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Hmm.<span class="zh">嗯。</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Wie oft können Sie denn bei uns arbeiten?<span class="zh">您每周能来我们这儿工作几次？</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Ich bin flexibel, ich arbeite gern drei bis vier Mal in der Woche abends. Die Wochentage sind mir egal. Ich kann so arbeiten, wie es nötig ist. Das ist kein Problem für mich.<span class="zh">我时间很灵活，喜欢每周三到四个晚上工作。星期几都无所谓。需要我怎么排班都可以，对我没问题。</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Das ist gut. Können Sie also auch spontan arbeiten? Bei schönem Wetter sitzen die Leute auch draußen und wir brauchen mehr Personal.<span class="zh">那很好。您也能临时顶班吗？天气好时客人也坐在外面，我们需要更多人手。</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Ja, natürlich. Das kann ich machen.<span class="zh">当然可以，我能做到。</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Sehr gut. Können Sie denn nächsten Donnerstag um 17:00 Uhr kommen und zur Probe arbeiten? So ungefähr bis 22:00 Uhr?<span class="zh">很好。那您下周四下午 5 点能来试工吗？大概到晚上 10 点。</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Ja, sehr gerne. Wie ist das mit der Kleidung? Was soll ich anziehen?<span class="zh">好的，很乐意。着装方面有什么要求？我该穿什么？</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Also, die Kellnerinnen und Kellner tragen hier alle immer ein Hemd oder eine Bluse in Weiß und eine Hose oder einen Rock in Schwarz. Das ist wichtig. Am besten haben Sie auch immer noch ein T-Shirt oder eine Bluse in Weiß hier – wenn mal ein kleiner Unfall passiert …<span class="zh">我们这里的服务员都穿白色衬衫或白色上衣，配黑色裤子或裙子。这一点很重要。最好再多备一件白 T 恤或白上衣放这儿，万一出点小状况……</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Okay, ja, das bringe ich gleich am Donnerstag mit. Und darf ich fragen, wie es mit der Bezahlung ist?<span class="zh">好的，我周四就带过来。请问，我能问一下工资待遇吗？</span></span><br><span class="who">● Kassian Badura：</span><span class="sent">Ja, natürlich. Also, wir zahlen pro Stunde 12,50 Euro und da kommt dann noch das Trinkgeld dazu.<span class="zh">当然可以。我们每小时付 12.50 欧元，另外还有小费。</span></span><br><span class="who">○ Valentina Sanzin：</span><span class="sent">Alles klar, das ist in Ordnung.<span class="zh">明白了，没问题。</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>die Erfahrung, -en</b> 经验　· <b>der Gastronomiebereich, -e</b> 餐饮业　· <b>abwechselnd arbeiten</b> 轮班工作　· <b>spontan</b> 临时、随时　· <b>zur Probe arbeiten</b> 试工　· <b>das Trinkgeld, -er</b> 小费　· <b>die Bezahlung</b> 报酬、工资</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 56 · Gut gesagt · 音频 1.44</span>
+      <h3 class="ctitle">Gut gesagt: Wenn man sich kennenlernt 初次见面的说法</h3>
+      <p class="csub">课本边栏的发音小栏目：第一次见面时怎么介绍自己、怎么回应。音频 1.44 是一小段三人互相介绍的示范，没有标准答案题，听原版录音跟读即可。</p>
+      <div class="task"><b>Gut gesagt · Hören Sie und sprechen Sie nach.（听并跟读。）</b></div>
+      <p style='margin-top:10px'><b>1.44 · Sich kennenlernen</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-44_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">📄 原文（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">○：</span><span class="sent">Guten Tag, mein Name ist Sanzin.<span class="zh">您好，我叫 Sanzin。</span></span><br><span class="who">●：</span><span class="sent">Freut mich!<span class="zh">很高兴认识您！</span></span><br><span class="who">○：</span><span class="sent">Und das hier ist Frau Weber.<span class="zh">这位是 Weber 女士。</span></span><br><span class="who">△：</span><span class="sent">Schön, Sie kennenzulernen.<span class="zh">很高兴认识您。</span></span><br></p><p>边栏原句：<b>Freut mich!</b>（很高兴认识你/您）· <b>Schön, Sie/dich kennenzulernen.</b>（很高兴认识您/你）—— 对长辈、上级用 Sie，对朋友用 dich。</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 58 · 练习 5 · 音频 1.45–1.47</span>
+      <h3 class="ctitle">Das muss ich erledigen 这些事我得去办</h3>
+      <p class="csub">练习 5a 先把表达配给银行、政府部门和警察局（答案池在下面折叠）；5b/5c 听三段对话：A 在政府部门办护照，B 在银行处理被吞的银行卡，C 在警察局报钱包被盗。</p>
+      <div class="task"><b>练习 5b · Hören Sie die drei Gespräche. Beschreiben Sie die Situationen.（听三段对话，描述各自的情境。）</b></div>
+      <figure><img src="assets/kb-s58-foto-a.jpg" alt="Bild A 政府部门办公桌" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Bild A · S. 58 Behörde</p>
+      <figure><img src="assets/kb-s58-foto-b.jpg" alt="Bild B MEGA BANK 银行柜台" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Bild B · S. 58 Bank（招牌文字 „MEGA BANK“ 与原图一致）</p>
+      <figure><img src="assets/kb-s58-foto-c.jpg" alt="Bild C 警察局" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Bild C · S. 58 Polizei（招牌文字 „POLIZEI“ 与原图一致）</p>
+      <p style='margin-top:10px'><b>1.45 · Gespräch A · Behörde: einen Pass beantragen</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-45_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.46 · Gespräch B · Bank: die Bankkarte ist weg</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-46_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.47 · Gespräch C · Polizei: einen Diebstahl melden</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-47_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">👀 练习 5a 参考答案 · die Behörde（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>einen Personalausweis beantragen; die Papiere zeigen; den Führerschein abholen; den Pass verlängern; Dokumente für die Einbürgerung abgeben</p></div><button class="detail-toggle" type="button">👀 练习 5a 参考答案 · die Bank（点开看）</button>
+      <div class="detail"><p>einen Betrag überweisen; die Papiere zeigen; ein Konto eröffnen; einen Kredit beantragen; einen Vertrag unterschreiben; einen Diebstahl melden</p></div><button class="detail-toggle" type="button">👀 练习 5a 参考答案 · die Polizei（点开看）</button>
+      <div class="detail"><p>melden, dass man die Geldbörse verloren hat; die Papiere zeigen; den Führerschein abholen; einen Diebstahl melden</p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 5b · Was passiert in den Gesprächen? 三段对话各发生了什么？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Gespräch A (Audio 1.45): Was macht die Frau bei der Behörde? 女士在政府部门办什么事？</div>
+          <div class="opts"><button data-val="A">A Sie beantragt einen neuen Pass.</button><button data-val="B">B Sie meldet einen Diebstahl.</button><button data-val="C">C Sie holt ihren Führerschein ab.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Sie beantragt einen neuen Pass。</b><span class='basis'>原文依据：„Guten Morgen. Ich brauche einen neuen Pass.“</span> 解析：Frau Nowak 来申请新护照。官方答案 5b：Gespräch A — Behörde: Jemand beantragt einen neuen Pass。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Gespräch B (Audio 1.46): Was ist Herrn Varga passiert? Varga 先生遇到了什么事？</div>
+          <div class="opts"><button data-val="A">A Der Automat hat seine Bankkarte nicht zurückgegeben.</button><button data-val="B">B Er hat seine Geldbörse verloren.</button><button data-val="C">C Er hat seine PIN vergessen und die Karte ist weg.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Der Automat hat seine Bankkarte nicht zurückgegeben。</b><span class='basis'>原文依据：„ich wollte Geld abheben und der Automat hat meine Karte nicht zurückgegeben.“</span> 解析：他输错三次密码，取款机把卡吞了。官方答案 5b：Gespräch B — Bank。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Gespräch C (Audio 1.47): Was meldet Herr Ziegler bei der Polizei? 他在警察局报什么案？</div>
+          <div class="opts"><button data-val="A">A Einen Diebstahl: Man hat ihm die Geldbörse gestohlen.</button><button data-val="B">B Er hat seinen Ausweis verloren.</button><button data-val="C">C Er möchte ein Konto eröffnen.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Einen Diebstahl。</b><span class='basis'>原文依据：„Ich möchte einen Diebstahl melden. Man hat mir die Geldbörse gestohlen.“</span> 解析：他的钱包在地铁站被偷了。官方答案 5b：Gespräch C — Polizei。</div>
+        </div>
+      </div><div class="quiz">
+        <div class="qhead">✏️ 练习 5c · Welcher Satz passt? 哪一句符合对话？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Gespräch A: Welcher Satz passt? 哪一句符合对话 A？</div>
+          <div class="opts"><button data-val="A">A Frau Nowak ist ohne Foto zur Behörde gegangen.</button><button data-val="B">B Frau Nowak bekommt ihren Pass in einer Woche.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Frau Nowak bekommt ihren Pass in einer Woche。</b><span class='basis'>原文依据：„Das dauert maximal eine Woche …“；照片她上周刚拍好并带来了（„Das ist ganz neu.“）。</span> 解析：官方答案 5c：A2。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Gespräch B: Welcher Satz passt? 哪一句符合对话 B？</div>
+          <div class="opts"><button data-val="A">A Herr Varga möchte seine Bankkarte abholen.</button><button data-val="B">B Herr Varga kann morgen seine Bankkarte abholen.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Herr Varga kann morgen seine Bankkarte abholen。</b><span class='basis'>原文依据：„Aber Sie können sie morgen ab 9:00 Uhr bei uns abholen.“</span> 解析：他不是「想」取卡，而是明天才能取。官方答案 5c：B4。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Gespräch C: Welcher Satz passt? 哪一句符合对话 C？</div>
+          <div class="opts"><button data-val="A">A Herr Ziegler ist mit der U-Bahn zum Karlsplatz gefahren.</button><button data-val="B">B Herr Ziegler zeigt der Polizistin seinen Ausweis.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Herr Ziegler ist mit der U-Bahn zum Karlsplatz gefahren。</b><span class='basis'>原文依据：„In der U-Bahn-Station am Karlsplatz … Ich bin aus der U-Bahn ausgestiegen, aus der U1.“；他的证件在钱包里，没法出示（„Nein, der ist auch in der Geldbörse.“）。</span> 解析：官方答案 5c：C5。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">👀 练习 5d 参考句子 · mit / ohne（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>课本示例：Ohne meinen Führerschein darf ich nicht Auto fahren.</p><p>2. Ohne meine Bankkarte kann ich kein Geld abheben.<br>3. Mit einer Fahrkarte kann man U-Bahn fahren.<br>4. Ohne ein Konto kann man kein Geld überweisen.<br>5. Mit dem Auto kann man zur Polizei fahren.</p><p>规则（课本语法框）：Präpositionen — <b>ohne + Akkusativ</b>，<b>mit + Dativ</b>。</p></div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><h4><span class='dot'></span>1.45 · Gespräch A (Behörde)</h4><p class='otext'><span class="who">△ Ansage：</span><span class="sent">Nr. 43 zum Schalter 4, bitte, Nr. 43 Schalter 4.<span class="zh">请 43 号到 4 号窗口，43 号，4 号窗口。</span></span><br><span class="who">● Beamter：</span><span class="sent">Morgen!<span class="zh">早上好！</span></span><br><span class="who">○ Frau Nowak：</span><span class="sent">Guten Morgen. Ich brauche einen neuen Pass.<span class="zh">早上好。我需要一本新护照。</span></span><br><span class="who">● Beamter：</span><span class="sent">Haben Sie Ihren alten Pass, ein Foto und das Formular?<span class="zh">您带了旧护照、照片和表格吗？</span></span><br><span class="who">○ Frau Nowak：</span><span class="sent">Ja. Hier bitte.<span class="zh">带了。给您。</span></span><br><span class="who">● Beamter：</span><span class="sent">Gut. Jetzt muss ich noch die Angaben im Formular prüfen. Die Adresse ist immer noch Seidengasse 4a, Frau Nowak?<span class="zh">好。我还得核对一下表格上的信息。地址还是 Seidengasse 4a 吗，Nowak 女士？</span></span><br><span class="who">○ Frau Nowak：</span><span class="sent">Ja.<span class="zh">是的。</span></span><br><span class="who">● Beamter：</span><span class="sent">Wie alt ist das Foto?<span class="zh">这张照片是多久以前拍的？</span></span><br><span class="who">○ Frau Nowak：</span><span class="sent">Das ist ganz neu. Ich war letzte Woche beim Fotografen. Auf der Rückseite ist auch das Datum. Wann bekomme ich den neuen Pass? Ich brauche ihn bald.<span class="zh">是全新的。我上周刚去照相馆拍的。背面也有日期。我什么时候能拿到新护照？我很快要用。</span></span><br><span class="who">● Beamter：</span><span class="sent">Das dauert maximal eine Woche, meistens sind es sogar nur 5 Tage. Sie können auch einen Express-Pass in zwei Tagen bekommen, aber das ist teurer. Das kostet 100 Euro, der normale Preis ist 75 Euro 90.<span class="zh">最多一周，一般只要五天。您也可以办两天取的加急护照，但更贵。加急 100 欧元，普通价格是 75.90 欧元。</span></span><br><span class="who">○ Frau Nowak：</span><span class="sent">Eine Woche ist kein Problem.<span class="zh">一周没问题。</span></span><br><span class="who">● Beamter：</span><span class="sent">Überweisen Sie den Betrag am besten noch heute.<span class="zh">这笔钱您最好今天就转账。</span></span><br><span class="who">○ Frau Nowak：</span><span class="sent">Ja, das mache ich.<span class="zh">好的，我会的。</span></span><br><span class="who">● Beamter：</span><span class="sent">Gut, dann brauche ich hier Ihre Unterschrift. Und dann noch Ihre Fingerabdrücke.<span class="zh">好，那请您在这里签名。然后还要按您的指纹。</span></span><br></p><h4><span class='dot'></span>1.46 · Gespräch B (Bank)</h4><p class='otext'><span class="who">○ Bankangestellte：</span><span class="sent">Guten Tag. Was kann ich für Sie tun?<span class="zh">您好。我能为您做什么？</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Meine Bankkarte ist weg.<span class="zh">我的银行卡不见了。</span></span><br><span class="who">○ Bankangestellte：</span><span class="sent">Haben Sie die Karte verloren?<span class="zh">您把卡弄丢了吗？</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Nein, ich wollte Geld abheben und der Automat hat meine Karte nicht zurückgegeben. Ich habe die PIN vergessen und dreimal falsch eingetippt.<span class="zh">没有，我想取钱，可取款机没把我的卡退回来。我忘了密码，输错了三次。</span></span><br><span class="who">○ Bankangestellte：</span><span class="sent">Wo und wann ist das passiert?<span class="zh">在哪里、什么时候发生的？</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Gerade jetzt, direkt hier am Eingang.<span class="zh">就在刚才，就在门口这里。</span></span><br><span class="who">○ Bankangestellte：</span><span class="sent">Wissen Sie Ihre IBAN?<span class="zh">您知道您的 IBAN 吗？</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Puh, die IBAN weiß ich nicht auswendig, aber meine Kontonummer ist 812 409 211.<span class="zh">哎，IBAN 我背不出来，但我的账号是 812 409 211。</span></span><br><span class="who">○ Bankangestellte：</span><span class="sent">Moment, das haben wir gleich. Volksbank Wien, acht eins zwei – vier null neun – zwei eins eins, richtig?<span class="zh">稍等，马上就好。维也纳大众银行，812–409–211，对吗？</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Ja.<span class="zh">对。</span></span><br><span class="who">○ Bankangestellte：</span><span class="sent">Herr Christian Varga?<span class="zh">Christian Varga 先生？</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Ja, genau.<span class="zh">对，就是我。</span></span><br><span class="who">○ Bankangestellte：</span><span class="sent">Ich kann die Karte leider nicht aus dem Automaten holen, Herr Varga. Aber Sie können sie morgen ab 9:00 Uhr bei uns abholen.<span class="zh">很抱歉，Varga 先生，我没法把卡从机器里取出来。不过您明天上午 9 点起可以来我们这里取卡。</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Geht das nicht früher?<span class="zh">不能更早一点吗？</span></span><br><span class="who">○ Bankangestellte：</span><span class="sent">Nein, leider. Und bringen Sie bitte einen Ausweis mit: Ihren Pass oder den Personalausweis. Aber noch eine Frage: Brauchen Sie auch eine neue PIN?<span class="zh">不行，很抱歉。请带一份证件来：护照或者身份证。还有一个问题：您需要新密码吗？</span></span><br><span class="who">● Herr Varga：</span><span class="sent">Nein, jetzt weiß ich die Nummer wieder. Aber leider zu spät.<span class="zh">不用了，我现在又想起密码了。可惜太晚了。</span></span><br></p><h4><span class='dot'></span>1.47 · Gespräch C (Polizei)</h4><p class='otext'><span class="who">○ Polizistin (Telefon)：</span><span class="sent">Ja, bitte?<span class="zh">您好，请讲？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Ich möchte einen Diebstahl melden. Man hat mir die Geldbörse gestohlen.<span class="zh">我想报案。我的钱包被偷了。</span></span><br><span class="who">○ Polizistin (Telefon)：</span><span class="sent">Meine Kollegin ist gleich für Sie da.<span class="zh">我的同事马上就来接待您。</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Danke.<span class="zh">谢谢。</span></span><br><span class="who">△ Polizistin：</span><span class="sent">Guten Tag! Was ist das Problem?<span class="zh">您好！出什么事了？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Man hat mir die Geldbörse gestohlen.<span class="zh">我的钱包被偷了。</span></span><br><span class="who">△ Polizistin：</span><span class="sent">Wann und wo ist das passiert?<span class="zh">什么时候、在哪里发生的？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">In der U-Bahn-Station am Karlsplatz, vor ca. 15 Minuten.<span class="zh">在 Karlsplatz 地铁站，大约 15 分钟前。</span></span><br><span class="who">△ Polizistin：</span><span class="sent">Da müssen wir ein Protokoll machen. Ihr Name?<span class="zh">那我们得做一份笔录。您的姓名？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Lars Ziegler.<span class="zh">Lars Ziegler。</span></span><br><span class="who">△ Polizistin：</span><span class="sent">Ziegler mit i e?<span class="zh">Ziegler 是 i、e 这样拼吗？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Ja.<span class="zh">是的。</span></span><br><span class="who">△ Polizistin：</span><span class="sent">Haben Sie einen Ausweis dabei?<span class="zh">您随身带证件了吗？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Nein, der ist auch in der Geldbörse.<span class="zh">没有，证件也在钱包里。</span></span><br><span class="who">△ Polizistin：</span><span class="sent">Was war denn alles drin?<span class="zh">钱包里都有些什么？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Mein Personalausweis, die Bankkarte, die Kreditkarte, der Führerschein und ungefähr 150 Euro.<span class="zh">我的身份证、银行卡、信用卡、驾照，还有大约 150 欧元。</span></span><br><span class="who">△ Polizistin：</span><span class="sent">Wie ist das passiert?<span class="zh">事情是怎么发生的？</span></span><br><span class="who">● Herr Ziegler：</span><span class="sent">Ich bin aus der U-Bahn ausgestiegen, aus der U1. Und da waren viele Leute. Jemand hat an meiner Jacke gezogen und ist gleich weggelaufen.<span class="zh">我刚从 U1 地铁下来。那里人很多。有人拽了一下我的夹克，然后马上就跑了。</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>einen Pass beantragen</b> 申请护照　· <b>der Fingerabdruck, -¨e</b> 指纹　· <b>Geld abheben</b> 取钱　· <b>die PIN, -s</b> 密码　· <b>die IBAN</b> 国际银行账号　· <b>einen Diebstahl melden</b> 报失窃案　· <b>die Geldbörse, -n</b> 钱包　· <b>das Protokoll, -e</b> 笔录</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 59 · 练习 6–7 · 音频 1.48 / 1.49</span>
+      <h3 class="ctitle">Höflich um etwas bitten 礼貌地请求</h3>
+      <p class="csub">Lars 需要帮忙（练习 6a）：三幅图配三句请求。6b 比较哪句最礼貌；6c 是给五种情境写礼貌请求（参考句在下面折叠）。练习 7 听发音：音频 1.48 里六句请求只有两句是友好语气，1.49 里全部换成友好语气重读。</p>
+      <div class="task"><b>练习 6a · Lars braucht Hilfe. Welche Bitten hat er? Ordnen Sie zu.（Lars 需要帮助：把请求配给图。）</b></div>
+      <figure><img src="assets/kb-s59-bild-a.jpg" alt="Bild A 在办公桌前写东西的男子" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Bild A · S. 59 练习 6a</p>
+      <figure><img src="assets/kb-s59-bild-b.jpg" alt="Bild B 戴耳麦的客服男子" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Bild B · S. 59 练习 6a</p>
+      <figure><img src="assets/kb-s59-bild-c.jpg" alt="Bild C 往门外跑的女子" style="width:100%;height:auto;border-radius:12px"></figure>
+      <p class="kbcaption">📷 高清重绘（依课本原图）· Bild C · S. 59 练习 6a</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6a · Ordnen Sie die Bitten den Bildern zu. 把请求配给图</div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">1. Bild A（在办公桌前写东西的男子）passt zu …</div>
+          <div class="opts"><button data-val="A">A Bitte 1: „Kannst du mich bitte abholen?“</button><button data-val="B">B Bitte 2: „Könnten Sie bitte meine Karte sperren?“</button><button data-val="C">C Bitte 3: „Gib mir bitte die Nummer von meiner Kreditkarte.“</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：C Bitte 3。</b><span class='basis'>原文依据：官方答案 6a：A3。</span> 解析：图 A 的男子在写卡号信息，对应「请把我信用卡的号码给我」。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">2. Bild B（戴耳麦在电脑前的男子）passt zu …</div>
+          <div class="opts"><button data-val="A">A Bitte 1: „Kannst du mich bitte abholen?“</button><button data-val="B">B Bitte 2: „Könnten Sie bitte meine Karte sperren?“</button><button data-val="C">C Bitte 3: „Gib mir bitte die Nummer von meiner Kreditkarte.“</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B Bitte 2。</b><span class='basis'>原文依据：官方答案 6a：B2。</span> 解析：图 B 是银行客服热线，对应「请您帮我把卡冻结好吗」。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Bild C（往门外跑的女子）passt zu …</div>
+          <div class="opts"><button data-val="A">A Bitte 1: „Kannst du mich bitte abholen?“</button><button data-val="B">B Bitte 2: „Könnten Sie bitte meine Karte sperren?“</button><button data-val="C">C Bitte 3: „Gib mir bitte die Nummer von meiner Kreditkarte.“</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A Bitte 1。</b><span class='basis'>原文依据：官方答案 6a：C1。</span> 解析：图 C 的女子急着出门去接人，对应「你能来接我吗」。</div>
+        </div>
+      </div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 6b · Vergleichen Sie die Bitten. Welche ist besonders höflich? 哪一句最礼貌？</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">1. Welche Bitte ist besonders höflich? 哪一句请求特别礼貌？</div>
+          <div class="opts"><button data-val="A">A „Kannst du mich bitte abholen?“</button><button data-val="B">B „Könnten Sie bitte meine Karte sperren?“</button><button data-val="C">C „Gib mir bitte die Nummer von meiner Kreditkarte.“</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B „Könnten Sie bitte meine Karte sperren?“</b><span class='basis'>原文依据：官方答案 6b：Bitte 2 ist besonders höflich（Bitte 1 比 Bitte 3 礼貌一些）。</span> 解析：用 Konjunktiv II（könnten）+ Sie 的请求最礼貌；祈使句 „Gib mir …“ 最直接。</div>
+        </div>
+      </div>
+      <div class="task"><b>练习 7a · Hören Sie. Ist das freundlich gesprochen oder nicht? Kreuzen Sie an.</b>（听音频 1.48：请求的语气友好吗？勾选。）</div>
+      <p style='margin-top:10px'><b>1.48 · Bitten · Aussprache 1</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-48_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <p style='margin-top:10px'><b>1.49 · Bitten · Aussprache 2 (alle freundlich)</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-49_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <button class="detail-toggle" type="button">👀 练习 6c 参考句 · höfliche Bitten（官方 Lösungen · 点开看）</button>
+      <div class="detail"><p>1. Könntest du / Könnten Sie mir Geld leihen?<br>2. Könntest du / Könnten Sie mich anrufen?<br>3. Könntest du / Könnten Sie etwas für mich ausdrucken?<br>4. Könnte ich mit deinem/Ihrem Handy telefonieren?<br>5. Könntet ihr / Könnten Sie noch ein bisschen warten?</p><p>情境（课本 6c 原文）：mich anrufen | noch ein bisschen warten | mit deinem Handy telefonieren | mir Geld leihen | etwas für mich ausdrucken</p></div><div class="quiz">
+        <div class="qhead">✏️ 练习 7a · Ist die Bitte freundlich gesprochen? 语气友好吗？（音频 1.48）</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Ist die Bitte freundlich gesprochen? 这句请求的语气友好吗？ 1. „Könnte ich mal telefonieren, bitte?“</div>
+          <div class="opts"><button data-val="A">A freundlich gesprochen</button><button data-val="B">B nicht freundlich gesprochen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A freundlich gesprochen。</b><span class='basis'>原文依据：音频 1.48 的朗读语气。</span> 解析：官方答案 7a：第 1 句是友好语气。注意：同一句话在音频 1.49 里全部用友好语气重读了一遍。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Ist die Bitte freundlich gesprochen? 这句请求的语气友好吗？ 2. „Könntest du mir bitte helfen?“</div>
+          <div class="opts"><button data-val="A">A freundlich gesprochen</button><button data-val="B">B nicht freundlich gesprochen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B nicht freundlich gesprochen。</b><span class='basis'>原文依据：音频 1.48 的朗读语气。</span> 解析：官方答案 7a：友好的是第 1 和第 6 句，第 2 句不是。注意：同一句话在音频 1.49 里全部用友好语气重读了一遍。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Ist die Bitte freundlich gesprochen? 这句请求的语气友好吗？ 3. „Gib mir bitte kurz dein Buch.“</div>
+          <div class="opts"><button data-val="A">A freundlich gesprochen</button><button data-val="B">B nicht freundlich gesprochen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B nicht freundlich gesprochen。</b><span class='basis'>原文依据：音频 1.48 的朗读语气。</span> 解析：官方答案 7a：第 3 句语气不友好（说得比较冲）。注意：同一句话在音频 1.49 里全部用友好语气重读了一遍。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Ist die Bitte freundlich gesprochen? 这句请求的语气友好吗？ 4. „Könnten Sie das bitte fertig machen?“</div>
+          <div class="opts"><button data-val="A">A freundlich gesprochen</button><button data-val="B">B nicht freundlich gesprochen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B nicht freundlich gesprochen。</b><span class='basis'>原文依据：音频 1.48 的朗读语气。</span> 解析：官方答案 7a：第 4 句不是友好语气，尽管用了 Könnten Sie。注意：同一句话在音频 1.49 里全部用友好语气重读了一遍。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Ist die Bitte freundlich gesprochen? 这句请求的语气友好吗？ 5. „Kannst du bitte die Musik ausmachen?“</div>
+          <div class="opts"><button data-val="A">A freundlich gesprochen</button><button data-val="B">B nicht freundlich gesprochen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B nicht freundlich gesprochen。</b><span class='basis'>原文依据：音频 1.48 的朗读语气。</span> 解析：官方答案 7a：第 5 句不是友好语气。注意：同一句话在音频 1.49 里全部用友好语气重读了一遍。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Ist die Bitte freundlich gesprochen? 这句请求的语气友好吗？ 6. „Könntet ihr bitte zu mir kommen?“</div>
+          <div class="opts"><button data-val="A">A freundlich gesprochen</button><button data-val="B">B nicht freundlich gesprochen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A freundlich gesprochen。</b><span class='basis'>原文依据：音频 1.48 的朗读语气。</span> 解析：官方答案 7a：第 6 句是友好语气。注意：同一句话在音频 1.49 里全部用友好语气重读了一遍。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 原文（点开 · 两段音频读的是同样的六句）</button>
+      <div class="detail"><p class='otext'><span class="sent">Könnte ich mal telefonieren, bitte?<span class="zh">我能打个电话吗？</span></span><span class="sent">Könntest du mir bitte helfen?<span class="zh">你能帮我一下吗？</span></span><span class="sent">Gib mir bitte kurz dein Buch.<span class="zh">请把你的书给我一下。</span></span><span class="sent">Könnten Sie das bitte fertig machen?<span class="zh">请您把这个做完好吗？</span></span><span class="sent">Kannst du bitte die Musik ausmachen?<span class="zh">请你把音乐关掉好吗？</span></span><span class="sent">Könntet ihr bitte zu mir kommen?<span class="zh">请你们到我这儿来好吗？</span></span></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>die Karte sperren</b> 冻结（银行）卡　· <b>die Kreditkarte, -n</b> 信用卡　· <b>abholen</b> 接（人）　· <b>einen Gefallen tun</b> 帮个忙</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 61 · 练习 8 · 音频 1.50</span>
+      <h3 class="ctitle">Mit der Straßenbahn durch Wien 坐电车逛维也纳</h3>
+      <p class="csub">两个朋友脚走疼了，决定坐电车去大学，路上打开 App 听 Ringstraße 的介绍。先听对话做题，再展开原文核对；S. 60 的四段短文在 Lesen03 里。</p>
+      <div class="task"><b>练习 8a · Hören Sie das Gespräch und sehen Sie auf den Stadtplan. Wovon sprechen die beiden Frauen? Wo steigen sie ein, wo steigen sie aus?（听对话并看地图：她们谈什么？在哪里上车、下车？）</b></div>
+      <p style='margin-top:10px'><b>1.50 · Gespräch in der Straßenbahn</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-50_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 8a · Hören Sie das Gespräch. 听对话答题</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Wie fahren die beiden zur Universität? 两人怎么去大学？</div>
+          <div class="opts"><button data-val="A">A mit der Straßenbahn</button><button data-val="B">B mit der U-Bahn</button><button data-val="C">C zu Fuß</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A mit der Straßenbahn。</b><span class='basis'>原文依据：„Ach, fahren wir doch lieber mit der Straßenbahn, da sieht man auch was.“</span> 解析：一人先提议地铁，另一人改坐电车，最后坐的是电车。官方答案 8a 与此一致。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Wo steigen sie ein? 她们在哪里上车？</div>
+          <div class="opts"><button data-val="A">A bei der Staatsoper</button><button data-val="B">B am Karlsplatz</button><button data-val="C">C beim Parlament</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A bei der Staatsoper。</b><span class='basis'>原文依据：„Da vorne bei der Oper ist eine Haltestelle.“</span> 解析：她们在歌剧院旁的车站上车。官方答案 8a：Sie steigen bei der Wiener Staatsoper ein。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Wo müssen sie aussteigen? 她们要在哪里下车？</div>
+          <div class="opts"><button data-val="A">A beim Rathaus</button><button data-val="B">B beim Parlament</button><button data-val="C">C an der Universität</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B beim Parlament。</b><span class='basis'>原文依据：„wir fahren den Ring entlang und beim Parlament müssen wir aussteigen.“</span> 解析：电车只能坐到议会大厦，再步行穿过市政厅公园去大学。官方答案 8a：Sie fahren bis zum Parlament。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">○ Freundin 1：</span><span class="sent">Fff, meine Füße tun weh, wir sind schon so viel gelaufen. Was machen wir jetzt?<span class="zh">唉，我的脚好疼，我们已经走了这么多路了。接下来做什么？</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Wir wollten doch auch zur Universität. Nehmen wir einfach die U-Bahn.<span class="zh">我们不是还要去大学吗。就坐地铁吧。</span></span><br><span class="who">○ Freundin 1：</span><span class="sent">Ach, fahren wir doch lieber mit der Straßenbahn, da sieht man auch was.<span class="zh">啊，还是坐有轨电车吧，路上还能看看风景。</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Ja, okay. Da vorne bei der Oper ist eine Haltestelle.<span class="zh">好。前面歌剧院那儿就有一个站。</span></span><br><span class="who">○ Freundin 1：</span><span class="sent">Können wir bis zur Uni fahren?<span class="zh">我们能直接坐到大学吗？</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Nicht ganz, wir fahren den Ring entlang und beim Parlament müssen wir aussteigen.<span class="zh">不能直达，我们沿环城大道走，到议会大厦下车。</span></span><br><span class="who">○ Freundin 1：</span><span class="sent">Ring?<span class="zh">环城大道？</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Die Ringstraße. Hören wir einfach rein in die App.<span class="zh">就是 Ringstraße。我们听听 App 的介绍吧。</span></span><br><span class="who">△ App：</span><span class="sent">Die Ringstraße ist die schönste Straße von Wien. An der Ringstraße stehen viele wichtige Gebäude. Fast alle sind in den Jahren zwischen 1850 und 1880 entstanden. Die Staatsoper wurde 1869 eröffnet. Die Architekten waren …<span class="zh">环城大道是维也纳最美的街道。两旁有许多重要建筑。它们几乎都建于 1850 至 1880 年间。国家歌剧院于 1869 年落成。建筑师是……</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Siehst du den kleinen Park? Ich glaube, das ist der Burggarten.<span class="zh">你看见那个小公园了吗？我觉得那是城堡花园。</span></span><br><span class="who">△ App：</span><span class="sent">Burgring.<span class="zh">城堡环路。</span></span><br><span class="who">△ App：</span><span class="sent">An der Ringstraße stehen auch die beiden großen Museen, das Kunsthistorische und das Naturhistorische. Hinter dem Maria-Theresien-Platz ist das neue Museumsquartier.<span class="zh">环城大道旁还有两座大博物馆：艺术史博物馆和自然史博物馆。玛丽亚·特蕾西亚广场后面是新建的博物馆区。</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Da können wir morgen hingehen, ins Museumsquartier. Und der große Platz da, guck mal, das muss der Heldenplatz sein. Davon habe ich schon gelesen. Möchtest du die Informationen hören?<span class="zh">我们明天可以去那里，去博物馆区。还有那个大广场，你看，那一定是英雄广场。我读到过它。你想听介绍吗？</span></span><br><span class="who">○ Freundin 1：</span><span class="sent">Nein, ich schaue einfach.<span class="zh">不，我就随便看看。</span></span><br><span class="who">△ App：</span><span class="sent">Ring, Volkstheater.<span class="zh">环路站，人民剧院。</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Da rechts ist der Volksgarten.<span class="zh">右边就是人民公园。</span></span><br><span class="who">○ Freundin 1：</span><span class="sent">Ahh, da ist der. Da gehen wir heute Nacht hin, in die Clubdisco.<span class="zh">啊，在那儿呢。今晚我们就去那儿，去那家俱乐部迪斯科。</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Genau.<span class="zh">没错。</span></span><br><span class="who">△ App：</span><span class="sent">Parlament, Rathaus.<span class="zh">议会大厦，市政厅。</span></span><br><span class="who">● Freundin 2：</span><span class="sent">Oh, wir müssen aussteigen. Dann gehen wir durch den Rathauspark zur Universität. Das ist nicht weit.<span class="zh">哦，我们得下车了。然后穿过市政厅公园去大学，不远。</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>die Straßenbahn, -en</b> 有轨电车　· <b>einsteigen / aussteigen</b> 上车 / 下车　· <b>die Haltestelle, -n</b> 车站　· <b>der Volksgarten</b> 人民公园　· <b>das Museumsquartier</b> 博物馆区　· <b>die Staatsoper</b> 国家歌剧院</p></div>
+    </article>
+<article class="card">
+      <span class="badge">课本 S. 61 · 练习 9 · 音频 1.51</span>
+      <h3 class="ctitle">Radiosendung: Leben in Wien 电台节目：在维也纳生活</h3>
+      <p class="csub">电台采访两位维也纳居民 Mara 和 Filip：在维也纳生活到底好不好？练习 9a 是记笔记式练习——先听录音记下两人各自的好评与差评，再做下面的核对题。</p>
+      <div class="task"><b>练习 9a · Hören Sie die Radiosendung. Warum leben Mara und Filip gern in Wien? Was finden sie gut, was nicht so gut? Notieren Sie.（听电台节目并做笔记：他们为什么喜欢住在维也纳？觉得什么好、什么不太好？）</b></div>
+      <p style='margin-top:10px'><b>1.51 · Radiosendung „Leben in Wien“</b></p><audio class="orig" controls preload="metadata" src="audio/Kap05_Audio_1-51_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">原版录音变速（仍是原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢放 0.75×</button></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 练习 9a 核对题 · Was finden Mara und Filip gut, was nicht so gut? 两人各觉得什么好、什么不好？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Mara: das Wasser in Wien</div>
+          <div class="opts"><button data-val="A">A findet sie/er gut</button><button data-val="B">B findet sie/er nicht so gut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A findet sie gut。</b><span class='basis'>原文依据：„Das Wasser ist gut, ich muss nie Wasser in Flaschen kaufen.“</span> 解析：官方答案 9a：Mara findet gut — das Wasser。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Mara: die öffentlichen Verkehrsmittel</div>
+          <div class="opts"><button data-val="A">A findet sie/er gut</button><button data-val="B">B findet sie/er nicht so gut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A findet sie gut。</b><span class='basis'>原文依据：„Die U-Bahn, die Straßenbahnen und die Busse funktionieren gut.“</span> 解析：官方答案 9a：Mara findet gut — öffentliche Verkehrsmittel funktionieren gut。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">3. Mara: die Touristen in der Innenstadt</div>
+          <div class="opts"><button data-val="A">A findet sie/er gut</button><button data-val="B">B findet sie/er nicht so gut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B findet sie nicht so gut。</b><span class='basis'>原文依据：„in der Innenstadt sind zu viele Touristen, fast 8 Millionen pro Jahr“</span> 解析：游客太多，还推高了房租。官方答案 9a：findet nicht so gut — zu viele Touristen, teure Mieten。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Mara: das Wetter im Winter</div>
+          <div class="opts"><button data-val="A">A findet sie/er gut</button><button data-val="B">B findet sie/er nicht so gut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B findet sie nicht so gut。</b><span class='basis'>原文依据：„im Winter ist das Wetter nicht so angenehm: Es gibt viel Wind und oft Nebel.“</span> 解析：官方答案 9a：findet nicht so gut — schlechtes Wetter im Winter (Wind, Nebel)。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Filip: die Schulen in Wien</div>
+          <div class="opts"><button data-val="A">A findet sie/er gut</button><button data-val="B">B findet sie/er nicht so gut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：A findet er gut。</b><span class='basis'>原文依据：„Und es gibt gute Schulen für meine Kinder.“</span> 解析：官方答案 9a：Filip findet gut — gute Schulen。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">6. Filip: viele Leute in Wien sind unzufrieden</div>
+          <div class="opts"><button data-val="A">A findet sie/er gut</button><button data-val="B">B findet sie/er nicht so gut</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>正确答案：B findet er nicht so gut。</b><span class='basis'>原文依据：„Ich denke, viele Leute in Wien sind nicht zufrieden. Sie sehen die Dinge immer nur negativ. Das verstehe ich nicht.“</span> 解析：官方答案 9a：Filip findet nicht so gut — viele Leute sind unzufrieden / sehen die Dinge negativ。</div>
+        </div>
+      </div><button class="detail-toggle" type="button">📄 听力原文 Transkript（点开 · 点句看中文）</button>
+      <div class="detail"><p class='otext'><span class="who">○ Interviewerin：</span><span class="sent">Man hört und liest immer wieder, dass man in Wien sehr, sehr gut leben kann. Mara, finden Sie das auch?<span class="zh">人们总是听说、读到，在维也纳生活非常非常好。Mara，您也这么认为吗？</span></span><br><span class="who">● Mara：</span><span class="sent">Das kann ich nicht sagen. Ich wohne schon sehr lange in Wien und habe nie in einer anderen Großstadt gelebt.<span class="zh">这我说不好。我在维也纳住了很久了，从没在其他大城市生活过。</span></span><br><span class="who">● Mara：</span><span class="sent">Das Leben hier in Wien ist wirklich gut. Das Wasser ist gut, ich muss nie Wasser in Flaschen kaufen. Die Stadt ist sauber. Die U-Bahn, die Straßenbahnen und die Busse funktionieren gut.<span class="zh">维也纳的生活真的很好。水质好，我从来不用买瓶装水。城市很干净。地铁、电车和公交运行得都很好。</span></span><br><span class="who">○ Interviewerin：</span><span class="sent">Gibt es auch negative Dinge? Was finden Sie nicht so gut?<span class="zh">有没有什么不好的地方？您觉得哪些方面不太好？</span></span><br><span class="who">● Mara：</span><span class="sent">Hm, in der Innenstadt sind zu viele Touristen, fast 8 Millionen pro Jahr, hab' ich gehört. Viele Leute vermieten deshalb ihre Wohnungen an Besucher und die Mieten werden immer teurer. Und im Winter ist das Wetter nicht so angenehm: Es gibt viel Wind und oft Nebel. Aber ich bin sehr gern Wienerin!<span class="zh">嗯，市中心游客太多了，听说每年将近 800 万。因此很多人把房子租给游客，租金越来越贵。还有冬天天气不太舒服：风大，还经常有雾。不过我很喜欢做维也纳人！</span></span><br><span class="who">○ Interviewerin：</span><span class="sent">Vielen Dank. Und Sie, Filip, stimmen Sie zu, dass man in Wien sehr gut leben kann?<span class="zh">非常感谢。Filip，您呢，您同意「在维也纳能生活得很好」这个说法吗？</span></span><br><span class="who">△ Filip：</span><span class="sent">Ja, ich lebe jetzt schon 10 Jahre hier und möchte nicht mehr weggehen.<span class="zh">是的，我在这里已经住了十年，不想再离开了。</span></span><br><span class="who">○ Interviewerin：</span><span class="sent">Warum sind Sie nach Wien gekommen?<span class="zh">您为什么来到维也纳？</span></span><br><span class="who">△ Filip：</span><span class="sent">Ich habe eine Stelle bei der UNO bekommen. Ich finde, Wien ist jetzt internationaler als vor 10 Jahren. Das gefällt mir. Und es gibt gute Schulen für meine Kinder.<span class="zh">我在联合国得到了一份工作。我觉得维也纳现在比十年前更国际化了。我很喜欢这一点。而且这里有适合我孩子的好学校。</span></span><br><span class="who">○ Interviewerin：</span><span class="sent">Was gefällt Ihnen nicht so gut?<span class="zh">您觉得有什么不太好的地方？</span></span><br><span class="who">△ Filip：</span><span class="sent">Ich denke, viele Leute in Wien sind nicht zufrieden. Sie sehen die Dinge immer nur negativ. Das verstehe ich nicht.<span class="zh">我觉得维也纳有很多人不满足。他们看事情总是只看消极的一面。这一点我不理解。</span></span><br><span class="who">○ Interviewerin：</span><span class="sent">Vielen Dank.<span class="zh">非常感谢。</span></span><br></p><h4><span class='dot'></span>听力重点表达</h4><p>· <b>die Radiosendung, -en</b> 电台节目　· <b>vermieten</b> 出租　· <b>die Miete, -n</b> 租金　· <b>der Nebel</b> 雾　· <b>die UNO</b> 联合国　· <b>zufrieden</b> 满意的　· <b>eine Stelle bekommen</b> 得到一份工作</p></div>
+    </article>
+    </div>
+  </section>
+
+  <div class="endcard">
+    <h3>本章小结</h3>
+    <p>学完自检：三组阅读能不看翻译读下来吗？十二段听力能不看原文听懂大意吗？定冠词后的形容词词尾（-e 还是 -en）、ohne + 第四格 / mit + 第三格、用 könnte 说一句礼貌请求，能自己各说一个例句吗？<br>下一章（Kapitel 6 „Arbeitswelten“）</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="l1">Netzwerk neu A2 · 第 5 章 Lesen &amp; Hören 精讲</div>
+  <div class="l2">教材原文与官方答案 © Ernst Klett Sprachen GmbH；本页为课堂教学辅助材料，听力为出版社原版音频，阅读与总结页朗读为合成音频（已逐处标注）。<br>Margitta专研 · Netzwerk neu A2 互动精讲</div>
+</footer>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script></body></html>
