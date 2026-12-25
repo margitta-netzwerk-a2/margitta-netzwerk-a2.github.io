@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netzwerk neu A2 · Kapitel 4 „Große und kleine Gefühle" · Lesen &amp; Hören 互动精讲</title>
+<style>
+:root{
+  --green:#69B53F; --green-d:#4E9428; --green-dd:#2F6616; --green-deep:#25540F;
+  --teal:#1FA8A0; --orange:#F7941E; --orange-d:#E07B00; --yellow:#FFD98A;
+  --bg:#FFF1CF; --card:#FFFDF6; --ink:#2B2416; --sub:#6E6250; --line:#E8D9B8;
+  --cream:#FFF7E2; --mint:#EEF7E4; --shadow:0 6px 20px rgba(90,70,20,.14);
+  --top-h:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:env(safe-area-inset-bottom,0px)}
+button{font-family:inherit;cursor:pointer;border:none;background:none;min-height:2rem}
+a{color:inherit;text-decoration:none}
+img{display:block}
+/* ===== 顶栏（同 A2 单词带读站） ===== */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;color:#fff;background:linear-gradient(90deg,var(--green-deep) 0%,var(--green-dd) 22%,#5AA832 55%,var(--green-dd) 85%,var(--green-deep) 100%);box-shadow:0 2px 10px rgba(37,84,15,.35)}
+.topbar-in{max-width:1160px;margin:0 auto;height:var(--top-h);display:flex;align-items:center;gap:12px;padding:0 18px}
+.brand-pill{background:#fff;color:var(--green-dd);font-weight:900;font-size:15px;border-radius:999px;padding:5px 14px;white-space:nowrap}
+.brand-pill .a2{color:var(--orange-d)}
+.topbar .tag{font-size:14.5px;font-weight:700;white-space:nowrap}
+.topbar .spacer{flex:1}
+.margitta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.margitta img{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.margitta .pill{background:linear-gradient(180deg,#FFB02E,#F7941E);color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:6px 15px;box-shadow:0 3px 8px rgba(0,0,0,.22)}
+main{max-width:1160px;margin:0 auto;padding:calc(var(--top-h) + 26px) 20px 0}
+/* ===== 章首（同 A2 单元页头） ===== */
+.unit-head{text-align:center;padding:8px 6px 0}
+.unit-head .no{font-size:12.5px;font-weight:900;letter-spacing:2.5px;color:var(--green-dd)}
+.unit-head h1{font-size:clamp(28px,4.6vw,40px);font-weight:900;color:var(--green-deep);margin-top:10px;line-height:1.25}
+.unit-head .zh{font-size:17px;font-weight:700;color:var(--orange-d);margin-top:6px}
+.unit-head p{margin:14px auto 0;font-size:15px;color:#554A36;max-width:860px;line-height:1.85}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:20px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font-size:23px;color:var(--green-dd);font-weight:900}
+.stat span{font-size:13.5px;color:var(--sub)}
+.sec-title{font-size:clamp(23px,3.4vw,30px);font-weight:900;color:var(--green-deep);text-align:center;margin:44px 0 6px}
+.sec-sub{text-align:center;color:var(--sub);font-size:14px;margin-bottom:22px}
+/* ===== 五维横条（同 A2 站） ===== */
+.five{display:flex;flex-direction:column;gap:14px}
+.five .f{display:flex;align-items:stretch}
+.five .thumb{flex:0 0 138px;background:#fff;border-radius:16px 0 0 16px;padding:8px;display:flex}
+.five .thumb img{width:100%;height:100%;min-height:96px;object-fit:cover;border-radius:11px}
+.five .fbody{flex:1;background:linear-gradient(90deg,#5AA832 0%,var(--green-dd) 55%,var(--green-deep) 100%);color:#fff;border-radius:0 16px 16px 0;padding:20px 26px;display:flex;flex-direction:column;justify-content:center}
+.five .fbody h3{font-size:19px;font-weight:900;display:flex;align-items:baseline;gap:12px}
+.five .num{font-size:15px;font-weight:900;color:var(--yellow)}
+.five .fbody p{font-size:14.5px;margin-top:7px;opacity:.96;line-height:1.7}
+/* ===== 模块导航（同 A2 站） ===== */
+.modnav{position:sticky;top:var(--top-h);z-index:50;background:rgba(255,241,207,.96);backdrop-filter:blur(8px);margin:26px -20px 0;padding:12px 20px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+.modnav::-webkit-scrollbar{display:none}
+.modnav button{flex:0 0 auto;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:15px;font-weight:700;color:var(--green-deep);min-height:44px;white-space:nowrap}
+.modnav button.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.module{scroll-margin-top:calc(var(--top-h) + 72px)}
+.mod-head{margin:34px 2px 16px;text-align:center}
+.mod-head h2{font-size:25px;font-weight:900;color:var(--green-deep)}
+.mod-head .meta{color:var(--sub);font-size:14px;margin-top:6px;line-height:1.7;max-width:860px;margin-left:auto;margin-right:auto}
+.mod-head .meta b{color:var(--green-dd)}
+/* ===== 内容大卡（同 A2 站） ===== */
+.cards{display:flex;flex-direction:column;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);padding:22px 24px 24px;position:relative}
+.badge{display:inline-block;background:var(--green-dd);color:#fff;font-size:13px;font-weight:900;padding:6px 13px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.badge.orig{background:linear-gradient(180deg,#FFB02E,#F7941E)}
+.badge .star{color:#FFD23F}
+.card h3.ctitle{font-size:clamp(21px,3.6vw,26px);font-weight:900;line-height:1.35;color:var(--green-deep);margin-top:13px}
+.card .csub{font-size:14.5px;color:var(--sub);margin-top:5px;line-height:1.7}
+.task{margin-top:14px;background:var(--mint);border-radius:13px;padding:12px 15px;font-size:14.5px;line-height:1.75;color:#33401F}
+.task b{color:var(--green-dd)}
+/* 原文与逐句对照 */
+.otext{margin-top:15px;font-size:16.5px;line-height:1.95}
+.otext .who{font-weight:900;color:var(--green-dd)}
+.sent{cursor:pointer;border-bottom:1.5px dotted #C9B98A;border-radius:4px;padding:1px 1px}
+.sent:active{background:#FFF3C4}
+.sent .zh{display:none;font-size:14.5px;color:#8A5A00;background:#FFF7E2;border:1px solid #F0DCAC;border-radius:9px;padding:3px 10px;margin:3px 0 7px;line-height:1.6}
+.sent.open{background:#FFF3C4}
+.sent.open .zh{display:block}
+.hintline{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:8px}
+/* 播放按钮（同 A2 站） */
+.btns{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.play{background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15.5px;font-weight:900;padding:12px 20px;border-radius:999px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.play:active{filter:brightness(1.1)}
+.play.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.play .tri{font-size:12px}
+.passage{margin-top:16px;background:#F4FAEC;border:1.5px dashed #B9D99A;border-radius:14px;padding:12px 14px}
+.passage-label{font-size:14px;font-weight:900;color:var(--green-dd);margin-bottom:9px}
+.passage .btns{margin-top:0}
+.sentplay{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:13px;border:none;cursor:pointer;vertical-align:middle;margin-right:5px;padding:0;box-shadow:0 2px 5px rgba(47,102,22,.3);flex:none}
+.sentplay:active{filter:brightness(1.15)}
+.sentplay.playing{background:linear-gradient(180deg,#FFB02E,var(--orange))}
+.reveal-btn{margin-top:10px;background:#fff;border:1.5px solid var(--orange);color:var(--orange-d,#D97A06);font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;cursor:pointer}
+
+.audio-note{font-size:12.5px;color:#A08C5F;font-weight:700;margin-top:9px}
+audio.orig{width:100%;margin-top:14px;height:44px}
+.rate-row{display:flex;gap:9px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.rate-row .rlab{font-size:13px;color:var(--sub);font-weight:700}
+.rate-btn{padding:7px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--green-d);font-size:13.5px;font-weight:700;color:var(--green-deep);min-height:36px}
+.rate-btn.on{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+/* 互动题 */
+.quiz{margin-top:18px;border-top:1.5px dashed var(--line);padding-top:16px}
+.quiz .qhead{font-size:15.5px;font-weight:900;color:var(--green-dd);margin-bottom:6px}
+.qitem{padding:11px 0 4px}
+.qitem + .qitem{border-top:1px dashed #F0E3C2}
+.qstem{font-size:15.5px;font-weight:700;line-height:1.65}
+.qstem .de{font-weight:700}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.opts button{padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid #CBBd8f;border:1.5px solid #C9B98A;font-size:14.5px;font-weight:700;color:var(--ink);min-height:42px}
+.opts button.right{background:var(--green-dd);border-color:var(--green-dd);color:#fff}
+.opts button.wrong{background:#C0392B;border-color:#C0392B;color:#fff}
+.opts button:disabled{opacity:.55;cursor:default}
+.opts button.right:disabled,.opts button.wrong:disabled{opacity:1}
+.feedback{font-size:14px;font-weight:900;margin-top:8px;display:none}
+.feedback.ok{display:block;color:var(--green-dd)}
+.feedback.no{display:block;color:#C0392B}
+.analysis{display:none;margin-top:9px;background:var(--cream);border:1px solid #F0DCAC;border-radius:13px;padding:12px 15px;font-size:14px;line-height:1.8;color:#554A36}
+.analysis.open{display:block}
+.analysis b{color:var(--green-deep)}
+.analysis .basis{color:#7A4d00}
+/* 多选题 */
+.qmulti .mlist{list-style:none;margin-top:8px}
+.qmulti .mlist li{padding:7px 10px;border-radius:10px;font-size:15px}
+.qmulti .mlist label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.qmulti input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:var(--green-dd);flex:0 0 auto}
+.qmulti li.right{background:var(--mint)}
+.qmulti li.wrong{background:#FDECEA}
+.qmulti li.missed{background:#FFF3C4}
+.check-btn{margin-top:12px;background:linear-gradient(180deg,#5AA832,var(--green-dd));color:#fff;font-size:15px;font-weight:900;padding:11px 26px;border-radius:999px;min-height:46px;box-shadow:0 4px 12px rgba(47,102,22,.3)}
+.score{font-size:14.5px;font-weight:900;color:var(--green-dd);margin-top:10px;display:none}
+.score.show{display:block}
+/* 展开区（同 A2 站） */
+.detail-toggle{margin-top:16px;width:100%;padding:13px;border-radius:999px;border:2px solid var(--green-d);color:var(--green-dd);font-size:15.5px;font-weight:900;background:#fff;min-height:50px}
+.detail-toggle:active{background:var(--mint)}
+.detail{display:none;margin-top:15px;border-top:1.5px dashed var(--line);padding-top:15px}
+.detail.open{display:block}
+.detail h4{font-size:15px;font-weight:900;color:var(--green-dd);margin:16px 0 6px;display:flex;align-items:center;gap:7px}
+.detail h4:first-child{margin-top:0}
+.detail h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:0 0 auto}
+.detail p{font-size:14.5px;line-height:1.8;color:#3C3626}
+table.vocab{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.vocab th{background:var(--mint);color:var(--green-deep);text-align:left;padding:8px 10px;font-weight:900;border:1px solid #DCE8CB}
+table.vocab td{padding:8px 10px;border:1px solid #EFE3C2;vertical-align:top;line-height:1.6}
+table.vocab td.de{font-weight:700;color:var(--green-deep);white-space:nowrap}
+.pat{margin-top:9px;background:#FFF3C4;border:1px solid #F0D97A;border-radius:13px;padding:11px 14px}
+.pat .pde{font-size:15px;font-weight:900;color:#5C4D12}
+.pat .pzh{font-size:13.5px;color:#6B5B3E;margin-top:2px;line-height:1.65}
+.wordnet{font-size:14px;line-height:1.9;color:#3C3626}
+.wordnet b{color:var(--green-dd)}
+.end-card{margin-top:40px;text-align:center;background:var(--card);border:1.5px solid var(--green-d);border-radius:20px;padding:32px 22px}
+.end-card h3{font-size:21px;font-weight:900;color:var(--green-deep)}
+.end-card p{color:var(--sub);font-size:14.5px;margin:9px 0 4px;line-height:1.75}
+/* ===== 页脚（同 A2 站） ===== */
+.foot{margin-top:56px;background:#3A3A3A;color:#EDEDED;text-align:center;padding:26px 18px}
+.foot .l1{font-size:14px;font-weight:700}
+.foot .l2{font-size:12.5px;color:#BDBDBD;margin-top:6px;line-height:1.7}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  main{padding-left:14px;padding-right:14px}
+  .modnav{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
+  .topbar .tag{display:none}
+  .topbar-in{padding:0 12px;gap:8px}
+  .brand-pill{font-size:14px;padding:5px 11px}
+  .margitta .pill{font-size:13px;padding:6px 12px}
+  .margitta img{width:34px;height:34px}
+  .five .thumb{flex-basis:104px}
+  .five .fbody{padding:16px 18px}
+  .five .fbody h3{font-size:17px}
+  .five .fbody p{font-size:13.5px}
+  .stats{gap:18px}
+  .card{padding:18px 16px 20px}
+  table.vocab td.de{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.kbfig{margin:14px 0 8px}
+.kbfig img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.kbfig figcaption,.kbcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.kbrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}
+.kbrow figure{margin:0}
+.kbrow img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.kbrow figcaption{font-size:12.5px;color:var(--sub);margin-top:5px;text-align:center}
+.uline{display:inline-block;min-width:230px;border-bottom:2px solid #b9cf9f;height:.9em;vertical-align:bottom}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="band"></div>
+  <div class="head-inner">
+    <span class="brand">Netzwerk neu A2</span>
+    <span class="head-title">Lesen &amp; Hören 互动精讲</span>
+    <span class="brand-r"><img class="avatar" src="assets/margitta-avatar.jpg" alt="Margitta 头像"><span class="brand brand-alt">Margitta专研</span></span>
+  </div>
+</header>
+
+<section class="chap-head">
+  <div class="kicker">Kapitel 4 · 第 4 章</div>
+  <h1>Große und kleine Gefühle</h1>
+  <p class="chap-sub">大事小情 · 喜怒哀乐</p>
+  <div class="stat-row">
+    <span class="stat">📖 Lesen 阅读 6 组</span>
+    <span class="stat">🎧 Hören 听力 8 组 · 原版 11 条</span>
+    <span class="stat">✏️ 互动题 58 道</span>
+    <span class="stat">🔊 逐句朗读 99 句</span>
+    <span class="stat">📄 课本 S.44–53</span>
+  </div>
+  <p class="chap-intro">本章聊<b>感受</b>：婚礼、开学、夺冠、孩子出生、考驾照——人生大事发生时，人是什么心情，又怎么用德语表达祝贺、感谢、遗憾和安慰。阅读部分收了开篇六件大事的照片词汇、三张婚礼卡片、基尔周介绍短文、Paula 和 Chandan 的两篇博客，还有用 wenn 句型说心情的练习 3；听力部分是本章全部 11 条原版录音（1.29–1.39）。本章的 <b>Netzwerk-WG（S.52）</b>按体例不收录；说话、写作类活动（如 S.51 练习 12 的演讲）也不在本页范围。页面最后是课本 S.53 的 „kurz und klar" 重点句式与语法总结。</p>
+</section>
+
+<nav class="mods">
+  <a class="modcard" href="#lesen"><img src="assets/five-1.jpg" alt="Lesen 阅读"><span class="mt">Lesen</span><span class="ms">阅读精讲 · 6 组</span></a>
+  <a class="modcard" href="#hoeren"><img src="assets/five-2.jpg" alt="Hören 听力"><span class="mt">Hören</span><span class="ms">听力精听 · 原版 11 条</span></a>
+  <a class="modcard" href="#kuk"><img src="assets/five-3.jpg" alt="Grammatik 语法"><span class="mt">Grammatik</span><span class="ms">kurz und klar · S.53</span></a>
+  <a class="modcard" href="#lesen"><img src="assets/five-4.jpg" alt="Wortschatz 词汇"><span class="mt">Wortschatz</span><span class="ms">词汇在各篇词汇表中</span></a>
+  <a class="modcard" href="#kuk"><img src="assets/five-5.jpg" alt="Sätze 句式"><span class="mt">Sätze</span><span class="ms">句式在各篇与总结中</span></a>
+</nav>
+
+<div class="mod-head" id="lesen"><h3>Lesen · 阅读精讲</h3><span class="mh-sub">6 组 · 逐句点读＋点译 · 有原文依据的互动题</span></div>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">01</div>
+      <div class="card-head-text">
+        <div class="kicker">Lesen · 阅读 01 · 课本 S.44–45 · 练习 1a</div>
+        <h2>Ereignisse und Gefühle</h2>
+        <p class="sub">本章开篇：六张照片、六件人生大事。先看图、读每张照片下面的原文词汇表，再做练习 1a 的配对题。六件事是：<b>die Hochzeit / der erste Schultag / die Führerscheinprüfung / die Geburt von einem Kind / der erste Platz / neu in der Firma</b>。课本原题（S.44–45 练习 1a）：<span class="src">„Arbeiten Sie zu zweit. Ordnen Sie die Ereignisse den Fotos zu."</span></p>
+      </div>
+      <img class="modimg" src="assets/five-1.jpg" alt="Lesen 模块图">
+    </div>
+    <div class="card-body">
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen01_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen01_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <h4><span class="dot"></span>六张照片（课本原图高清重绘）</h4>
+      <div class="kbrow"><figure><img src="assets/kb-s44-foto-a.jpg" alt="Foto A"><figcaption>Foto A · 婚礼现场（高清重绘）</figcaption></figure><figure><img src="assets/kb-s44-foto-b.jpg" alt="Foto B"><figcaption>Foto B · 新同事带来的糕点（高清重绘）</figcaption></figure><figure><img src="assets/kb-s44-foto-c.jpg" alt="Foto C"><figcaption>Foto C · 背着书包的男孩（高清重绘）</figcaption></figure><figure><img src="assets/kb-s45-foto-d.jpg" alt="Foto D"><figcaption>Foto D · 婴儿衣物与鹳（高清重绘）</figcaption></figure><figure><img src="assets/kb-s45-foto-e.jpg" alt="Foto E"><figcaption>Foto E · 挂着奖牌的跑者（高清重绘）</figcaption></figure><figure><img src="assets/kb-s45-foto-f.jpg" alt="Foto F"><figcaption>Foto F · 拿着驾照的年轻人（高清重绘）</figcaption></figure></div>
+      <h4><span class="dot"></span>原文词汇表 · 逐行点读（合成朗读）</h4>
+      <p class="otext"><span class="who">Foto A：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Ringe, das Fest, das Paar, das Brautkleid, glücklich, lieben.<span class="zh">戒指 · 庆典 · 这对新人 · 婚纱 · 幸福的 · 爱</span></span>
+      </p>
+      <p class="otext"><span class="who">Foto B：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Firma, die Getränke, die Kollegen, das Gebäck, kennenlernen.<span class="zh">公司 · 饮料 · 同事 · 糕点 · 结识</span></span>
+      </p>
+      <p class="otext"><span class="who">Foto C：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Schultüte, die Überraschung, der Schulranzen, aufgeregt sein, beginnen.<span class="zh">开学礼物锥 · 惊喜 · 书包 · 激动的 · 开始</span></span>
+      </p>
+      <p class="otext"><span class="who">Foto D：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Baby, die Babykleidung, süß, gratulieren, der Storch, schmücken.<span class="zh">婴儿 · 婴儿服装 · 可爱的 · 祝贺 · 鹳 · 装饰</span></span>
+      </p>
+      <p class="otext"><span class="who">Foto E：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Medaille, die Siegerin, der Marathon, stolz sein, laufen, gewinnen.<span class="zh">奖牌 · 女冠军 · 马拉松 · 自豪的 · 跑步 · 获胜</span></span>
+      </p>
+      <p class="otext"><span class="who">Foto F：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen01_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Auto, der Führerschein, nervös sein, die Prüfung bestehen.<span class="zh">汽车 · 驾照 · 紧张的 · 通过考试</span></span>
+      </p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 1a：Welches Ereignis passt zu welchem Foto? 哪张照片对应哪件事？（点选项即时判对错；解析在反馈下方）</div>
+        <div class="qitem" data-answer="1">
+          <div class="qstem">Foto A passt zu welchem Ereignis? 照片 A 对应哪件事？</div>
+          <div class="opts"><button data-val="1">die Hochzeit</button><button data-val="2">der erste Schultag</button><button data-val="3">die Führerscheinprüfung</button><button data-val="4">die Geburt von einem Kind</button><button data-val="5">der erste Platz</button><button data-val="6">neu in der Firma</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Foto A → die Hochzeit（婚礼）。</b>原文依据（课本 S.44 练习 1a 官方答案）：<span class="src">„A die Hochzeit"</span>。照片里的 die Ringe（戒指）、das Brautkleid（婚纱）都指向婚礼。</div>
+        </div>
+        <div class="qitem" data-answer="6">
+          <div class="qstem">Foto B passt zu welchem Ereignis? 照片 B 对应哪件事？</div>
+          <div class="opts"><button data-val="1">die Hochzeit</button><button data-val="2">der erste Schultag</button><button data-val="3">die Führerscheinprüfung</button><button data-val="4">die Geburt von einem Kind</button><button data-val="5">der erste Platz</button><button data-val="6">neu in der Firma</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Foto B → neu in der Firma（新到一家公司）。</b>原文依据（课本 S.44 练习 1a 官方答案）：<span class="src">„B neu in der Firma"</span>。die Firma、die Kollegen、das Gebäck（新同事带来的糕点）都是线索。</div>
+        </div>
+        <div class="qitem" data-answer="2">
+          <div class="qstem">Foto C passt zu welchem Ereignis? 照片 C 对应哪件事？</div>
+          <div class="opts"><button data-val="1">die Hochzeit</button><button data-val="2">der erste Schultag</button><button data-val="3">die Führerscheinprüfung</button><button data-val="4">die Geburt von einem Kind</button><button data-val="5">der erste Platz</button><button data-val="6">neu in der Firma</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Foto C → der erste Schultag（开学第一天）。</b>原文依据（课本 S.44 练习 1a 官方答案）：<span class="src">„C der erste Schultag"</span>。die Schultüte（开学礼物锥）和 der Schulranzen（书包）是德国孩子开学的标志。</div>
+        </div>
+        <div class="qitem" data-answer="4">
+          <div class="qstem">Foto D passt zu welchem Ereignis? 照片 D 对应哪件事？</div>
+          <div class="opts"><button data-val="1">die Hochzeit</button><button data-val="2">der erste Schultag</button><button data-val="3">die Führerscheinprüfung</button><button data-val="4">die Geburt von einem Kind</button><button data-val="5">der erste Platz</button><button data-val="6">neu in der Firma</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Foto D → die Geburt von einem Kind（一个孩子的出生）。</b>原文依据（课本 S.45 练习 1a 官方答案）：<span class="src">„D die Geburt von einem Kind"</span>。das Baby、die Babykleidung 和 der Storch（鹳，传说中送孩子的鸟）都是线索。</div>
+        </div>
+        <div class="qitem" data-answer="5">
+          <div class="qstem">Foto E passt zu welchem Ereignis? 照片 E 对应哪件事？</div>
+          <div class="opts"><button data-val="1">die Hochzeit</button><button data-val="2">der erste Schultag</button><button data-val="3">die Führerscheinprüfung</button><button data-val="4">die Geburt von einem Kind</button><button data-val="5">der erste Platz</button><button data-val="6">neu in der Firma</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Foto E → der erste Platz（第一名）。</b>原文依据（课本 S.45 练习 1a 官方答案）：<span class="src">„E der erste Platz"</span>。die Medaille（奖牌）、der Marathon 和 gewinnen（获胜）都指向比赛夺冠。</div>
+        </div>
+        <div class="qitem" data-answer="3">
+          <div class="qstem">Foto F passt zu welchem Ereignis? 照片 F 对应哪件事？</div>
+          <div class="opts"><button data-val="1">die Hochzeit</button><button data-val="2">der erste Schultag</button><button data-val="3">die Führerscheinprüfung</button><button data-val="4">die Geburt von einem Kind</button><button data-val="5">der erste Platz</button><button data-val="6">neu in der Firma</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Foto F → die Führerscheinprüfung（驾照考试）。</b>原文依据（课本 S.45 练习 1a 官方答案）：<span class="src">„F die Führerscheinprüfung"</span>。der Führerschein（驾照）和 die Prüfung bestehen（通过考试）是线索。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：词汇表与核心句式</button>
+      <div class="detail">
+<h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Hochzeit</td><td>名词 · die</td><td>婚礼</td><td>Ereignis 1（练习 1a）</td></tr><tr><td class="de">der erste Schultag</td><td>名词短语</td><td>开学第一天</td><td>Ereignis 2（练习 1a）</td></tr><tr><td class="de">die Führerscheinprüfung</td><td>名词 · die</td><td>驾照考试</td><td>Ereignis 3（练习 1a）</td></tr><tr><td class="de">die Geburt</td><td>名词 · die</td><td>出生</td><td>die Geburt von einem Kind</td></tr><tr><td class="de">der erste Platz</td><td>名词短语</td><td>第一名</td><td>Ereignis 5（练习 1a）</td></tr><tr><td class="de">das Brautkleid</td><td>名词 · das</td><td>婚纱</td><td>Foto A 词汇表</td></tr><tr><td class="de">die Schultüte</td><td>名词 · die</td><td>开学礼物锥（德国传统）</td><td>Foto C 词汇表</td></tr><tr><td class="de">der Schulranzen</td><td>名词 · der</td><td>书包</td><td>Foto C 词汇表</td></tr><tr><td class="de">der Storch</td><td>名词 · der</td><td>鹳</td><td>Foto D 词汇表</td></tr><tr><td class="de">die Medaille</td><td>名词 · die</td><td>奖牌</td><td>Foto E 词汇表</td></tr><tr><td class="de">die Siegerin</td><td>名词 · die</td><td>女冠军</td><td>Foto E 词汇表</td></tr><tr><td class="de">die Prüfung bestehen</td><td>动词短语</td><td>通过考试</td><td>Foto F 词汇表</td></tr><tr><td class="de">stolz sein</td><td>形容词短语</td><td>感到自豪</td><td>Foto E 词汇表</td></tr><tr><td class="de">aufgeregt sein</td><td>形容词短语</td><td>激动的</td><td>Foto C 词汇表</td></tr><tr><td class="de">nervös sein</td><td>形容词短语</td><td>紧张的</td><td>Foto F 词汇表</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Auf dem Foto ist ein Kind mit …</div><div class="pzh">照片上是一个拿着……的孩子。（课本练习 1a 的示范句）</div></div><div class="pat"><div class="pde">… sein: stolz / aufgeregt / nervös sein</div><div class="pzh">感到……：自豪 / 激动 / 紧张。例：Die Siegerin ist stolz.</div></div><div class="pat"><div class="pde">die Prüfung bestehen</div><div class="pzh">通过考试。例：Er hat die Prüfung bestanden.</div></div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本章原版录音里没有这篇课文（已逐篇比对本章 Transkript），故用合成朗读。</p>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">02</div>
+      <div class="card-head-text">
+        <div class="kicker">Lesen · 阅读 02 · 课本 S.47 · 练习 4</div>
+        <h2>Drei Karten rund um die Hochzeit</h2>
+        <p class="sub">课本 S.47 练习 4a 的三张卡片：先逐句读完三张卡，再做下面的配对题——注意，有一条描述对应的卡片<b>根本不存在</b>。卡片文字按课本原样呈现（文字卡），旁边的图是卡片上的照片与装饰图案的高清重绘。</p>
+      </div>
+      <img class="modimg" src="assets/five-1.jpg" alt="Lesen 模块图">
+    </div>
+    <div class="card-body">
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen02_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen02_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="grid2">
+        <div>
+          <h4><span class="dot"></span>Karte A（卡片文字 · 课本原样）</h4>
+          <div class="poem">
+            <div class="pline">Ein Traum</div>
+            <div class="pline">Blumen, Glückwünsche, Geschenke, Freunde, Spaß und Lachen – ein wunderbarer Tag!</div>
+            <div class="pline">Herzlichen Dank für die Glückwünsche und Geschenke zu unserer Hochzeit.</div>
+            <div class="pline">Julia &amp; Nils</div>
+          </div>
+        </div>
+        <div>
+          <h4><span class="dot"></span>Karte A 上的照片（高清重绘）</h4>
+          <figure><img src="assets/kb-s47-karte-a.jpg" alt="Karte A 上的婚礼照片"><figcaption>卡片 A：新婚夫妇照片（高清重绘，依课本原图）</figcaption></figure>
+        </div>
+      </div>
+      <div class="grid2">
+        <div>
+          <h4><span class="dot"></span>Karte B（卡片文字 · 课本原样）</h4>
+          <div class="poem">
+            <div class="pline">Liebe Julia, lieber Nils, wie schön, ihr heiratet!</div>
+            <div class="pline">Tausend Dank für die Einladung zu eurer Hochzeit.</div>
+            <div class="pline">Leider können wir nicht kommen, weil wir im Urlaub sind.</div>
+            <div class="pline">Wir gratulieren euch sehr herzlich.</div>
+            <div class="pline">Alles Gute!</div>
+            <div class="pline">Herzliche Grüße, Pia und Jan</div>
+          </div>
+        </div>
+        <div>
+          <h4><span class="dot"></span>Karte B 的装饰图案（高清重绘）</h4>
+          <figure><img src="assets/kb-s47-karte-b.jpg" alt="Karte B 上的红玫瑰"><figcaption>卡片 B：红玫瑰装饰（高清重绘）</figcaption></figure>
+        </div>
+      </div>
+      <div class="grid2">
+        <div>
+          <h4><span class="dot"></span>Karte C（卡片文字 · 课本原样）</h4>
+          <div class="poem">
+            <div class="pline">Liebes Brautpaar, herzlichen Glückwunsch zur Hochzeit!</div>
+            <div class="pline">Wir wünschen euch für die Zukunft, dass es euch immer gut geht und dass ihr immer glücklich seid!</div>
+            <div class="pline">Alles Liebe!</div>
+          </div>
+        </div>
+        <div>
+          <h4><span class="dot"></span>Karte C 的装饰图案（高清重绘）</h4>
+          <figure><img src="assets/kb-s47-karte-c.jpg" alt="Karte C 上的金色戒指"><figcaption>卡片 C：一对金色戒指（高清重绘）</figcaption></figure>
+        </div>
+      </div>
+      <h4><span class="dot"></span>三张卡片 · 逐句点读（合成朗读）</h4>
+      <p class="otext"><span class="who">Karte A：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Blumen, Glückwünsche, Geschenke, Freunde, Spaß und Lachen – ein wunderbarer Tag!<span class="zh">鲜花、祝福、礼物、朋友、欢笑与乐趣——美好的一天！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Herzlichen Dank für die Glückwünsche und Geschenke zu unserer Hochzeit.<span class="zh">衷心感谢大家对我们婚礼的祝福和礼物。</span></span>
+      </p>
+      <p class="otext"><span class="who">Karte B：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Liebe Julia, lieber Nils, wie schön, ihr heiratet!<span class="zh">亲爱的 Julia、亲爱的 Nils，太好了，你们要结婚了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tausend Dank für die Einladung zu eurer Hochzeit.<span class="zh">非常感谢你们邀请我们参加婚礼。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Leider können wir nicht kommen, weil wir im Urlaub sind.<span class="zh">很遗憾我们来不了，因为我们在度假。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir gratulieren euch sehr herzlich.<span class="zh">我们衷心向你们祝贺。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles Gute!<span class="zh">祝一切顺利！</span></span>
+      </p>
+      <p class="otext"><span class="who">Karte C：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Liebes Brautpaar, herzlichen Glückwunsch zur Hochzeit!<span class="zh">亲爱的新人，衷心祝贺你们新婚！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir wünschen euch für die Zukunft, dass es euch immer gut geht und dass ihr immer glücklich seid!<span class="zh">我们祝愿你们今后一切顺利、永远幸福！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen02_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles Liebe!<span class="zh">致以全部的爱意！</span></span>
+      </p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 4a：Welche Karte ist das? 每条描述对应哪张卡片？（点选项即时判对错；解析在反馈下方）</div>
+        <div class="qitem" data-answer="X">
+          <div class="qstem">1. Einladung zur Hochzeit（婚礼邀请卡）</div>
+          <div class="opts"><button data-val="A">Karte A</button><button data-val="B">Karte B</button><button data-val="C">Karte C</button><button data-val="X">diese Karte fehlt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>这张卡片不存在（fehlt）。</b>原文依据（课本 S.47 练习 4a 官方答案）：<span class="src">„1 die Karte fehlt"</span>。三张卡片里没有一张是邀请卡：A 是婚礼后的感谢卡，B 是祝贺＋婉拒，C 是客人的祝贺卡。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">2. Glückwunschkarte von Gästen（客人写的祝贺卡）</div>
+          <div class="opts"><button data-val="A">Karte A</button><button data-val="B">Karte B</button><button data-val="C">Karte C</button><button data-val="X">diese Karte fehlt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Karte C。</b>原文依据（课本 S.47 练习 4a 官方答案）：<span class="src">„2 Karte C"</span>。C 开头就是 <span class="src">„Liebes Brautpaar, herzlichen Glückwunsch zur Hochzeit!"</span>——是客人写给新人的祝贺。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Dankeskarte nach der Hochzeit（婚礼后的感谢卡）</div>
+          <div class="opts"><button data-val="A">Karte A</button><button data-val="B">Karte B</button><button data-val="C">Karte C</button><button data-val="X">diese Karte fehlt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Karte A。</b>原文依据（课本 S.47 练习 4a 官方答案）：<span class="src">„3 Karte A"</span>。A 的正文是 <span class="src">„Herzlichen Dank für die Glückwünsche und Geschenke zu unserer Hochzeit."</span>——婚礼之后，新人向大家道谢。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Glückwunschkarte und Absage（祝贺卡＋婉拒出席）</div>
+          <div class="opts"><button data-val="A">Karte A</button><button data-val="B">Karte B</button><button data-val="C">Karte C</button><button data-val="X">diese Karte fehlt</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Karte B。</b>原文依据（课本 S.47 练习 4a 官方答案）：<span class="src">„4 Karte B"</span>。B 先感谢邀请 <span class="src">„Tausend Dank für die Einladung"</span>，又婉拒：<span class="src">„Leider können wir nicht kommen, weil wir im Urlaub sind."</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：课本练习 4b 词云（Glückwünsche aussprechen · sich bedanken）</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 4b：从三张卡片里找表达（课本原题，答案即卡片原文）</h4>
+        <p class="otext"><span class="who">Glückwünsche aussprechen（表达祝贺）：</span>
+          <span class="sent">Wir gratulieren euch sehr herzlich.<span class="zh">我们衷心向你们祝贺。（卡片 B）</span></span>
+          <span class="sent">Alles Gute!<span class="zh">祝一切顺利！（卡片 B）</span></span>
+          <span class="sent">Herzlichen Glückwunsch zur Hochzeit!<span class="zh">衷心祝贺你们新婚！（卡片 C）</span></span>
+          <span class="sent">Wir wünschen euch für die Zukunft, dass es euch immer gut geht und dass ihr immer glücklich seid!<span class="zh">我们祝愿你们今后一切顺利、永远幸福！（卡片 C）</span></span>
+        </p>
+        <p class="otext"><span class="who">sich bedanken（表示感谢）：</span>
+          <span class="sent">Herzlichen Dank für die Glückwünsche und Geschenke zu unserer Hochzeit.<span class="zh">衷心感谢大家对我们婚礼的祝福和礼物。（卡片 A）</span></span>
+          <span class="sent">Tausend Dank für die Einladung zu eurer Hochzeit.<span class="zh">非常感谢你们邀请我们参加婚礼。（卡片 B）</span></span>
+        </p>
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Einladung</td><td>名词 · die</td><td>邀请</td><td>Tausend Dank für die Einladung</td></tr><tr><td class="de">die Glückwünsche</td><td>名词 · 复数</td><td>祝福（语）</td><td>Herzlichen Dank für die Glückwünsche</td></tr><tr><td class="de">gratulieren</td><td>动词</td><td>祝贺</td><td>Wir gratulieren euch sehr herzlich.</td></tr><tr><td class="de">heiraten</td><td>动词</td><td>结婚</td><td>wie schön, ihr heiratet!</td></tr><tr><td class="de">das Brautpaar</td><td>名词 · das</td><td>一对新人</td><td>Liebes Brautpaar, …</td></tr><tr><td class="de">die Zukunft</td><td>名词 · die</td><td>未来</td><td>für die Zukunft</td></tr><tr><td class="de">leider</td><td>副词</td><td>遗憾地</td><td>Leider können wir nicht kommen.</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Herzlichen Glückwunsch zu …!</div><div class="pzh">衷心祝贺……！例：Herzlichen Glückwunsch zur Hochzeit!</div></div><div class="pat"><div class="pde">Wir gratulieren euch sehr herzlich.</div><div class="pzh">我们衷心向你们祝贺。</div></div><div class="pat"><div class="pde">Tausend Dank für …</div><div class="pzh">非常感谢……例：Tausend Dank für die Einladung.</div></div><div class="pat"><div class="pde">Leider können wir nicht kommen, weil …</div><div class="pzh">很遗憾我们来不了，因为……（weil 引导原因从句，动词放句末）</div></div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本章原版录音里没有这篇课文（已逐篇比对本章 Transkript），故用合成朗读。</p>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">03</div>
+      <div class="card-head-text">
+        <div class="kicker">Lesen · 阅读 03 · 课本 S.50 · 练习 10a</div>
+        <h2>Die Kieler Woche</h2>
+        <p class="sub">课本 S.50 练习 10a 的介绍短文（网站原文）：先逐句读完，再把五个段落和五张照片配对。基尔周是世界上最大的帆船运动活动，每年六月在德国北部基尔举行。</p>
+      </div>
+      <img class="modimg" src="assets/five-1.jpg" alt="Lesen 模块图">
+    </div>
+    <div class="card-body">
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen03_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen03_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <div class="kbrow"><figure><img src="assets/kb-s50-foto-a.jpg" alt="Foto A"><figcaption>Foto A · 烟花 Feuerwerk（高清重绘）</figcaption></figure><figure><img src="assets/kb-s50-foto-b.jpg" alt="Foto B"><figcaption>Foto B · 帆船赛 Segelregatta（高清重绘）</figcaption></figure><figure><img src="assets/kb-s50-foto-c.jpg" alt="Foto C"><figcaption>Foto C · 音乐会人群 Konzerte（高清重绘）</figcaption></figure><figure><img src="assets/kb-s50-foto-d.jpg" alt="Foto D"><figcaption>Foto D · 古帆船 alte Schiffe（高清重绘）</figcaption></figure><figure><img src="assets/kb-s50-foto-e.jpg" alt="Foto E"><figcaption>Foto E · 各国美食 Spezialitäten（高清重绘）</figcaption></figure></div>
+      <h4><span class="dot"></span>原文 · 逐句点读（合成朗读）</h4>
+      <p class="otext"><span class="who">Einleitung：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jedes Jahr im Juni findet in Norddeutschland die Kieler Woche statt.<span class="zh">每年六月，基尔周在德国北部举行。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie ist weltweit bekannt und ca. drei Millionen Besucher kommen zu diesem Ereignis nach Kiel.<span class="zh">它闻名世界，约三百万游客为这一活动来到基尔。</span></span>
+      </p>
+      <p class="otext"><span class="who">Absatz 1：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Kieler Woche ist eine Segelregatta und 4.000 Segler aus 70 Nationen nehmen an der größten Segelsport-Veranstaltung der Welt teil.<span class="zh">基尔周是一场帆船赛，来自 70 个国家的 4000 名帆船运动员参加这项世界上最大的帆船运动盛事。</span></span>
+      </p>
+      <p class="otext"><span class="who">Absatz 2：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Außerdem kann man auf der Kieler Woche viele alte Schiffe bewundern.<span class="zh">此外，人们还能在基尔周欣赏许多古老的船只。</span></span>
+      </p>
+      <p class="otext"><span class="who">Absatz 3：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es gibt auch ein Sommerfest für Kinder und Erwachsene mit vielen Attraktionen.<span class="zh">还有一个面向儿童和成人的夏季节庆活动，有很多游乐项目。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn man Hunger und Durst hat, findet man dort viele internationale Spezialitäten.<span class="zh">饿了渴了，那里有许多各国特色美食。</span></span>
+      </p>
+      <p class="otext"><span class="who">Absatz 4：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auch Musikfans haben Spaß auf der Kieler Woche: Jedes Jahr finden über 400 Konzerte statt.<span class="zh">音乐爱好者在基尔周也能尽兴：每年举办 400 多场音乐会。</span></span>
+      </p>
+      <p class="otext"><span class="who">Absatz 5：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Kieler Woche endet immer mit einem Feuerwerk.<span class="zh">基尔周总是以一场烟花表演结束。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen03_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alle freuen sich auf nächstes Jahr, weil es so schön war.<span class="zh">大家都盼着明年再来，因为今年太美好了。</span></span>
+      </p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 10a：Welches Foto passt zu welchem Absatz? 每段配哪张照片？（图片场景描述按规范用德汉双语选项；点选项即时判对错）</div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">Zu welchem Foto passt Absatz 1? 第 1 段配哪张照片？</div>
+          <div class="opts"><button data-val="A">Foto A · 烟花 Feuerwerk</button><button data-val="B">Foto B · 帆船赛 Segelregatta</button><button data-val="C">Foto C · 音乐会 Konzerte</button><button data-val="D">Foto D · 古帆船 alte Schiffe</button><button data-val="E">Foto E · 美食 Spezialitäten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Absatz 1 → Foto B（帆船赛）。</b>原文依据（课本 S.50 练习 10a 官方答案）：<span class="src">„Absatz 1 B"</span>。原文：<span class="src">„Die Kieler Woche ist eine Segelregatta …"</span></div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">Zu welchem Foto passt Absatz 2? 第 2 段配哪张照片？</div>
+          <div class="opts"><button data-val="A">Foto A · 烟花 Feuerwerk</button><button data-val="B">Foto B · 帆船赛 Segelregatta</button><button data-val="C">Foto C · 音乐会 Konzerte</button><button data-val="D">Foto D · 古帆船 alte Schiffe</button><button data-val="E">Foto E · 美食 Spezialitäten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Absatz 2 → Foto D（古帆船）。</b>原文依据（课本 S.50 练习 10a 官方答案）：<span class="src">„Absatz 2 D"</span>。原文：<span class="src">„… kann man auf der Kieler Woche viele alte Schiffe bewundern."</span></div>
+        </div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">Zu welchem Foto passt Absatz 3? 第 3 段配哪张照片？</div>
+          <div class="opts"><button data-val="A">Foto A · 烟花 Feuerwerk</button><button data-val="B">Foto B · 帆船赛 Segelregatta</button><button data-val="C">Foto C · 音乐会 Konzerte</button><button data-val="D">Foto D · 古帆船 alte Schiffe</button><button data-val="E">Foto E · 美食 Spezialitäten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Absatz 3 → Foto E（美食）。</b>原文依据（课本 S.50 练习 10a 官方答案）：<span class="src">„Absatz 3 E"</span>。原文：<span class="src">„… findet man dort viele internationale Spezialitäten."</span></div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">Zu welchem Foto passt Absatz 4? 第 4 段配哪张照片？</div>
+          <div class="opts"><button data-val="A">Foto A · 烟花 Feuerwerk</button><button data-val="B">Foto B · 帆船赛 Segelregatta</button><button data-val="C">Foto C · 音乐会 Konzerte</button><button data-val="D">Foto D · 古帆船 alte Schiffe</button><button data-val="E">Foto E · 美食 Spezialitäten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Absatz 4 → Foto C（音乐会）。</b>原文依据（课本 S.50 练习 10a 官方答案）：<span class="src">„Absatz 4 C"</span>。原文：<span class="src">„Jedes Jahr finden über 400 Konzerte statt."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Zu welchem Foto passt Absatz 5? 第 5 段配哪张照片？</div>
+          <div class="opts"><button data-val="A">Foto A · 烟花 Feuerwerk</button><button data-val="B">Foto B · 帆船赛 Segelregatta</button><button data-val="C">Foto C · 音乐会 Konzerte</button><button data-val="D">Foto D · 古帆船 alte Schiffe</button><button data-val="E">Foto E · 美食 Spezialitäten</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Absatz 5 → Foto A（烟花）。</b>原文依据（课本 S.50 练习 10a 官方答案）：<span class="src">„Absatz 5 A"</span>。原文：<span class="src">„Die Kieler Woche endet immer mit einem Feuerwerk."</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：词汇表与核心句式（练习 10d 的介绍句式）</button>
+      <div class="detail">
+<h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">stattfinden</td><td>动词（可分）</td><td>举行</td><td>findet … die Kieler Woche statt</td></tr><tr><td class="de">das Ereignis</td><td>名词 · das</td><td>活动、事件</td><td>zu diesem Ereignis nach Kiel</td></tr><tr><td class="de">die Segelregatta</td><td>名词 · die</td><td>帆船赛</td><td>Die Kieler Woche ist eine Segelregatta.</td></tr><tr><td class="de">teilnehmen an + Dat.</td><td>动词短语</td><td>参加</td><td>4.000 Segler … nehmen … teil</td></tr><tr><td class="de">bewundern</td><td>动词</td><td>欣赏、观赏</td><td>viele alte Schiffe bewundern</td></tr><tr><td class="de">die Spezialität</td><td>名词 · die</td><td>特色美食</td><td>internationale Spezialitäten</td></tr><tr><td class="de">das Feuerwerk</td><td>名词 · das</td><td>烟花表演</td><td>endet immer mit einem Feuerwerk</td></tr><tr><td class="de">sich freuen auf + Akk.</td><td>动词（反身）</td><td>期待（将来的事）</td><td>Alle freuen sich auf nächstes Jahr.</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">… ist bekannt für …</div><div class="pzh">……以……闻名。（课本练习 10d 句式）</div></div><div class="pat"><div class="pde">… findet immer im Juni / Herbst / … statt.</div><div class="pzh">……总在六月 / 秋天 / ……举行。</div></div><div class="pat"><div class="pde">Man kann dort … sehen / machen / essen / hören.</div><div class="pzh">在那里可以看 / 做 / 吃 / 听……</div></div><div class="pat"><div class="pde">Es gibt dort (immer) …</div><div class="pzh">那里（总）有……</div></div><div class="pat"><div class="pde">… endet mit …</div><div class="pzh">……以……结束。例：Die Kieler Woche endet mit einem Feuerwerk.</div></div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本章原版录音里没有这篇课文（已逐篇比对本章 Transkript），故用合成朗读。</p>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">04</div>
+      <div class="card-head-text">
+        <div class="kicker">Lesen · 阅读 04 · 课本 S.51 · 练习 11a</div>
+        <h2>Paula in Argentinien</h2>
+        <p class="sub">课本 S.51 练习 11 的博客：29 岁的 Paula 在阿根廷一所语言学校教德语。先看她的照片，逐句读完博客，再做题；她喜欢什么、不喜欢什么，收在下面的折叠答案里。</p>
+      </div>
+      <img class="modimg" src="assets/five-1.jpg" alt="Lesen 模块图">
+    </div>
+    <div class="card-body">
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen04_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen04_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <figure><img src="assets/kb-s51-paula.jpg" alt="Paula 举着阿根廷国旗"><figcaption>Paula 举着阿根廷国旗（高清重绘，依课本原图）</figcaption></figure>
+      <h4><span class="dot"></span>博客原文 · 逐句点读（合成朗读）</h4>
+      <p class="otext"><span class="who">Paula, 29 Jahre：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich wollte schon lange ins Ausland und jetzt bin ich seit zwei Monaten in Argentinien.<span class="zh">我早就想出国，现在我在阿根廷已经两个月了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es ist echt aufregend.<span class="zh">真的很令人兴奋。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich arbeite in einer Sprachschule und unterrichte Deutsch.<span class="zh">我在一所语言学校工作，教德语。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Arbeit macht viel Spaß.<span class="zh">这份工作很有趣。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Im Kurs ist es oft lustig und wir sprechen viel.<span class="zh">课堂上常常很有趣，我们说得很多。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Manchmal vermisse ich meine Familie in Deutschland, besonders wenn jemand Geburtstag hat und ich nicht dabei sein kann.<span class="zh">有时我想念在德国的家人，尤其是有人过生日而我不能在场的时候。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber ich habe auch hier schnell Freunde gefunden.<span class="zh">不过我在这里也很快交到了朋友。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn ich sie treffe, ist meistens niemand pünktlich … nur ich!<span class="zh">我和他们见面时，多数人都不准时……只有我准时！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Anfang war ich sauer, aber jetzt ist es schon normal für mich.<span class="zh">一开始我很生气，但现在我已经习惯了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Jetzt komme ich auch einfach um 22 Uhr oder noch später.<span class="zh">现在我也干脆十点甚至更晚才到。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie erzählen viel und fragen auch nach Deutschland und Europa.<span class="zh">他们讲很多，也打听德国和欧洲的情况。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Und ich freue mich, dass mein Spanisch viel besser geworden ist, das ist super!<span class="zh">我很高兴我的西班牙语进步了很多，太棒了！</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Auch an die andere Währung habe ich mich inzwischen gewöhnt.<span class="zh">另一种货币我现在也已经习惯了。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Musik ist hier sehr wichtig, aber zum Glück nicht nur Tango-Musik.<span class="zh">音乐在这里很重要，但幸好不只有探戈音乐。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe gedacht, alle hören immer Tango und können super Tango tanzen, aber das stimmt nicht.<span class="zh">我原以为所有人都听探戈、都会跳探戈，但不是这样。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alle gehen gern in Clubs und tanzen auch ganz „normal".<span class="zh">大家都喜欢去俱乐部，也跳很「普通」的舞。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen04_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Da kann ich zum Glück auch mitmachen!<span class="zh">幸好这个我也能参加！</span></span>
+      </p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 自拟题（依据课本练习 11a 官方答案出题）：Was stimmt über Paula? 关于 Paula，哪句是对的？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Wo ist Paula und was macht sie dort? Paula 在哪里、做什么？</div>
+          <div class="opts"><button data-val="A">Sie unterrichtet Deutsch an einer Sprachschule in Argentinien.</button><button data-val="B">Sie lernt Spanisch an einer Universität in Spanien.</button><button data-val="C">Sie arbeitet in einem Club in Deutschland.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>A 正确。</b>原文依据：<span class="src">„Ich arbeite in einer Sprachschule und unterrichte Deutsch."</span>（博客开头：<span class="src">„jetzt bin ich seit zwei Monaten in Argentinien"</span>）。课本练习 11a 官方答案也把 Paula 的工作记为 „unterrichtet Deutsch an Sprachschule"。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Was vermisst Paula manchmal? Paula 有时想念什么？</div>
+          <div class="opts"><button data-val="A">ihre Familie in Deutschland</button><button data-val="B">das Essen in Argentinien</button><button data-val="C">ihre Freunde in Argentinien</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>A 正确。</b>原文依据：<span class="src">„Manchmal vermisse ich meine Familie in Deutschland, besonders wenn jemand Geburtstag hat und ich nicht dabei sein kann."</span>课本练习 11a 官方答案：Paula „vermisst Familie"。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Was war für Paula am Anfang ein Problem? 一开始什么让 Paula 不适应？</div>
+          <div class="opts"><button data-val="A">Niemand war pünktlich, nur sie.</button><button data-val="B">Die Währung war zu kompliziert.</button><button data-val="C">Sie hat keine Freunde gefunden.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>A 正确。</b>原文依据：<span class="src">„Wenn ich sie treffe, ist meistens niemand pünktlich … nur ich!"</span>和 <span class="src">„Am Anfang war ich sauer …"</span>。货币她已习惯（„habe ich mich gewöhnt"），朋友也很快交到了（„schnell Freunde gefunden"）。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">Was stimmt über die Musik in Argentinien? 关于阿根廷的音乐，哪句对？</div>
+          <div class="opts"><button data-val="A">Alle hören immer nur Tango.</button><button data-val="B">Musik ist dort nicht wichtig.</button><button data-val="C">Die Leute gehen gern in Clubs und tanzen auch „normal".</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>C 正确。</b>原文依据：<span class="src">„Musik ist hier sehr wichtig, aber zum Glück nicht nur Tango-Musik."</span>和 <span class="src">„Alle gehen gern in Clubs und tanzen auch ganz „normal"."</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：课本练习 11a 答案（Paula mag … / mag nicht …）</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 11a 官方答案（课本 S.51）</h4>
+        <p class="otext"><span class="who">Paula gefällt（官方答案）：</span>
+          <span class="sent">Ihr gefällt ihre Arbeit.<span class="zh">她喜欢自己的工作。（原文 „Die Arbeit macht viel Spaß."）</span></span>
+          <span class="sent">Ihr gefällt, dass sie schnell Freunde gefunden hat.<span class="zh">她高兴自己很快交到了朋友。（原文 „ich habe auch hier schnell Freunde gefunden"）</span></span>
+          <span class="sent">Ihr gefällt, dass ihr Spanisch schon viel besser geworden ist.<span class="zh">她高兴自己的西班牙语已经进步了很多。</span></span>
+          <span class="sent">Ihr gefällt, dass alle „normal" in der Disco tanzen.<span class="zh">她高兴大家在迪厅里跳的是「普通的」舞。（原文 „tanzen auch ganz „normal""）</span></span>
+        </p>
+        <p class="otext"><span class="who">Paula gefällt nicht（官方答案）：</span>
+          <span class="sent">Ihr gefällt nicht, dass sie ihre Familie manchmal vermisst, besonders wenn jemand Geburtstag hat.<span class="zh">她不喜欢的是：有时会想念家人，尤其是有人过生日的时候。</span></span>
+          <span class="sent">Am Anfang hat ihr nicht gefallen, dass niemand pünktlich ist.<span class="zh">一开始她不习惯没人准时。（原文 „ist meistens niemand pünktlich … nur ich!"）</span></span>
+        </p>
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">ins Ausland</td><td>短语</td><td>到国外</td><td>Ich wollte schon lange ins Ausland.</td></tr><tr><td class="de">unterrichten</td><td>动词</td><td>教（课）</td><td>ich unterrichte Deutsch</td></tr><tr><td class="de">vermissen</td><td>动词</td><td>想念</td><td>Manchmal vermisse ich meine Familie.</td></tr><tr><td class="de">pünktlich</td><td>形容词</td><td>准时的</td><td>ist meistens niemand pünktlich</td></tr><tr><td class="de">sauer sein</td><td>形容词短语</td><td>生气的</td><td>Am Anfang war ich sauer.</td></tr><tr><td class="de">sich gewöhnen an + Akk.</td><td>动词（反身）</td><td>习惯于</td><td>habe ich mich … gewöhnt</td></tr><tr><td class="de">die Währung</td><td>名词 · die</td><td>货币</td><td>an die andere Währung</td></tr><tr><td class="de">zum Glück</td><td>短语</td><td>幸好</td><td>aber zum Glück nicht nur Tango-Musik</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Ich wollte schon lange …, und jetzt …</div><div class="pzh">我早就想……，现在……</div></div><div class="pat"><div class="pde">Manchmal vermisse ich …, besonders wenn …</div><div class="pzh">有时我想念……，尤其是当……的时候。</div></div><div class="pat"><div class="pde">Ich freue mich, dass …</div><div class="pzh">我很高兴……（dass 从句，动词放句末）</div></div><div class="pat"><div class="pde">Auch an … habe ich mich inzwischen gewöhnt.</div><div class="pzh">对……我现在也已经习惯了。</div></div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本章原版录音里没有这篇课文（已逐篇比对本章 Transkript），故用合成朗读。</p>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">05</div>
+      <div class="card-head-text">
+        <div class="kicker">Lesen · 阅读 05 · 课本 S.51 · 练习 11a</div>
+        <h2>Chandan in Kiel</h2>
+        <p class="sub">同一个练习的第二篇博客：25 岁的 Chandan 来自印度，在基尔上大学。本篇朗读是<b>男声</b>（合成），和 Paula 的女声区分。</p>
+      </div>
+      <img class="modimg" src="assets/five-1.jpg" alt="Lesen 模块图">
+    </div>
+    <div class="card-body">
+      <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen05_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen05_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+      <p class="hintline">👆 点句首 🔊 听这一句朗读；点句子本身，展开 / 收起中文翻译。</p>
+      <figure><img src="assets/kb-s51-chandan.jpg" alt="Chandan 的肖像"><figcaption>Chandan（高清重绘，依课本原图）</figcaption></figure>
+      <h4><span class="dot"></span>博客原文 · 逐句点读（合成朗读 · 男声）</h4>
+      <p class="otext"><span class="who">Chandan, 25 Jahre：</span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich komme aus Indien und bin seit dem Frühjahr in Kiel.<span class="zh">我来自印度，从春天起就在基尔。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Anfang war ich überrascht, dass manche Sachen so einfach sind, z. B. die Anmeldung an der Uni oder im Wohnheim.<span class="zh">起初我很惊讶，有些事竟然这么简单，比如在大学或宿舍登记。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Mitarbeiter waren freundlich und hilfsbereit und nirgends musste ich lange warten.<span class="zh">工作人员友好又热心，我在哪儿都不用等很久。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Man sagt, dass die Deutschen so genau und ordentlich sind.<span class="zh">人们说德国人做事精确、井井有条。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das stimmt sicher nicht immer, aber im Verkehr ist es richtig.<span class="zh">这话肯定不总是对，但在交通方面确实如此。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn der Bus um 9:12 Uhr abfahren soll, dann fährt er (meistens) auch um 9:12 Uhr ab.<span class="zh">如果公交车应该 9:12 发车，那它（大多数时候）真的 9:12 发车。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Leben hier gefällt mir eigentlich sehr gut.<span class="zh">其实我很喜欢这里的生活。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Am Anfang habe ich mich etwas fremd gefühlt und habe meine Freunde vermisst, aber jetzt fühle ich mich wohl.<span class="zh">起初我觉得有些陌生，也想念我的朋友，但现在我感觉很自在。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Die Studenten sind nett und ich habe neue Freunde gefunden.<span class="zh">学生们都很友好，我交到了新朋友。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Sie haben mir schon viel gezeigt und finden es nicht schlimm, wenn ich etwas nicht verstehe.<span class="zh">他们已经带我看了很多东西，我有听不懂的他们也不介意。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn meine Freunde Partys machen, bringt jeder etwas zu essen mit.<span class="zh">我的朋友们办派对时，每人都会带点吃的。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So ist eine Party billiger, denn als Studenten haben wir natürlich nicht viel Geld.<span class="zh">这样派对更便宜，因为作为学生我们当然没有多少钱。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen05_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Aber wenn ich Freunde einlade, dann möchte ich ihnen etwas anbieten, weil sie meine Gäste sind!<span class="zh">但如果我请朋友来，我想招待他们，因为他们是我的客人！</span></span>
+      </p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 自拟题（依据课本练习 11a 官方答案出题）：Was stimmt über Chandan? 关于 Chandan，哪句是对的？</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Woher kommt Chandan und wo lebt er jetzt? Chandan 来自哪里、现在住哪儿？</div>
+          <div class="opts"><button data-val="A">aus Indien; er lebt in Kiel</button><button data-val="B">aus Argentinien; er lebt in Berlin</button><button data-val="C">aus Deutschland; er lebt in Indien</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>A 正确。</b>原文依据：<span class="src">„Ich komme aus Indien und bin seit dem Frühjahr in Kiel."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Was war für Chandan am Anfang einfach? Chandan 觉得什么事一开始很简单？</div>
+          <div class="opts"><button data-val="A">die Anmeldung an der Uni und im Wohnheim</button><button data-val="B">ein Auto zu kaufen</button><button data-val="C">Deutsch zu lernen</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>A 正确。</b>原文依据：<span class="src">„Am Anfang war ich überrascht, dass manche Sachen so einfach sind, z. B. die Anmeldung an der Uni oder im Wohnheim."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Was gefällt Chandan in Deutschland? Chandan 喜欢德国的什么？</div>
+          <div class="opts"><button data-val="A">Die Busse fahren meistens pünktlich.</button><button data-val="B">Alle Leute sind immer zu spät.</button><button data-val="C">Partys kosten viel Geld.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>A 正确。</b>原文依据：<span class="src">„Wenn der Bus um 9:12 Uhr abfahren soll, dann fährt er (meistens) auch um 9:12 Uhr ab."</span>课本练习 11a 官方答案同样记 Chandan „findet Verkehr in Deutschland gut"。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">Was ist bei Partys von Chandans Freunden normal? Chandan 的朋友们办派对时有什么习惯？</div>
+          <div class="opts"><button data-val="A">Jeder bringt etwas zu essen mit.</button><button data-val="B">Nur der Gastgeber kocht für alle.</button><button data-val="C">Niemand bringt etwas mit.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>A 正确。</b>原文依据：<span class="src">„Wenn meine Freunde Partys machen, bringt jeder etwas zu essen mit."</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：课本练习 11a / 11b 答案（Chandan mag …；两个博客的小节标题）</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 11a 官方答案（课本 S.51）</h4>
+        <p class="otext"><span class="who">Chandan gefällt（官方答案）：</span>
+          <span class="sent">Ihm gefällt, dass vieles, z. B. die Anmeldung an der Uni und im Wohnheim, sehr einfach ist.<span class="zh">他高兴很多事都很简单，比如在大学和宿舍登记。</span></span>
+          <span class="sent">Ihm gefällt, dass die Mitarbeiter freundlich und hilfsbereit sind und man nirgends lange warten muss.<span class="zh">他高兴工作人员友好热心，而且在哪儿都不用等很久。</span></span>
+          <span class="sent">Ihm gefällt, dass Verkehrsmittel meistens pünktlich fahren.<span class="zh">他高兴公共交通大多准时。（原文公交车 9:12 一段）</span></span>
+          <span class="sent">Ihm gefällt auch, dass die Studenten nett sind und er nette Freunde gefunden hat.<span class="zh">他还高兴学生们友好，自己交到了好朋友。</span></span>
+        </p>
+        <p class="otext"><span class="who">Chandan gefällt nicht（官方答案）：</span>
+          <span class="sent">Ihm gefällt nicht, dass man auf Partys etwas zu essen und zu trinken mitbringen soll.<span class="zh">他不喜欢的是：去派对要自带吃喝。注意和他的习惯对比——原文里他说，如果是他请客，他想招待客人（„weil sie meine Gäste sind"）。</span></span>
+        </p>
+        <h4><span class="dot"></span>练习 11b：两个博客按行号分段（官方答案建议 Lösungsvorschlag，Z. = 课本行号）</h4>
+        <p class="otext"><span class="who">Paula（阿根廷博客）：</span>
+          <span class="sent">Z. 1–4: Paulas Arbeit als Sprachlehrerin in Argentinien<span class="zh">第 1–4 行：Paula 在阿根廷当语言教师的工作</span></span>
+          <span class="sent">Z. 5–7: Paulas Familie und ihre neuen Freunde in Argentinien<span class="zh">第 5–7 行：Paula 的家人和她在阿根廷的新朋友</span></span>
+          <span class="sent">Z. 7–10: Pünktlichkeit und die Währung in Argentinien<span class="zh">第 7–10 行：阿根廷的守时观念和货币</span></span>
+          <span class="sent">Z. 11–16: Paulas Freizeit in Argentinien<span class="zh">第 11–16 行：Paula 在阿根廷的业余生活</span></span>
+        </p>
+        <p class="otext"><span class="who">Chandan（基尔博客）：</span>
+          <span class="sent">Z. 17–21: Herkunft, Studienort und Formalitäten in Deutschland<span class="zh">第 17–21 行：籍贯、学习地点和在德国的手续</span></span>
+          <span class="sent">Z. 21–24: Ordnung und Pünktlichkeit in Deutschland<span class="zh">第 21–24 行：德国的秩序与守时</span></span>
+          <span class="sent">Z. 25–27: Schwierigkeiten am Anfang<span class="zh">第 25–27 行：起初的困难</span></span>
+          <span class="sent">Z. 27–28: Neue Freunde<span class="zh">第 27–28 行：新朋友</span></span>
+          <span class="sent">Z. 29–31: Deutsche Partys<span class="zh">第 29–31 行：德国的派对</span></span>
+        </p>
+        <h4><span class="dot"></span>重点词汇与固定搭配（均出自原文）</h4>
+        <table class="vocab">
+          <tr><th>德语词汇 / 搭配</th><th>词性 / 结构</th><th>中文</th><th>原文语境</th></tr>
+          <tr><td class="de">die Anmeldung</td><td>名词 · die</td><td>登记、注册</td><td>die Anmeldung an der Uni</td></tr><tr><td class="de">das Wohnheim</td><td>名词 · das</td><td>学生宿舍</td><td>im Wohnheim</td></tr><tr><td class="de">hilfsbereit</td><td>形容词</td><td>乐于助人的</td><td>freundlich und hilfsbereit</td></tr><tr><td class="de">ordentlich</td><td>形容词</td><td>井井有条的</td><td>genau und ordentlich</td></tr><tr><td class="de">der Verkehr</td><td>名词 · der</td><td>交通</td><td>im Verkehr ist es richtig</td></tr><tr><td class="de">sich wohlfühlen</td><td>动词（反身）</td><td>感觉自在</td><td>jetzt fühle ich mich wohl</td></tr><tr><td class="de">fremd</td><td>形容词</td><td>陌生的</td><td>habe ich mich etwas fremd gefühlt</td></tr><tr><td class="de">anbieten</td><td>动词（可分）</td><td>提供、招待</td><td>möchte ich ihnen etwas anbieten</td></tr><tr><td class="de">der Gast, die Gäste</td><td>名词 · der</td><td>客人</td><td>weil sie meine Gäste sind</td></tr>
+        </table>
+        <h4><span class="dot"></span>核心句式（3–5 个）</h4>
+        <div class="pat"><div class="pde">Ich komme aus …, und bin seit … in …</div><div class="pzh">我来自……，从……起住在……</div></div><div class="pat"><div class="pde">Man sagt, dass …</div><div class="pzh">人们说……（dass 从句）</div></div><div class="pat"><div class="pde">Das Leben hier gefällt mir sehr gut.</div><div class="pzh">我很喜欢这里的生活。（gefallen + 第三格）</div></div><div class="pat"><div class="pde">Wenn …, bringt jeder etwas zu essen mit.</div><div class="pzh">每当……，每人都会带点吃的来。</div></div>
+      </div>
+      <p class="audio-note">🔊 本篇朗读为<b>合成音频</b>（AI 配音，非原版录音）：整篇朗读分常速、慢速（-30%）两档；点句首 🔊 可逐句点读。本章原版录音里没有这篇课文（已逐篇比对本章 Transkript），故用合成朗读。</p>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">06</div>
+      <div class="card-head-text">
+        <div class="kicker">Lesen · 阅读 06 · 课本 S.46 · 练习 3</div>
+        <h2>Ich bin glücklich, wenn …</h2>
+        <p class="sub">课本 S.46 练习 3a 的原题（按原题呈现，不改成选择题）：<span class="src">„Sehen Sie die Fotos an und lesen Sie die Wörter. Zu welchen Gefühlen passen die Fotos? Ordnen Sie zu."</span>五种心情是：<b>nervös sein / glücklich sein / Angst haben / traurig sein / genervt sein</b>。这五张照片与五种心情一一对应（和阅读 01 是同一组照片），再做 3b 的补句题；补全后的完整句子和录音收在折叠答案区里，页面打开时不显示。</p>
+      </div>
+      <img class="modimg" src="assets/five-1.jpg" alt="Lesen 模块图">
+    </div>
+    <div class="card-body">
+      <div class="kbrow"><figure><img src="assets/kb-s46-foto-a.jpg" alt="Foto A"><figcaption>Foto A · nervös sein 紧张（高清重绘）</figcaption></figure><figure><img src="assets/kb-s46-foto-b.jpg" alt="Foto B"><figcaption>Foto B · glücklich sein 幸福（高清重绘）</figcaption></figure><figure><img src="assets/kb-s46-foto-c.jpg" alt="Foto C"><figcaption>Foto C · Angst haben 害怕（高清重绘）</figcaption></figure><figure><img src="assets/kb-s46-foto-d.jpg" alt="Foto D"><figcaption>Foto D · traurig sein 难过（高清重绘）</figcaption></figure><figure><img src="assets/kb-s46-foto-e.jpg" alt="Foto E"><figcaption>Foto E · genervt sein 烦躁（高清重绘）</figcaption></figure></div>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 3b：Ergänzen Sie die Sätze. 把句子补完整（选项是课本原题的五个结尾，纯德语）</div>
+        <div class="qitem" data-answer="E">
+          <div class="qstem">1. Ich bin nervös, ______</div>
+          <div class="opts"><button data-val="A">wenn ich mit Freunden feiern kann.</button><button data-val="B">bin ich traurig.</button><button data-val="C">wenn ich im Regen warten muss.</button><button data-val="D">dann habe ich Angst.</button><button data-val="E">wenn ich eine Prüfung habe.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>… wenn ich eine Prüfung habe.（一有考试我就紧张。）</b>原文依据（课本 S.46 练习 3b 官方答案）：<span class="src">„1 E"</span>。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Ich bin glücklich, ______</div>
+          <div class="opts"><button data-val="A">wenn ich mit Freunden feiern kann.</button><button data-val="B">bin ich traurig.</button><button data-val="C">wenn ich im Regen warten muss.</button><button data-val="D">dann habe ich Angst.</button><button data-val="E">wenn ich eine Prüfung habe.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>… wenn ich mit Freunden feiern kann.（能和朋友一起庆祝时，我很幸福。）</b>原文依据（课本 S.46 练习 3b 官方答案）：<span class="src">„2 A"</span>。</div>
+        </div>
+        <div class="qitem" data-answer="D">
+          <div class="qstem">3. Wenn ich einen Horrorfilm sehe, ______</div>
+          <div class="opts"><button data-val="A">wenn ich mit Freunden feiern kann.</button><button data-val="B">bin ich traurig.</button><button data-val="C">wenn ich im Regen warten muss.</button><button data-val="D">dann habe ich Angst.</button><button data-val="E">wenn ich eine Prüfung habe.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>… dann habe ich Angst.（我一看恐怖片就害怕。）</b>原文依据（课本 S.46 练习 3b 官方答案）：<span class="src">„3 D"</span>。wenn 从句放句首时，主句可以加 dann。</div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">4. Wenn meine Freundin wegfährt, ______</div>
+          <div class="opts"><button data-val="A">wenn ich mit Freunden feiern kann.</button><button data-val="B">bin ich traurig.</button><button data-val="C">wenn ich im Regen warten muss.</button><button data-val="D">dann habe ich Angst.</button><button data-val="E">wenn ich eine Prüfung habe.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>… bin ich traurig.（我的朋友一走，我就难过。）</b>原文依据（课本 S.46 练习 3b 官方答案）：<span class="src">„4 B"</span>。注意：从句在前，主句动词 bin 提前到主语前面（倒装）。</div>
+        </div>
+        <div class="qitem" data-answer="C">
+          <div class="qstem">5. Ich bin genervt, ______</div>
+          <div class="opts"><button data-val="A">wenn ich mit Freunden feiern kann.</button><button data-val="B">bin ich traurig.</button><button data-val="C">wenn ich im Regen warten muss.</button><button data-val="D">dann habe ich Angst.</button><button data-val="E">wenn ich eine Prüfung habe.</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>… wenn ich im Regen warten muss.（必须在雨里等时，我很烦躁。）</b>原文依据（课本 S.46 练习 3b 官方答案）：<span class="src">„5 C"</span>。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：3b 的完整句子（带点读）＋ 练习 3c 语法发现 ＋ 练习 3e 参考</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 3b 补全后的完整句子 · 逐句点读（合成朗读）</h4>
+        <div class="passage">
+        <div class="passage-label">🎧 整篇朗读 · 当听力材料练（整段播放，可先听后读）</div>
+        <div class="btns">
+          <button class="play" data-src="audio/Kap04_Lesen06_normal.mp3"><span class="tri">▶</span>常速朗读</button>
+          <button class="play" data-src="audio/Kap04_Lesen06_langsam.mp3"><span class="tri">▶</span>慢速朗读</button>
+        </div>
+      </div>
+        <p class="otext">
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen06_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin nervös, wenn ich eine Prüfung habe.<span class="zh">我一有考试就紧张。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen06_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin glücklich, wenn ich mit Freunden feiern kann.<span class="zh">能和朋友一起庆祝时，我很幸福。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen06_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn ich einen Horrorfilm sehe, dann habe ich Angst.<span class="zh">我一看恐怖片就害怕。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen06_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn meine Freundin wegfährt, bin ich traurig.<span class="zh">我的（女）朋友一走，我就难过。</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_Lesen06_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin genervt, wenn ich im Regen warten muss.<span class="zh">必须在雨里等时，我很烦躁。</span></span>
+      </p>
+        <h4><span class="dot"></span>练习 3c：找规律（课本语法框，答案为官方答案）</h4>
+        <p class="otext"><span class="who">Nebensatz mit wenn（wenn 条件从句）：</span>
+          <span class="sent">Nebensatz: Ich bin nervös, wenn ich eine Prüfung habe.<span class="zh">从句在后：主句正常语序，从句里动词 habe 放到句末。</span></span>
+          <span class="sent">Hauptsatz: Wenn ich eine Prüfung habe, (dann) bin ich nervös.<span class="zh">从句在前：主句动词 bin 排在第一位要素之后（倒装），可以加 dann。</span></span>
+        </p>
+        <p class="otext">
+          <span class="sent">Wenn ich mit Freunden feiern kann, (dann) bin ich glücklich.<span class="zh">能和朋友一起庆祝时，我（就）很幸福。</span></span>
+          <span class="sent">Wenn ich einen Horrorfilm sehe, (dann) habe ich Angst.<span class="zh">我一看恐怖片，（就）害怕。</span></span>
+        </p>
+        <h4><span class="dot"></span>练习 3e 参考（官方答案建议 Lösungsvorschlag）：Was machst du, wenn …?
+        </h4>
+        <p class="otext">
+          <span class="sent">Was machst du, wenn du zu spät kommst? – Wenn ich zu spät komme, dann entschuldige ich mich.<span class="zh">迟到了怎么办？——迟到了我就道歉。</span></span>
+          <span class="sent">Was machst du, wenn du dein Handy nicht findest? – Wenn ich mein Handy nicht finde, dann suche ich es.<span class="zh">找不到手机怎么办？——找不到我就找它。</span></span>
+          <span class="sent">Was machst du, wenn du am Nachmittag müde bist? – Wenn ich am Nachmittag müde bin, dann schlafe ich eine halbe Stunde.<span class="zh">下午累了怎么办？——累了我就睡半小时。</span></span>
+          <span class="sent">Was machst du, wenn du Kopfschmerzen hast? – Wenn ich Kopfschmerzen habe, dann trinke ich ganz viel Wasser.<span class="zh">头疼怎么办？——头疼我就多喝水。</span></span>
+          <span class="sent">Was machst du, wenn ein Freund / eine Freundin Geburtstag hat? – Wenn ein Freund / eine Freundin Geburtstag hat, dann kaufe ich ihm/ihr ein kleines Geschenk.<span class="zh">朋友过生日怎么办？——朋友过生日我就买个小礼物。</span></span>
+          <span class="sent">Was machst du, wenn du einen Test schreiben musst? – Wenn ich einen Test schreiben muss, dann bin ich pünktlich.<span class="zh">要考试怎么办？——要考试我就准时到。（官方答案原文如此）</span></span>
+          <span class="sent">Was machst du, wenn du schlechte Laune hast? – Wenn ich schlechte Laune habe, dann bleibe ich zu Hause.<span class="zh">心情不好怎么办？——心情不好我就待在家里。</span></span>
+          <span class="sent">Was machst du, wenn das Wetter am Wochenende schön ist? – Wenn das Wetter am Wochenende schön ist, dann gehe ich in den Park.<span class="zh">周末天气好怎么办？——天气好我就去公园。</span></span>
+          <span class="sent">Was machst du, wenn du zu einer Hochzeit gehst? – Wenn ich zu einer Hochzeit gehe, dann ziehe ich ein schönes Kleid an.<span class="zh">去参加婚礼怎么办？——去参加婚礼我就穿漂亮的裙子。</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+
+<div class="mod-head" id="hoeren"><h3>Hören · 听力精听</h3><span class="mh-sub">8 组 · 课本原版录音 11 条（1.29–1.39）· 可调慢速 · 原文逐句对照</span></div>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">01</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 01 · 课本 S.44 · 练习 1b/1c · Track 1.29–1.31</div>
+        <h2>Drei Gespräche, drei Ereignisse</h2>
+        <p class="sub">课本 S.44 练习 1b：三段短对话，对应阅读 01 的三件事。先听三段原版录音（可调慢速），做配对题；练习 1c（每段里听到了哪些 Foto 词汇）和三段听力原文都在折叠区。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Gespräch 1 · Track 1.29 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-29_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <h4><span class="dot"></span>Gespräch 2 · Track 1.30 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-30_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <h4><span class="dot"></span>Gespräch 3 · Track 1.31 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-31_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 1b：Hören Sie die Gespräche. Welches Foto passt? 三段对话各对应哪张照片？</div>
+        <div class="qitem" data-answer="5">
+          <div class="qstem">Gespräch 1 (Track 1.29) passt zu welchem Foto? 对话 1 对应哪张照片？</div>
+          <div class="opts"><button data-val="1">Foto A · die Hochzeit</button><button data-val="2">Foto B · neu in der Firma</button><button data-val="3">Foto C · der erste Schultag</button><button data-val="4">Foto D · die Geburt von einem Kind</button><button data-val="5">Foto E · der erste Platz</button><button data-val="6">Foto F · die Führerscheinprüfung</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch 1 → Foto E（der erste Platz，第一名）。</b>原文依据（课本 S.44 练习 1b 官方答案）：<span class="src">„1 E"</span>。录音里有 <span class="src">„Erster Platz! … Ich habe gewonnen!"</span>，还有 Marathon、Medaille 等词。</div>
+        </div>
+        <div class="qitem" data-answer="3">
+          <div class="qstem">Gespräch 2 (Track 1.30) passt zu welchem Foto? 对话 2 对应哪张照片？</div>
+          <div class="opts"><button data-val="1">Foto A · die Hochzeit</button><button data-val="2">Foto B · neu in der Firma</button><button data-val="3">Foto C · der erste Schultag</button><button data-val="4">Foto D · die Geburt von einem Kind</button><button data-val="5">Foto E · der erste Platz</button><button data-val="6">Foto F · die Führerscheinprüfung</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch 2 → Foto C（der erste Schultag，开学第一天）。</b>原文依据（课本 S.44 练习 1b 官方答案）：<span class="src">„2 C"</span>。录音里有 <span class="src">„Heute ist dein erster Schultag!"</span>和 Schultüte、Schulranzen。</div>
+        </div>
+        <div class="qitem" data-answer="2">
+          <div class="qstem">Gespräch 3 (Track 1.31) passt zu welchem Foto? 对话 3 对应哪张照片？</div>
+          <div class="opts"><button data-val="1">Foto A · die Hochzeit</button><button data-val="2">Foto B · neu in der Firma</button><button data-val="3">Foto C · der erste Schultag</button><button data-val="4">Foto D · die Geburt von einem Kind</button><button data-val="5">Foto E · der erste Platz</button><button data-val="6">Foto F · die Führerscheinprüfung</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch 3 → Foto B（neu in der Firma，新到一家公司）。</b>原文依据（课本 S.44 练习 1b 官方答案）：<span class="src">„3 B"</span>。录音里新同事说 <span class="src">„Ich bin ja erst seit drei Wochen hier in der Firma."</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：练习 1c 答案（每个对话里听到的 Foto 词汇）＋ 听力原文逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 1c 官方答案：Welche Wörter von den Fotos hören Sie?</h4>
+        <p class="otext"><span class="who">Gespräch 1（Foto E 的词）：</span>
+          <span class="sent">die Medaille, die Siegerin, der Marathon, stolz sein, laufen, gewinnen<span class="zh">奖牌、女冠军、马拉松、自豪、跑、获胜——Foto E 的六个词全部在对话 1 里出现。</span></span>
+        </p>
+        <p class="otext"><span class="who">Gespräch 2（Foto C 的词）：</span>
+          <span class="sent">die Schultüte, die Überraschung, der Schulranzen, aufgeregt sein, beginnen<span class="zh">礼物锥、惊喜、书包、激动的、开始——Foto C 的词全部在对话 2 里出现。</span></span>
+        </p>
+        <p class="otext"><span class="who">Gespräch 3：</span>
+          <span class="sent">die Firma, die Kollegen, das Gebäck<span class="zh">公司、同事、糕点——官方答案：对话 3 里听到的是 Foto B 词汇表中的这三个词。</span></span>
+        </p>
+        <h4><span class="dot"></span>听力原文 · Track 1.29（逐句对照）</h4>
+        <p class="otext"><span class="who">Reporterin：</span>
+          <span class="sent">Hallo und herzlichen Glückwunsch!<span class="zh">你好，衷心祝贺！</span></span>
+          <span class="sent">Erster Platz!<span class="zh">第一名！</span></span>
+          <span class="sent">Darf ich fragen: Wie fühlen Sie sich jetzt?<span class="zh">我可以问一下吗：您现在感觉怎么样？</span></span>
+        </p>
+        <p class="otext"><span class="who">Siegerin：</span>
+          <span class="sent">Ja, unglaublich, das ist wirklich der Wahnsinn.<span class="zh">太不可思议了，真是太棒了。</span></span>
+          <span class="sent">Ich bin so stolz!<span class="zh">我太自豪了！</span></span>
+          <span class="sent">Ich hab' es geschafft!<span class="zh">我做到了！</span></span>
+        </p>
+        <p class="otext"><span class="who">Reporterin：</span>
+          <span class="sent">Wie oft sind Sie denn schon einen Marathon gelaufen?<span class="zh">您已经跑过几次马拉松了？</span></span>
+        </p>
+        <p class="otext"><span class="who">Siegerin：</span>
+          <span class="sent">Oh, noch nicht so oft, drei Mal.<span class="zh">哦，还不多，三次。</span></span>
+          <span class="sent">Ach, ich bin so glücklich!<span class="zh">啊，我太幸福了！</span></span>
+          <span class="sent">Ich kann es gar nicht glauben: Ich habe gewonnen!<span class="zh">我简直不敢相信：我赢了！</span></span>
+        </p>
+        <p class="otext"><span class="who">Reporterin：</span>
+          <span class="sent">Ja, Sie sind die Siegerin!<span class="zh">是的，您是冠军！</span></span>
+          <span class="sent">Wissen Sie schon Ihre Zeit?<span class="zh">您知道您的成绩了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Siegerin：</span>
+          <span class="sent">Nein, die weiß ich noch gar nicht.<span class="zh">不，我还完全不知道。</span></span>
+        </p>
+        <p class="otext"><span class="who">Reporterin：</span>
+          <span class="sent">4 Stunden und 28 Minuten!<span class="zh">4 小时 28 分钟！</span></span>
+        </p>
+        <p class="otext"><span class="who">Siegerin：</span>
+          <span class="sent">Wow, super, so gut war ich noch nie!<span class="zh">哇，太棒了，我从来没跑过这么好！</span></span>
+        </p>
+        <p class="otext"><span class="who">Reporterin：</span>
+          <span class="sent">Na dann, herzlichen Glückwunsch noch mal!<span class="zh">那就再祝贺您一次！</span></span>
+          <span class="sent">Dann gehen Sie jetzt mal lieber zur Siegerehrung und holen Sie sich Ihre Medaille.<span class="zh">您快去参加颁奖仪式、领取奖牌吧。</span></span>
+          <span class="sent">Viel Spaß!<span class="zh">玩得开心！</span></span>
+        </p>
+        <p class="otext"><span class="who">Siegerin：</span>
+          <span class="sent">Vielen Dank, ja, danke!<span class="zh">非常感谢，谢谢！</span></span>
+        </p>
+        <h4><span class="dot"></span>听力原文 · Track 1.30（逐句对照）</h4>
+        <p class="otext"><span class="who">eine Frau：</span>
+          <span class="sent">Oh, Linus, du hast aber eine schöne Schultüte.<span class="zh">哦，Linus，你的开学礼物锥真漂亮。</span></span>
+          <span class="sent">Hast du die selbst gebastelt?<span class="zh">是你自己做的吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Linus：</span>
+          <span class="sent">Mhm.<span class="zh">嗯。</span></span>
+        </p>
+        <p class="otext"><span class="who">eine Frau：</span>
+          <span class="sent">Und, bist du aufgeregt?<span class="zh">怎么样，你激动吗？</span></span>
+          <span class="sent">Heute ist dein erster Schultag!<span class="zh">今天是你开学第一天！</span></span>
+          <span class="sent">Toll, oder?<span class="zh">很棒吧？</span></span>
+          <span class="sent">Junge, jetzt beginnt der Ernst des Lebens.<span class="zh">小家伙，现在人生要开始认真起来了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Linus：</span>
+          <span class="sent">Hm. Mama, darf ich jetzt die Schultüte aufmachen?<span class="zh">嗯。妈妈，我现在可以打开礼物锥吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Mama：</span>
+          <span class="sent">Nein, noch nicht.<span class="zh">不，还不行。</span></span>
+          <span class="sent">Die machst du erst nach der Schule auf.<span class="zh">放学以后才能打开。</span></span>
+        </p>
+        <p class="otext"><span class="who">eine Frau：</span>
+          <span class="sent">Was ist denn da drin?<span class="zh">里面有什么呀？</span></span>
+          <span class="sent">Weißt du das schon?<span class="zh">你已经知道了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Linus：</span>
+          <span class="sent">Nein, es ist ja eine Überraschung.<span class="zh">不，这是个惊喜。</span></span>
+          <span class="sent">Aber ich hoffe, dass Schokolade drin ist.<span class="zh">但我希望里面有巧克力。</span></span>
+          <span class="sent">Und Spielsachen!<span class="zh">还有玩具！</span></span>
+        </p>
+        <p class="otext"><span class="who">Mama：</span>
+          <span class="sent">Na ja, vielleicht … So, jetzt geht's los!<span class="zh">嗯，也许吧……好了，出发了！</span></span>
+          <span class="sent">Komm, nimm deinen Schulranzen, wir gehen rein.<span class="zh">来，背上书包，我们进去。</span></span>
+        </p>
+        <h4><span class="dot"></span>听力原文 · Track 1.31（逐句对照）</h4>
+        <p class="otext"><span class="who">die neue Kollegin：</span>
+          <span class="sent">Ja, also ich freue mich sehr, dass Sie alle gekommen sind und ich möchte mich bei Ihnen bedanken.<span class="zh">我很高兴大家都来了，我想向大家表示感谢。</span></span>
+          <span class="sent">Ich bin ja erst seit drei Wochen hier in der Firma.<span class="zh">我来公司才三周。</span></span>
+          <span class="sent">Sie alle haben mich sehr freundlich aufgenommen.<span class="zh">大家都非常热情地接纳了我。</span></span>
+          <span class="sent">Das war wirklich toll.<span class="zh">真的很棒。</span></span>
+          <span class="sent">Ich bin sehr froh, dass ich so nette Kolleginnen und Kollegen habe.<span class="zh">我很高兴有这么好的同事。</span></span>
+          <span class="sent">Vielen Dank auch für Ihre Geduld, denn ich habe Ihnen allen in den letzten Wochen viele Fragen gestellt.<span class="zh">也谢谢大家的耐心，因为这几周我向大家问了很多问题。</span></span>
+        </p>
+        <p class="otext"><span class="who">ein Kollege：</span>
+          <span class="sent">Ach, das war doch nicht schlimm.<span class="zh">哎，这没什么。</span></span>
+          <span class="sent">Das ist doch ganz normal!<span class="zh">这很正常！</span></span>
+        </p>
+        <p class="otext"><span class="who">die neue Kollegin：</span>
+          <span class="sent">Danke.<span class="zh">谢谢。</span></span>
+          <span class="sent">Bitte greifen Sie zu.<span class="zh">请大家随便吃。</span></span>
+          <span class="sent">Und bedienen Sie sich bitte bei den Getränken.<span class="zh">饮料也请自便。</span></span>
+          <span class="sent">Es ist von allem genug da.<span class="zh">每样都很充足。</span></span>
+        </p>
+        <p class="otext"><span class="who">ein Kollege：</span>
+          <span class="sent">Vielen Dank.<span class="zh">非常感谢。</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">02</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 02 · 课本 S.48 · 练习 5/6 · Track 1.32</div>
+        <h2>Tim plant eine Party</h2>
+        <p class="sub">课本 S.48 练习 5：Alia 打电话问 Tim 生日派对的计划。先听原版录音，做练习 5c「谁说的」；练习 5b 的整段总结、练习 6 的反身动词答案和听力原文都在折叠区。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Track 1.32 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-32_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 5c：Zu wem passen die Sätze: Tim (T), Alia (A) oder beide (T/A)? 每句话和谁对应？（题干为课本原题，纯德语；选项纯德语）</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Machst du eine Party? Hast du dich entschieden?</div>
+          <div class="opts"><button data-val="T">Tim</button><button data-val="A">Alia</button><button data-val="B">beide</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Alia。</b>原文依据（课本 S.48 练习 5c 官方答案）：<span class="src">„1 A"</span>。录音原句：<span class="src">„Machst du jetzt eigentlich eine Party oder nicht? Hast du dich entschieden?"</span>——是 Alia 在问 Tim。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Ich erinnere mich gern an die Party vor einem Jahr.</div>
+          <div class="opts"><button data-val="T">Tim</button><button data-val="A">Alia</button><button data-val="B">beide</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Alia。</b>原文依据（课本 S.48 练习 5c 官方答案）：<span class="src">„2 A"</span>。录音原句：<span class="src">„Ich erinnere mich noch gut an letztes Jahr, die Party war doch super!"</span></div>
+        </div>
+        <div class="qitem" data-answer="T">
+          <div class="qstem">3. Mein Nachbar ärgert sich, wenn wir laut sind.</div>
+          <div class="opts"><button data-val="T">Tim</button><button data-val="A">Alia</button><button data-val="B">beide</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Tim。</b>原文依据（课本 S.48 练习 5c 官方答案）：<span class="src">„3 T"</span>。录音原句：<span class="src">„Der mag uns nicht und schimpft immer, dass wir so laut sind …"</span>——说的是 Tim 的邻居。</div>
+        </div>
+        <div class="qitem" data-answer="T">
+          <div class="qstem">4. Ich hoffe, die Gäste tanzen auf der Party und unterhalten sich.</div>
+          <div class="opts"><button data-val="T">Tim</button><button data-val="A">Alia</button><button data-val="B">beide</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Tim。</b>原文依据（课本 S.48 练习 5c 官方答案）：<span class="src">„4 T"</span>。录音原句：<span class="src">„Ich will ja, dass die Leute auf meiner Party Spaß haben, sich unterhalten und tanzen."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Treffen wir uns heute Abend?</div>
+          <div class="opts"><button data-val="T">Tim</button><button data-val="A">Alia</button><button data-val="B">beide</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Alia。</b>原文依据（课本 S.48 练习 5c 官方答案）：<span class="src">„5 A"</span>。录音原句：<span class="src">„Hast du heute Abend Zeit? Wir können uns doch treffen …"</span>——是 Alia 提议的。</div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. Ich freue mich auf die Feier.</div>
+          <div class="opts"><button data-val="T">Tim</button><button data-val="A">Alia</button><button data-val="B">beide</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Alia。</b>原文依据（课本 S.48 练习 5c 官方答案）：<span class="src">„6 A"</span>。录音原句：<span class="src">„Also, ich freue mich schon sehr auf die Party!"</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：练习 5b 总结 ＋ 练习 6a/6c 反身动词 ＋ 听力原文逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 5b 官方答案（课本原题：Was ist das Problem? Was machen sie?）</h4>
+        <p class="otext">
+          <span class="sent">Tim denkt, dass er für seine Geburtstagsparty zu spät dran ist.<span class="zh">Tim 觉得自己为生日派对准备得太晚了。</span></span>
+          <span class="sent">Er weiß noch keine Zeit und keinen Ort für eine Feier.<span class="zh">他还不知道庆祝的时间和地点。</span></span>
+          <span class="sent">Zu Hause kann er nicht feiern, weil der Nachbar Probleme macht.<span class="zh">他不能在家里办，因为邻居会找麻烦。</span></span>
+          <span class="sent">Tim und Alia treffen sich am Abend in einem Café und planen die Party.<span class="zh">Tim 和 Alia 晚上在一家咖啡馆见面，一起计划派对。（以上为课本官方答案原文）</span></span>
+        </p>
+        <h4><span class="dot"></span>练习 6a：反身动词变位（官方答案）</h4>
+        <p class="otext">
+          <span class="sent">sich erinnern: ich erinnere mich<span class="zh">回忆、记得：我记得</span></span>
+          <span class="sent">sich entscheiden: du entscheidest dich<span class="zh">做决定：你决定</span></span>
+          <span class="sent">sich ärgern: er/es/sie ärgert sich<span class="zh">生气：他/它/她生气</span></span>
+          <span class="sent">sich treffen: wir treffen uns<span class="zh">见面：我们见面</span></span>
+          <span class="sent">sich freuen: ihr freut euch<span class="zh">高兴：你们高兴</span></span>
+          <span class="sent">sich unterhalten: sie/Sie unterhalten sich<span class="zh">交谈：他们/您交谈</span></span>
+        </p>
+        <h4><span class="dot"></span>练习 6c：小对话补全（课本原题 ＋ 官方答案建议 Lösungsvorschlag，补全处见中文注）</h4>
+        <p class="otext">
+          <span class="sent">1. Schön, dass ihr alle da seid. Ich freue mich sehr! – Vielen Dank für die Einladung.<span class="zh">1. 很高兴你们都来了。我非常高兴！——非常感谢邀请。（补全：Ich freue mich sehr!）</span></span>
+          <span class="sent">2. Rehan hat abgesagt. Er ist krank und entschuldigt sich. – Oh, schade! Hoffentlich wird er schnell gesund, dann treffen wir uns.<span class="zh">2. Rehan 取消了。他病了，并道了歉。——哦，真可惜！希望他快点好，到时我们再聚。（补全：… entschuldigt sich. / … dann treffen wir uns.）</span></span>
+          <span class="sent">3. Kommst du auch zur Party von Tim? Ich erinnere mich gut an seine Party letztes Jahr. – Keine Ahnung. Meine Schwester feiert auch. Wohin soll ich gehen? Ich kann mich nicht entscheiden.<span class="zh">3. 你也去 Tim 的派对吗？我还清楚地记得他去年的派对。——不知道。我姐姐也办派对。我该去哪边？我决定不了。（补全：Ich erinnere mich … / Ich kann mich nicht entscheiden.）</span></span>
+          <span class="sent">4. Vielen Dank für die Einladung. Leider müssen wir jetzt gehen. Also verabschieden wir uns. – Schön, dass ihr da wart!<span class="zh">4. 非常感谢邀请。可惜我们现在得走了。那我们告辞了。——很高兴你们来过！（补全：Also verabschieden wir uns.）</span></span>
+        </p>
+        <h4><span class="dot"></span>听力原文 · Track 1.32（逐句对照）</h4>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Hi Tim, ich bin's.<span class="zh">嗨 Tim，是我。</span></span>
+          <span class="sent">Und, alles klar?<span class="zh">怎么样，都好吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Hallo?<span class="zh">喂？</span></span>
+          <span class="sent">Hallo Alia, ja, alles okay.<span class="zh">你好 Alia，我一切都好。</span></span>
+          <span class="sent">Und bei dir?<span class="zh">你呢？</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Auch alles gut.<span class="zh">我也一切都好。</span></span>
+          <span class="sent">Ähm, du, sag mal, du hast doch bald Geburtstag …<span class="zh">呃，你听我说，你快过生日了……</span></span>
+          <span class="sent">Machst du jetzt eigentlich eine Party oder nicht?<span class="zh">你到底办不办派对呀？</span></span>
+          <span class="sent">Hast du dich entschieden?<span class="zh">你决定了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Ach, ich bin irgendwie viel zu spät dran mit allem.<span class="zh">哎，我什么都拖得太晚了。</span></span>
+          <span class="sent">Vielleicht will ich eine Feier machen, aber ich weiß nicht, wann und wo.<span class="zh">也许我想办个庆祝会，但不知道什么时候、在哪里。</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Na, vielleicht kann ich dir ja helfen.<span class="zh">那，也许我能帮你。</span></span>
+          <span class="sent">Und klar machst du eine Feier!<span class="zh">你当然要办！</span></span>
+          <span class="sent">Ich erinnere mich noch gut an letztes Jahr, die Party war doch super!<span class="zh">我还清楚地记得去年，那派对太棒了！</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Ja, vielleicht.<span class="zh">嗯，也许吧。</span></span>
+          <span class="sent">Hast du eine Idee?<span class="zh">你有主意吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Warum feierst du nicht bei dir zu Hause?<span class="zh">你为什么不在家里办？</span></span>
+          <span class="sent">Jeder bringt was zu Essen mit, dann ist es doch gar nicht so viel Arbeit.<span class="zh">每人带点吃的来，就没那么多活了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Ja, aber du kennst doch unseren Nachbarn.<span class="zh">是啊，但你知道我们那个邻居。</span></span>
+          <span class="sent">Der mag uns nicht und schimpft immer, dass wir so laut sind …<span class="zh">他不喜欢我们，老抱怨我们太吵……</span></span>
+          <span class="sent">Ich glaube, da kann ich nicht zu Hause feiern.<span class="zh">我觉得在家办不了。</span></span>
+          <span class="sent">Das gibt nur Ärger.<span class="zh">只会惹麻烦。</span></span>
+          <span class="sent">Ich will ja, dass die Leute auf meiner Party Spaß haben, sich unterhalten und tanzen.<span class="zh">我希望大家在派对上玩得开心、聊天、跳舞。</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Ach so – hm.<span class="zh">这样啊——嗯。</span></span>
+          <span class="sent">Vielleicht kannst du in einer Bar feiern?<span class="zh">也许你可以在酒吧办？</span></span>
+          <span class="sent">Weißt du denn schon, wie viele Leute du einladen willst?<span class="zh">你知道想邀请多少人了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Ich weiß noch nicht, vielleicht 30 oder 40 Personen.<span class="zh">我还不知道，也许 30 或 40 人。</span></span>
+          <span class="sent">Aber ich weiß ja auch gar nicht, wer Zeit hat.<span class="zh">但我也不知道谁有时间。</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Also komm, jetzt sei mal nicht so negativ!<span class="zh">好了，你别这么消极！</span></span>
+          <span class="sent">Hast du heute Abend Zeit?<span class="zh">你今晚有时间吗？</span></span>
+          <span class="sent">Wir können uns doch treffen und deine Party richtig planen.<span class="zh">我们可以见面，好好计划你的派对。</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Echt? Das ist wirklich nett.<span class="zh">真的？太好了。</span></span>
+          <span class="sent">Danke!<span class="zh">谢谢！</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Na also!<span class="zh">这就对了！</span></span>
+          <span class="sent">Treffen wir uns im „Café Kosmos" um halb acht?<span class="zh">我们七点半在「Café Kosmos」见？</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Im „Café Kosmos"? Das ist eine super Idee – vielleicht kann ich ja auch da feiern.<span class="zh">在「Café Kosmos」？好主意——也许我还能在那儿办派对。</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Das können wir ja dann nachher gleich fragen.<span class="zh">我们到时候可以直接问。</span></span>
+          <span class="sent">Also, ich freue mich schon sehr auf die Party!<span class="zh">我已经很期待派对了！</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Super, bis heute Abend!<span class="zh">太好了，晚上见！</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Ciao!<span class="zh">再见！</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">03</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 03 · 课本 S.49 · 练习 8 · Track 1.33 + 1.34</div>
+        <h2>Entschuldigung und Wiedersehen</h2>
+        <p class="sub">课本 S.49 练习 8：两段派对上的对话——A 里男士踩了女士的脚、连连道歉；B 里 Tim 和十年没见的老朋友 Steve 重逢。先听两段原版录音，做练习 8b 的句子归属题；8a 答案和两段原文都在折叠区。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Gespräch A · Track 1.33 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-33_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <h4><span class="dot"></span>Gespräch B · Track 1.34 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-34_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 8b：Ordnen Sie die Sätze den Gesprächen zu. 每句话出自哪段对话？（题干为课本原文，纯德语）</div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">1. Das tut mir wirklich leid.</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch A。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch A: Das/Es tut mir (wirklich) leid."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">2. Das macht nichts.</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch A。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch A: Das macht nichts."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">3. Keine Sorge, es geht schon wieder.</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch A。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch A: Keine Sorge, es geht schon wieder."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">4. Es ist alles okay.</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch A。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch A: Es ist alles okay."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">5. Entschuldige, das darf doch nicht wahr sein.</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch A。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch A: Entschuldige, das darf doch nicht wahr sein."</span></div>
+        </div>
+        <div class="qitem" data-answer="A">
+          <div class="qstem">6. So ein Pech!</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch A。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch A: So ein Pech!"</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">7. Das gibt's doch nicht!</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch B。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch B: Das gibt's doch nicht!"</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">8. Ich freue mich auch!</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch B。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch B: Ich freue mich auch!"</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">9. Schade!</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch B。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch B: Schade!"</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">10. Hauptsache, wir feiern jetzt.</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch B。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch B: Hauptsache, wir feiern jetzt."</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">11. Das ist ja toll!</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch B。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch B: Das ist ja toll!"</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">12. Ich freue mich riesig.</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch B。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch B: Ich freue mich riesig."</span></div>
+        </div>
+        <div class="qitem" data-answer="B">
+          <div class="qstem">13. So ein Glück!</div>
+          <div class="opts"><button data-val="A">Gespräch A</button><button data-val="B">Gespräch B</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>Gespräch B。</b>原文依据（课本 S.49 练习 8b 官方答案）：<span class="src">„Gespräch B: So ein Glück!"</span></div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：练习 8a 答案（两段对话各发生了什么）＋ 两段听力原文逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 8a 官方答案（课本 S.49）</h4>
+        <p class="otext"><span class="who">Gespräch A：</span>
+          <span class="sent">Der Mann ist einer Frau auf den Fuß getreten. Es tut ihm leid. Er entschuldigt sich.<span class="zh">男士踩了一位女士的脚。他很抱歉，并向她道歉。</span></span>
+        </p>
+        <p class="otext"><span class="who">Gespräch B：</span>
+          <span class="sent">Tim freut sich. Steve und er haben sich zehn Jahre nicht gesehen. Alia hat Steve zu Tims Party eingeladen.<span class="zh">Tim 很高兴。他和 Steve 十年没见了。是 Alia 把 Steve 请来参加 Tim 的派对的。</span></span>
+        </p>
+        <h4><span class="dot"></span>听力原文 · Track 1.33 · Gespräch A（逐句对照）</h4>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Aua! Pass doch auf!<span class="zh">哎哟！你小心点！</span></span>
+          <span class="sent">Du bist auf meinen Fuß getreten!<span class="zh">你踩到我的脚了！</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Oh! Entschuldige bitte.<span class="zh">哦！请原谅。</span></span>
+          <span class="sent">Das tut mir leid!<span class="zh">对不起！</span></span>
+        </p>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Hmm. Das macht nichts.<span class="zh">嗯。没关系。</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Ähm – geht es wieder?<span class="zh">呃——好点了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Ja, ja, keine Sorge.<span class="zh">好了好了，别担心。</span></span>
+          <span class="sent">Es geht schon wieder.<span class="zh">已经没事了。</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Es tut mir wirklich leid.<span class="zh">真的很抱歉。</span></span>
+          <span class="sent">Kann ich dir ein Wasser holen?<span class="zh">我给你拿杯水好吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Nein, danke, es ist alles okay.<span class="zh">不用了，谢谢，一切都好。</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Entschuldige, das darf doch nicht wahr sein.<span class="zh">对不起，真是太不应该了。</span></span>
+          <span class="sent">Immer passiert mir sowas …<span class="zh">这种事老是发生在我身上……</span></span>
+          <span class="sent">So ein Pech!<span class="zh">真倒霉！</span></span>
+        </p>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Also, jetzt geht es wirklich wieder.<span class="zh">好了，现在真的没事了。</span></span>
+          <span class="sent">Komm, wir tanzen, okay?<span class="zh">来，我们跳舞吧，好吗？</span></span>
+        </p>
+        <h4><span class="dot"></span>听力原文 · Track 1.34 · Gespräch B（逐句对照）</h4>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Du, Tim, schau mal, wer hier ist!<span class="zh">喂，Tim，你看谁来了！</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Was? Wer?<span class="zh">什么？谁？</span></span>
+          <span class="sent">Wow, das gibt's doch nicht!<span class="zh">哇，不会吧！</span></span>
+          <span class="sent">Steve!!! Oh Mann, wir haben uns ja schon ewig nicht mehr gesehen!<span class="zh">Steve！！！天啊，我们好久没见了！</span></span>
+        </p>
+        <p class="otext"><span class="who">Steve：</span>
+          <span class="sent">Hallo Tim. Ich freue mich auch.<span class="zh">你好 Tim。我也很高兴。</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Ich denke, du lebst in Singapur!<span class="zh">我以为你住在新加坡！</span></span>
+        </p>
+        <p class="otext"><span class="who">Steve：</span>
+          <span class="sent">Ja, aber ich bin gerade hier und besuche meine Eltern.<span class="zh">是的，但我正好回来探望父母。</span></span>
+          <span class="sent">Und da hat mir Alia gesagt, dass du eine Party machst.<span class="zh">Alia 告诉我你在办派对。</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Cool! Mensch, erzähl mal, wie geht es dir denn so?<span class="zh">太酷了！说说，你过得怎么样？</span></span>
+        </p>
+        <p class="otext"><span class="who">Steve：</span>
+          <span class="sent">Gut, danke!<span class="zh">很好，谢谢！</span></span>
+          <span class="sent">Hey, wir haben uns sicher 10 Jahre nicht mehr gesehen, oder?<span class="zh">嘿，我们肯定有 10 年没见了吧？</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Ja, ich glaube auch, zehn Jahre.<span class="zh">是的，我也觉得，十年了。</span></span>
+          <span class="sent">Auf dem Klassentreffen haben wir uns das letzte Mal gesehen.<span class="zh">我们上次见面是在同学聚会上。</span></span>
+        </p>
+        <p class="otext"><span class="who">Steve：</span>
+          <span class="sent">Ja, die Zeit vergeht!<span class="zh">是啊，时间过得真快！</span></span>
+          <span class="sent">Schade, dass wir uns so wenig sehen.<span class="zh">可惜我们见得太少了。</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Hauptsache, wir feiern jetzt!<span class="zh">重要的是，我们现在一起庆祝！</span></span>
+          <span class="sent">Prost!<span class="zh">干杯！</span></span>
+        </p>
+        <p class="otext"><span class="who">Steve：</span>
+          <span class="sent">Prost!<span class="zh">干杯！</span></span>
+        </p>
+        <p class="otext"><span class="who">Tim：</span>
+          <span class="sent">Hey Alia, komm mal her!<span class="zh">嘿 Alia，过来一下！</span></span>
+          <span class="sent">Wahnsinn! Das ist ja toll, ich freue mich riesig!!!<span class="zh">太棒了！我高兴极了！</span></span>
+          <span class="sent">Danke, dass du Steve Bescheid gesagt hast!<span class="zh">谢谢你通知了 Steve！</span></span>
+        </p>
+        <p class="otext"><span class="who">Alia：</span>
+          <span class="sent">Ist doch klar!<span class="zh">这还用说！</span></span>
+          <span class="sent">So ein Glück, dass er gerade in Deutschland ist!<span class="zh">他正好在德国，太幸运了！</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">04</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 04 · 课本 S.49 · Gut gesagt · Track 1.35</div>
+        <h2>Gut gesagt: peinlich!</h2>
+        <p class="sub">课本 S.49 的 „Gut gesagt" 语音小站：五句表达「尴尬 / 抱歉 / 没关系」的说法，跟读模仿语调即可，没有答题。五句原文对照和练习 8c 的两幅情境图收在折叠区。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Track 1.35 · 原版录音（跟读）</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-35_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <button class="detail-toggle">▸ 点开看：五句的逐句对照 ＋ 练习 8c 两幅情境图与词汇</button>
+      <div class="detail">
+<h4><span class="dot"></span>Gut gesagt 原文逐句对照（点句子看中文）</h4>
+        <p class="otext">
+          <span class="sent">Oh, ist das peinlich!<span class="zh">哦，太尴尬了！</span></span>
+          <span class="sent">Ist nicht so schlimm.<span class="zh">没那么严重。</span></span>
+          <span class="sent">Das ist mir so unangenehm.<span class="zh">我太不好意思了。</span></span>
+          <span class="sent">Das tut mir schrecklich leid.<span class="zh">我非常抱歉。</span></span>
+          <span class="sent">Schon gut.<span class="zh">没事了。</span></span>
+        </p>
+        <h4><span class="dot"></span>练习 8c：两幅情境图（课本原图高清重绘）与原文词汇</h4>
+        <div class="kbrow"><figure><img src="assets/kb-s49-situation-1.jpg" alt="Situation 1：迟到的人带着礼物到派对"><figcaption>Situation 1（高清重绘，依课本原图）</figcaption></figure><figure><img src="assets/kb-s49-situation-2.jpg" alt="Situation 2：杯子掉在地毯上"><figcaption>Situation 2（高清重绘，依课本原图）</figcaption></figure></div>
+        <p class="otext"><span class="who">Situation 1：</span>
+          <span class="sent">zu spät sein | ein Geschenk haben | sich freuen<span class="zh">迟到 | 带着礼物 | 高兴</span></span>
+        </p>
+        <p class="otext"><span class="who">Situation 2：</span>
+          <span class="sent">Glas auf den Teppich fallen | alles sauber machen | peinlich sein<span class="zh">杯子掉在地毯上 | 把一切打扫干净 | 尴尬的</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">05</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 05 · 课本 S.49 · 练习 9a · Track 1.36</div>
+        <h2>Gleiche Worte, andere Stimmung</h2>
+        <p class="sub">课本 S.49 练习 9a：同一句话 „Heute ist Tims Party." 被说了四遍，语气完全不同。先听原版录音，判断每一遍 Tim 的心情。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Track 1.36 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-36_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 9a：In welcher Stimmung ist Tim? 四遍里 Tim 各是什么心情？（选项为德语情绪词＋中文辅助）</div>
+        <div class="qitem" data-answer="1">
+          <div class="qstem">Version 1: „Heute ist Tims Party." – Tim ist …</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>fröhlich（高兴）。</b>原文依据（课本 S.49 练习 9a 官方答案）：<span class="src">„1 fröhlich"</span>。听他说话的语气：轻快、上扬。</div>
+        </div>
+        <div class="qitem" data-answer="2">
+          <div class="qstem">Version 2: „Heute ist Tims Party." – Tim ist …</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>ärgerlich（生气）。</b>原文依据（课本 S.49 练习 9a 官方答案）：<span class="src">„2 ärgerlich"</span>。语气低沉、带火气。</div>
+        </div>
+        <div class="qitem" data-answer="3">
+          <div class="qstem">Version 3: „Heute ist Tims Party." – Tim ist …</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>traurig（难过）。</b>原文依据（课本 S.49 练习 9a 官方答案）：<span class="src">„3 traurig"</span>。语速慢、声音低落。</div>
+        </div>
+        <div class="qitem" data-answer="4">
+          <div class="qstem">Version 4: „Heute ist Tims Party." – Tim ist …</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>gestresst（紧张、有压力）。</b>原文依据（课本 S.49 练习 9a 官方答案）：<span class="src">„4 gestresst"</span>。语速急、气息紧。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：四遍的情绪标注（官方答案）</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 9a 官方答案对照</h4>
+        <p class="otext">
+          <span class="sent">1. Heute ist Tims Party. (fröhlich)<span class="zh">第 1 遍：高兴</span></span>
+          <span class="sent">2. Heute ist Tims Party. (ärgerlich)<span class="zh">第 2 遍：生气</span></span>
+          <span class="sent">3. Heute ist Tims Party. (traurig)<span class="zh">第 3 遍：难过</span></span>
+          <span class="sent">4. Heute ist Tims Party. (gestresst)<span class="zh">第 4 遍：紧张、有压力</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">06</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 06 · 课本 S.50 · 练习 9b · Track 1.37</div>
+        <h2>Stimmungen hören: Lalala</h2>
+        <p class="sub">课本 S.50 练习 9b：四段没有歌词的 „Lalala"，只靠旋律和语气传达心情。先听原版录音，再把四段和 9a 的四种情绪配对。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Track 1.37 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-37_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <div class="quiz">
+        <div class="qhead">✏️ 互动题 · 课本练习 9b：Welche Stimmung passt zum „Lalala"? 每段啦啦声是什么心情？（选项同 9a）</div>
+        <div class="qitem" data-answer="4">
+          <div class="qstem">„Lalala" Nr. 1 passt zu welcher Stimmung?</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>gestresst（紧张）。</b>原文依据（课本 S.50 练习 9b 官方答案）：<span class="src">„9b: 4, 3, 1, 2"</span>——第 1 段啦啦对应第 4 种情绪 gestresst：急促、断断续续。</div>
+        </div>
+        <div class="qitem" data-answer="3">
+          <div class="qstem">„Lalala" Nr. 2 passt zu welcher Stimmung?</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>traurig（难过）。</b>原文依据（课本 S.50 练习 9b 官方答案）：<span class="src">„9b: 4, 3, 1, 2"</span>——第 2 段对应 traurig：低沉、缓慢。</div>
+        </div>
+        <div class="qitem" data-answer="1">
+          <div class="qstem">„Lalala" Nr. 3 passt zu welcher Stimmung?</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>fröhlich（高兴）。</b>原文依据（课本 S.50 练习 9b 官方答案）：<span class="src">„9b: 4, 3, 1, 2"</span>——第 3 段对应 fröhlich：轻快、明亮。</div>
+        </div>
+        <div class="qitem" data-answer="2">
+          <div class="qstem">„Lalala" Nr. 4 passt zu welcher Stimmung?</div>
+          <div class="opts"><button data-val="1">fröhlich</button><button data-val="2">ärgerlich</button><button data-val="3">traurig</button><button data-val="4">gestresst</button></div>
+          <div class="feedback"></div>
+          <div class="analysis"><b>ärgerlich（生气）。</b>原文依据（课本 S.50 练习 9b 官方答案）：<span class="src">„9b: 4, 3, 1, 2"</span>——第 4 段对应 ärgerlich：重、硬、带火气。</div>
+        </div>
+      </div>
+      <button class="detail-toggle">▸ 点开看：官方答案顺序</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 9b 官方答案</h4>
+        <p class="otext">
+          <span class="sent">Lalala 1 = gestresst, Lalala 2 = traurig, Lalala 3 = fröhlich, Lalala 4 = ärgerlich<span class="zh">官方答案记作 „4, 3, 1, 2"：四段啦啦依次对应 9a 的第 4、3、1、2 种情绪。</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">07</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 07 · 课本 S.50 · Gut gesagt · Track 1.38</div>
+        <h2>Gut gesagt: Gefühle zeigen</h2>
+        <p class="sub">课本 S.50 的 „Gut gesagt" 语音小站：六句短短的情绪表达，关键在语调——先听原版，再跟着读出同样的语气。中文对照在折叠区。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Track 1.38 · 原版录音（跟读）</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-38_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <p class="otext">
+        <span class="sent">1. Wie toll!</span>
+        <span class="sent">2. Na und?</span>
+        <span class="sent">3. Wie schön!</span>
+        <span class="sent">4. Wie schade!</span>
+        <span class="sent">5. Super!</span>
+        <span class="sent">6. Das tut mir leid!</span>
+      </p>
+      <button class="detail-toggle">▸ 点开看：六句的中文对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>Gut gesagt 逐句对照（点句子看中文）</h4>
+        <p class="otext">
+          <span class="sent">1. Wie toll!<span class="zh">多棒啊！</span></span>
+          <span class="sent">2. Na und?<span class="zh">那又怎样？</span></span>
+          <span class="sent">3. Wie schön!<span class="zh">多美啊！</span></span>
+          <span class="sent">4. Wie schade!<span class="zh">多可惜啊！</span></span>
+          <span class="sent">5. Super!<span class="zh">太棒了！</span></span>
+          <span class="sent">6. Das tut mir leid!<span class="zh">我很抱歉！</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+<article class="card">
+    <div class="card-head">
+      <div class="num-badge">08</div>
+      <div class="card-head-text">
+        <div class="kicker">Hören · 听力 08 · 课本 S.50 · 练习 10b · Track 1.39</div>
+        <h2>Nach der Kieler Woche</h2>
+        <p class="sub">课本 S.50 练习 10b：基尔周结束了，一男一女聊各自的观感——什么喜欢、什么不太好。先听原版录音，试着自己记笔记，再展开折叠区和官方笔记对照；听力原文也在折叠区。</p>
+      </div>
+      <img class="modimg" src="assets/five-2.jpg" alt="Hören 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Track 1.39 · 原版录音</h4>
+      <audio class="orig" controls preload="metadata" src="audio/Kap04_Audio_1-39_Original.mp3"></audio>
+      <div class="rate-row"><span class="rlab">播放速度（原版录音）：</span><button class="rate-btn on" data-rate="1">原速 1×</button><button class="rate-btn" data-rate="0.75">慢速 0.75×</button></div>
+      <p class="audio-note">🎧 以上为<b>课本原版录音</b>（Hörbuch 原声，非合成）。先听录音做题，再展开下方「听力原文」逐句对照（点句子看中文）。</p>
+      <button class="detail-toggle">▸ 点开看：练习 10b 笔记式答案（gut gefallen / nicht so gut）＋ 听力原文逐句对照</button>
+      <div class="detail">
+<h4><span class="dot"></span>练习 10b 官方答案（课本 S.50，笔记式原样呈现）</h4>
+        <p class="otext"><span class="who">Gut gefallen（喜欢的）：</span>
+          <span class="sent">Menschen aus der ganzen Welt sind gekommen, international, viele Sprachen<span class="zh">世界各地的人都来了，很国际化，语言很多样</span></span>
+          <span class="sent">internationales Essen, viele verschiedene Sachen probiert, es gab auch billige Sachen<span class="zh">各国美食，尝了很多不同的东西，也有便宜的东西</span></span>
+          <span class="sent">Musikveranstaltungen<span class="zh">音乐活动</span></span>
+          <span class="sent">Segelboote, Regatta, Feuerwerk<span class="zh">帆船、帆船赛、烟花</span></span>
+        </p>
+        <p class="otext"><span class="who">Nicht so gut gefallen（不太喜欢的）：</span>
+          <span class="sent">viel zu viele Leute, eng und voll<span class="zh">人太多了，又挤又满</span></span>
+          <span class="sent">Essen war ganz schön teuer<span class="zh">吃的挺贵的</span></span>
+        </p>
+        <h4><span class="dot"></span>听力原文 · Track 1.39（逐句对照）</h4>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Ach schade, dass die Kieler Woche schon wieder vorbei ist.<span class="zh">啊，真可惜，基尔周又结束了。</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Ja, es war schön, aber es waren viel zu viele Leute da.<span class="zh">是啊，挺好的，但人太多了。</span></span>
+          <span class="sent">Überall war es eng und voll.<span class="zh">到处都又挤又满。</span></span>
+          <span class="sent">Das hat mir nicht gefallen.<span class="zh">这点我不喜欢。</span></span>
+        </p>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Stimmt, aber mir gefällt es, wenn Menschen aus der ganzen Welt zu so einem Fest kommen.<span class="zh">没错，但我喜欢世界各地的人都来参加这样的节庆。</span></span>
+          <span class="sent">Es war richtig international, überall hat man unterschiedliche Sprachen gehört.<span class="zh">真的很国际化，到处都能听到不同的语言。</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Und das Essen war auch so international.<span class="zh">吃的也很国际化。</span></span>
+          <span class="sent">Ich habe viele verschiedene Sachen probiert.<span class="zh">我尝了很多不同的东西。</span></span>
+          <span class="sent">Aber das war manchmal ganz schön teuer, oder?<span class="zh">但有时挺贵的，不是吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Ja, aber ich habe auch billige Sachen gefunden.<span class="zh">是的，但我也找到了便宜的东西。</span></span>
+          <span class="sent">Sag mal, warst du auf einem Konzert?<span class="zh">对了，你去听音乐会了吗？</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Klar, Musikveranstaltungen gefallen mir immer besonders gut.<span class="zh">当然，音乐活动我一直特别喜欢。</span></span>
+          <span class="sent">Ich war insgesamt auf vier Konzerten.<span class="zh">我一共去了四场音乐会。</span></span>
+          <span class="sent">Und du?<span class="zh">你呢？</span></span>
+        </p>
+        <p class="otext"><span class="who">die Frau：</span>
+          <span class="sent">Ich war auf keinem Konzert.<span class="zh">我一场音乐会都没去。</span></span>
+          <span class="sent">Ich finde die Segelboote und die Regatta toll, mehr brauche ich nicht.<span class="zh">我喜欢帆船和帆船赛，有这些就够了。</span></span>
+          <span class="sent">Aber das Feuerwerk am Ende war super, oder?<span class="zh">但最后的烟花太棒了，对吧？</span></span>
+        </p>
+        <p class="otext"><span class="who">der Mann：</span>
+          <span class="sent">Ja, das war wunderbar!<span class="zh">是啊，太精彩了！</span></span>
+        </p>
+      </div>
+    </div>
+  </article>
+
+<div class="mod-head" id="kuk2"><h3>kurz und klar · 重点总结</h3><span class="mh-sub">课本 S.53 · Redemittel ＋ wenn 句型 ＋ 反身动词</span></div>
+<article class="card" id="kuk">
+    <div class="card-head">
+      <div class="num-badge">✦</div>
+      <div class="card-head-text">
+        <div class="kicker">kurz und klar · 重点句式与语法总结 · 课本 S.53</div>
+        <h2>kurz und klar · 本章重点句式与语法</h2>
+        <p class="sub">本章课本最后的总结页（S.53）：表达感受、祝贺与感谢的 Redemittel（功能句式），加上 wenn 条件句和反身动词 sich freuen 的语法小结。框架句式（如 „… ist bekannt für …"）是填空模板，只作句式提示、不配音；完整例句每句都有 🔊 合成点读。</p>
+      </div>
+      <img class="modimg" src="assets/five-3.jpg" alt="Grammatik 模块图">
+    </div>
+    <div class="card-body">
+      <h4><span class="dot"></span>Gefühle ausdrücken（表达感受）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S01.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin glücklich/unglücklich/nervös/traurig/genervt/sauer, wenn …</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S02.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn …, freue ich mich.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S03.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn …, habe ich Angst.</span>
+        </p>
+      <h4><span class="dot"></span>Glückwünsche aussprechen（表达祝贺）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S04.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Viel Glück!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S05.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles Gute!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S06.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Alles Liebe!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S07.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wir gratulieren dir/euch/Ihnen sehr herzlich zu …</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S08.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Herzlichen Glückwunsch zur Hochzeit / zum Geburtstag / zu …</span>
+        </p>
+      <h4><span class="dot"></span>sich bedanken（表示感谢）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S09.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S10.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke sehr!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S11.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Danke schön für …!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S12.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Herzlichen Dank für die Glückwünsche und Geschenke zu unserer Hochzeit / zu meinem Geburtstag / zu …</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S13.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Tausend Dank für die Einladung zu …</span>
+        </p>
+      <h4><span class="dot"></span>Freude ausdrücken（表达喜悦）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S14.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das gibt's doch nicht!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S15.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich freue mich auch!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S16.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das ist ja toll!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S17.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich freue mich riesig.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S18.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So ein Glück!</span>
+        </p>
+      <h4><span class="dot"></span>Bedauern ausdrücken（表达遗憾）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S19.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Schade!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S20.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das tut mir (wirklich) leid.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S21.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>So ein Pech!</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S22.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Entschuldige, das darf doch nicht wahr sein!</span>
+        </p>
+      <h4><span class="dot"></span>beruhigen（安慰对方）</h4>
+      <p class="otext">
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S23.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das macht (doch) nichts.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S24.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Keine Sorge. Es geht schon wieder.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S25.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Hauptsache, wir feiern jetzt.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S26.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Es ist alles okay.</span>
+        </p>
+      <h4><span class="dot"></span>ein Ereignis beschreiben（介绍一个活动 · 练习 10d 句式框架，不配音）</h4>
+      <p class="otext">
+        <span class="sent">… ist bekannt für …<span class="zh">……以……闻名。</span></span>
+        <span class="sent">… findet immer im Juni/Herbst/… statt.<span class="zh">……总在六月/秋天/……举行。</span></span>
+        <span class="sent">… Menschen besuchen die Veranstaltung.<span class="zh">……人参观这个活动。</span></span>
+        <span class="sent">Man kann dort … sehen/machen/essen/hören/…<span class="zh">在那里可以看/做/吃/听……</span></span>
+        <span class="sent">Es gibt dort (immer) …<span class="zh">那里（总）有……</span></span>
+        <span class="sent">… endet mit …<span class="zh">……以……结束。</span></span>
+        <span class="sent">… macht (sicher) Spaß, weil …<span class="zh">……（肯定）很有趣，因为……</span></span>
+        <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S27.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Das Fest ist kostenlos.</span>
+        <span class="sent">Ein Ticket kostet …<span class="zh">一张票……钱。</span></span>
+      </p>
+      <h4><span class="dot"></span>Grammatik：Nebensatz mit „wenn"（wenn 条件从句）</h4>
+      <p class="otext"><span class="who">wenn + 动词在句末：</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S28.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin nervös, wenn ich eine Prüfung habe.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S29.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich bin glücklich, wenn ich mit Freunden feiern kann.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S30.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Ich habe Angst, wenn ich einen Horrorfilm sehe.</span>
+        </p>
+      <p class="otext"><span class="who">从句在前 + (dann) + 主句倒装：</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S31.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn ich eine Prüfung habe, dann bin ich nervös.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S32.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn ich mit Freunden feiern kann, dann bin glücklich.</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S33.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>Wenn ich einen Horrorfilm sehe, dann habe ich Angst.</span>
+        </p>
+      <h4><span class="dot"></span>Grammatik：reflexive Verben（反身动词 sich freuen 变位）</h4>
+      <p class="otext"><span class="who">sich freuen：</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S34.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>ich freue mich</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S35.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>du freust dich</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S36.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>er/es/sie freut sich</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S37.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>wir freuen uns</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S38.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>ihr freut euch</span>
+          <span class="sent"><button class="sentplay" data-src="audio/sent/Kap04_KuK_S39.mp3" aria-label="朗读这一句" title="朗读这一句">🔊</button>sie/Sie freuen sich</span>
+        </p>
+      <p class="audio-note">🔊 本板块朗读为<b>合成音频</b>（AI 配音）；带 / 的句子按第一个说法朗读，带 … 的框架句式不配音。</p>
+    </div>
+  </article>
+
+<section class="endcard">
+  <h3>🎉 Kapitel 4 学完了！</h3>
+  <p>这一章你学会了：说六件人生大事（die Hochzeit、der erste Schultag …），写祝贺与感谢的卡片，用 wenn 句型表达感受（Ich bin glücklich, wenn …），听懂道歉、重逢和派对上的情绪表达，还认识了基尔周。下一章（Kapitel 5 „Leben in der Stadt"）我们进城去看看。</p>
+</section>
+
+<footer class="site-foot">
+  <p>Netzwerk neu A2 · Kapitel 4 „Große und kleine Gefühle" · Lesen &amp; Hören 互动精讲</p>
+  <p>Margitta专研 · 你好德语</p>
+</footer>
+<script>
+// 逐句点译
+document.querySelectorAll('.sent').forEach(function(s){
+  s.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.sentplay')) return;
+    s.classList.toggle('open');
+  });
+});
+// 阅读朗读按钮（单音频管理）
+var curAudio = null, curBtn = null;
+function resetPlayBtn(btn){
+  btn.classList.remove('playing');
+  btn.querySelector('.tri').textContent = '▶';
+}
+document.querySelectorAll('.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var src = btn.getAttribute('data-src');
+    if (curBtn === btn && curAudio){
+      if (curAudio.paused){ curAudio.play(); btn.classList.add('playing'); btn.querySelector('.tri').textContent = '❚❚'; }
+      else { curAudio.pause(); resetPlayBtn(btn); }
+      return;
+    }
+    if (curAudio){ curAudio.pause(); }
+    if (curBtn){ resetPlayBtn(curBtn); }
+    curAudio = new Audio(src);
+    curBtn = btn;
+    btn.classList.add('playing');
+    btn.querySelector('.tri').textContent = '❚❚';
+    curAudio.addEventListener('ended', function(){ resetPlayBtn(btn); curAudio = null; curBtn = null; });
+    curAudio.play();
+  });
+});
+// 原版音频变速（仍为原版录音）
+document.querySelectorAll('.rate-row').forEach(function(row){
+  var card = row.closest('.card');
+  var audio = card ? card.querySelector('audio.orig') : null;
+  if (!audio) return;
+  // 同一卡有两条音频时（1.3/1.4），rate-row 紧跟其前一条音频
+  var prev = row.previousElementSibling;
+  if (prev && prev.tagName === 'AUDIO') audio = prev;
+  row.querySelectorAll('.rate-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      audio.playbackRate = parseFloat(b.getAttribute('data-rate'));
+      row.querySelectorAll('.rate-btn').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+    });
+  });
+});
+// 单选互动题：即时判对错
+document.querySelectorAll('.qitem').forEach(function(item){
+  var answer = item.getAttribute('data-answer');
+  var opts = item.querySelectorAll('.opts button');
+  var fb = item.querySelector('.feedback');
+  var an = item.querySelector('.analysis');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if (item.classList.contains('done')) return;
+      item.classList.add('done');
+      var val = btn.getAttribute('data-val');
+      opts.forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-val') === answer) b.classList.add('right');
+      });
+      if (val === answer){
+        fb.textContent = '✓ 回答正确！';
+        fb.className = 'feedback ok';
+      } else {
+        btn.classList.add('wrong');
+        fb.textContent = '✗ 不对，看看下面的解析。';
+        fb.className = 'feedback no';
+      }
+      if (an) an.classList.add('open');
+    });
+  });
+});
+// 多选题检查（练习 8b）
+document.querySelectorAll('.qmulti').forEach(function(q){
+  var correct = q.getAttribute('data-correct').split(',');
+  var btn = q.querySelector('.check-btn');
+  var score = q.querySelector('.score');
+  var an = q.querySelector('.analysis');
+  btn.addEventListener('click', function(){
+    var got = 0, total = correct.length;
+    q.querySelectorAll('.mlist li').forEach(function(li){
+      var cb = li.querySelector('input[type=checkbox]');
+      var should = correct.indexOf(cb.value) >= 0;
+      li.classList.remove('right','wrong','missed');
+      if (cb.checked && should){ li.classList.add('right'); got++; }
+      else if (cb.checked && !should){ li.classList.add('wrong'); }
+      else if (!cb.checked && should){ li.classList.add('missed'); }
+    });
+    score.textContent = '答对 ' + got + ' / ' + total + ' 句（绿色 = 选对，黄色 = 漏选，红色 = 多选）';
+    score.classList.add('show');
+    if (an) an.classList.add('open');
+  });
+});
+
+// 逐句点读（句首 🔊 小喇叭；与整篇播放器互斥，点按钮不触发翻译展开）
+var sentAudio = null, sentBtn = null;
+function resetSentBtn(){ if (sentBtn){ sentBtn.classList.remove('playing'); sentBtn = null; } }
+document.querySelectorAll('.sentplay').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (typeof curAudio !== 'undefined' && curAudio){ curAudio.pause(); if (curBtn) resetPlayBtn(curBtn); curAudio = null; curBtn = null; }
+    if (sentBtn === b && sentAudio){
+      if (sentAudio.paused){ sentAudio.play(); b.classList.add('playing'); }
+      else { sentAudio.pause(); b.classList.remove('playing'); }
+      return;
+    }
+    if (sentAudio){ sentAudio.pause(); }
+    resetSentBtn();
+    sentAudio = new Audio(b.getAttribute('data-src'));
+    sentBtn = b;
+    b.classList.add('playing');
+    sentAudio.addEventListener('ended', function(){ b.classList.remove('playing'); if (sentBtn === b){ sentAudio = null; sentBtn = null; } });
+    sentAudio.play();
+  });
+});
+// 「看答案与解析」入口：未作答也可点开（默认全部隐藏）
+document.querySelectorAll('.qitem, .qmulti').forEach(function(item){
+  var an = item.querySelector('.analysis');
+  if (!an) return;
+  var rb = document.createElement('button');
+  rb.className = 'reveal-btn';
+  rb.type = 'button';
+  rb.textContent = '👀 看答案与解析';
+  rb.addEventListener('click', function(){
+    an.classList.toggle('open');
+    if (item.classList.contains('qitem') && an.classList.contains('open')){
+      var ans = item.getAttribute('data-answer');
+      item.querySelectorAll('.opts button').forEach(function(b){
+        if (b.getAttribute('data-val') === ans) b.classList.add('right');
+      });
+    }
+  });
+  an.parentNode.insertBefore(rb, an);
+});
+// 展开 / 收起
+document.querySelectorAll('.detail-toggle').forEach(function(t){
+  t.addEventListener('click', function(){
+    var d = t.nextElementSibling;
+    if (d && d.classList.contains('detail')) d.classList.toggle('open');
+  });
+});
+// 模块导航
+var navBtns = document.querySelectorAll('#modnav button');
+navBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    navBtns.forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    var el = document.getElementById(b.getAttribute('data-go'));
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
